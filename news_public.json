@@ -1,0 +1,5201 @@
+{
+  "generated_at": "2026-12-18T16:52:57Z",
+  "generated_et": "2026-12-18 16:52 UTC",
+  "source": "verdictone-news-tracker",
+  "version": 1,
+  "cadence_min": 20,
+  "stats": {
+    "items_total": 131,
+    "by_coin": {
+      "BTC": 118,
+      "ETH": 81,
+      "SOL": 69,
+      "XRP": 66,
+      "DOGE": 65,
+      "HYPE": 66,
+      "BNB": 65
+    },
+    "by_category": {
+      "protocol": 10,
+      "other": 60,
+      "regulation": 22,
+      "market_structure": 3,
+      "etf": 10,
+      "macro": 11,
+      "exchange": 15
+    }
+  },
+  "sources": [
+    {
+      "name": "Federal Reserve",
+      "tier": 1,
+      "kind": "official",
+      "url": "https://www.federalreserve.gov/feeds/press_all.xml",
+      "status": "not-modified",
+      "last_success": "2026-12-18T16:52:57Z",
+      "items_new": 0
+    },
+    {
+      "name": "SEC",
+      "tier": 1,
+      "kind": "official",
+      "url": "https://www.sec.gov/news/pressreleases.rss",
+      "status": "not-modified",
+      "last_success": "2026-12-18T16:52:57Z",
+      "items_new": 0
+    },
+    {
+      "name": "CFTC",
+      "tier": 1,
+      "kind": "official",
+      "url": "https://www.cftc.gov/rss.xml",
+      "status": "not-modified",
+      "last_success": "2026-12-18T16:52:57Z",
+      "items_new": 0
+    },
+    {
+      "name": "CoinDesk",
+      "tier": 2,
+      "kind": "press",
+      "url": "https://www.coindesk.com/arc/outboundfeeds/rss/",
+      "status": "not-modified",
+      "last_success": "2026-12-18T16:52:57Z",
+      "items_new": 0
+    },
+    {
+      "name": "The Block",
+      "tier": 2,
+      "kind": "press",
+      "url": "https://www.theblock.co/rss.xml",
+      "status": "not-modified",
+      "last_success": "2026-12-18T16:52:57Z",
+      "items_new": 0
+    },
+    {
+      "name": "Cointelegraph",
+      "tier": 3,
+      "kind": "press",
+      "url": "https://cointelegraph.com/rss",
+      "status": "ok",
+      "last_success": "2026-12-18T16:52:57Z",
+      "items_new": 0
+    },
+    {
+      "name": "Decrypt",
+      "tier": 3,
+      "kind": "press",
+      "url": "https://decrypt.co/feed",
+      "status": "not-modified",
+      "last_success": "2026-12-18T16:52:57Z",
+      "items_new": 0
+    },
+    {
+      "name": "Bitcoin Magazine",
+      "tier": 3,
+      "kind": "press",
+      "url": "https://bitcoinmagazine.com/feed",
+      "status": "not-modified",
+      "last_success": "2026-12-18T16:52:57Z",
+      "items_new": 0
+    },
+    {
+      "name": "CryptoSlate",
+      "tier": 3,
+      "kind": "press",
+      "url": "https://cryptoslate.com/feed/",
+      "status": "not-modified",
+      "last_success": "2026-12-18T16:52:57Z",
+      "items_new": 0
+    }
+  ],
+  "scorecards": {
+    "by_source": {
+      "Bitcoin Magazine": {
+        "scored": 14,
+        "hits": 0,
+        "against": 1,
+        "reactions": 3,
+        "quiet": 10,
+        "hit_rate": 0.0,
+        "reaction_rate": 0.286,
+        "label": "unproven"
+      },
+      "CryptoSlate": {
+        "scored": 53,
+        "hits": 0,
+        "against": 2,
+        "reactions": 7,
+        "quiet": 44,
+        "hit_rate": 0.0,
+        "reaction_rate": 0.17,
+        "label": "proven"
+      },
+      "Cointelegraph": {
+        "scored": 231,
+        "hits": 15,
+        "against": 15,
+        "reactions": 49,
+        "quiet": 152,
+        "hit_rate": 0.5,
+        "reaction_rate": 0.342,
+        "label": "proven"
+      },
+      "The Block": {
+        "scored": 168,
+        "hits": 5,
+        "against": 6,
+        "reactions": 31,
+        "quiet": 126,
+        "hit_rate": 0.455,
+        "reaction_rate": 0.25,
+        "label": "proven"
+      },
+      "SEC": {
+        "scored": 7,
+        "hits": 0,
+        "against": 0,
+        "reactions": 4,
+        "quiet": 3,
+        "hit_rate": null,
+        "reaction_rate": 0.571,
+        "label": "unproven"
+      },
+      "Decrypt": {
+        "scored": 161,
+        "hits": 6,
+        "against": 13,
+        "reactions": 47,
+        "quiet": 95,
+        "hit_rate": 0.316,
+        "reaction_rate": 0.41,
+        "label": "proven"
+      },
+      "CoinDesk": {
+        "scored": 114,
+        "hits": 1,
+        "against": 0,
+        "reactions": 30,
+        "quiet": 83,
+        "hit_rate": 1.0,
+        "reaction_rate": 0.272,
+        "label": "proven"
+      },
+      "Federal Reserve": {
+        "scored": 42,
+        "hits": 0,
+        "against": 0,
+        "reactions": 16,
+        "quiet": 26,
+        "hit_rate": null,
+        "reaction_rate": 0.381,
+        "label": "proven"
+      }
+    },
+    "by_category": {
+      "regulation": {
+        "scored": 173,
+        "hits": 3,
+        "against": 4,
+        "reactions": 48,
+        "quiet": 118,
+        "hit_rate": 0.429,
+        "reaction_rate": 0.318,
+        "label": "proven"
+      },
+      "other": {
+        "scored": 311,
+        "hits": 15,
+        "against": 23,
+        "reactions": 82,
+        "quiet": 191,
+        "hit_rate": 0.395,
+        "reaction_rate": 0.386,
+        "label": "proven"
+      },
+      "market_structure": {
+        "scored": 5,
+        "hits": 0,
+        "against": 0,
+        "reactions": 1,
+        "quiet": 4,
+        "hit_rate": null,
+        "reaction_rate": 0.2,
+        "label": "unproven"
+      },
+      "protocol": {
+        "scored": 43,
+        "hits": 0,
+        "against": 0,
+        "reactions": 9,
+        "quiet": 34,
+        "hit_rate": null,
+        "reaction_rate": 0.209,
+        "label": "proven"
+      },
+      "etf": {
+        "scored": 54,
+        "hits": 0,
+        "against": 3,
+        "reactions": 4,
+        "quiet": 47,
+        "hit_rate": 0.0,
+        "reaction_rate": 0.13,
+        "label": "proven"
+      },
+      "macro": {
+        "scored": 64,
+        "hits": 0,
+        "against": 1,
+        "reactions": 22,
+        "quiet": 41,
+        "hit_rate": 0.0,
+        "reaction_rate": 0.359,
+        "label": "proven"
+      },
+      "exchange": {
+        "scored": 140,
+        "hits": 9,
+        "against": 6,
+        "reactions": 21,
+        "quiet": 104,
+        "hit_rate": 0.6,
+        "reaction_rate": 0.257,
+        "label": "proven"
+      }
+    },
+    "by_rule": {
+      "coin:BTC:itcoin": {
+        "scored": 88,
+        "hits": 5,
+        "against": 2,
+        "reactions": 11,
+        "quiet": 70,
+        "hit_rate": 0.714,
+        "reaction_rate": 0.205,
+        "label": "proven"
+      },
+      "cat:regulation:charged": {
+        "scored": 1,
+        "hits": 0,
+        "against": 0,
+        "reactions": 1,
+        "quiet": 0,
+        "hit_rate": null,
+        "reaction_rate": 1.0,
+        "label": "unproven"
+      },
+      "dir:unrated:no-wording-match": {
+        "scored": 545,
+        "hits": 0,
+        "against": 0,
+        "reactions": 168,
+        "quiet": 377,
+        "hit_rate": null,
+        "reaction_rate": 0.308,
+        "label": "proven"
+      },
+      "cat:other:default": {
+        "scored": 311,
+        "hits": 15,
+        "against": 23,
+        "reactions": 82,
+        "quiet": 191,
+        "hit_rate": 0.395,
+        "reaction_rate": 0.386,
+        "label": "proven"
+      },
+      "cat:market_structure:whale": {
+        "scored": 1,
+        "hits": 0,
+        "against": 0,
+        "reactions": 1,
+        "quiet": 0,
+        "hit_rate": null,
+        "reaction_rate": 1.0,
+        "label": "unproven"
+      },
+      "scope:market-wide": {
+        "scored": 672,
+        "hits": 21,
+        "against": 33,
+        "reactions": 168,
+        "quiet": 450,
+        "hit_rate": 0.389,
+        "reaction_rate": 0.33,
+        "label": "proven"
+      },
+      "dir:bullish:approv": {
+        "scored": 35,
+        "hits": 7,
+        "against": 9,
+        "reactions": 0,
+        "quiet": 19,
+        "hit_rate": 0.438,
+        "reaction_rate": 0.457,
+        "label": "proven"
+      },
+      "dir:bearish:falls?": {
+        "scored": 1,
+        "hits": 0,
+        "against": 1,
+        "reactions": 0,
+        "quiet": 0,
+        "hit_rate": 0.0,
+        "reaction_rate": 1.0,
+        "label": "unproven"
+      },
+      "dir:bullish:ullish": {
+        "scored": 3,
+        "hits": 1,
+        "against": 0,
+        "reactions": 0,
+        "quiet": 2,
+        "hit_rate": 1.0,
+        "reaction_rate": 0.333,
+        "label": "unproven"
+      },
+      "cat:protocol:validator": {
+        "scored": 9,
+        "hits": 0,
+        "against": 0,
+        "reactions": 7,
+        "quiet": 2,
+        "hit_rate": null,
+        "reaction_rate": 0.778,
+        "label": "unproven"
+      },
+      "dir:bearish:earish": {
+        "scored": 7,
+        "hits": 1,
+        "against": 0,
+        "reactions": 0,
+        "quiet": 6,
+        "hit_rate": 1.0,
+        "reaction_rate": 0.143,
+        "label": "unproven"
+      },
+      "cat:regulation:sanction": {
+        "scored": 21,
+        "hits": 0,
+        "against": 0,
+        "reactions": 8,
+        "quiet": 13,
+        "hit_rate": null,
+        "reaction_rate": 0.381,
+        "label": "proven"
+      },
+      "coin:ETH:ethereum": {
+        "scored": 34,
+        "hits": 2,
+        "against": 1,
+        "reactions": 6,
+        "quiet": 25,
+        "hit_rate": 0.667,
+        "reaction_rate": 0.265,
+        "label": "proven"
+      },
+      "cat:etf:etf": {
+        "scored": 36,
+        "hits": 0,
+        "against": 0,
+        "reactions": 4,
+        "quiet": 32,
+        "hit_rate": null,
+        "reaction_rate": 0.111,
+        "label": "proven"
+      },
+      "dir:bullish:inflows?": {
+        "scored": 6,
+        "hits": 0,
+        "against": 0,
+        "reactions": 0,
+        "quiet": 6,
+        "hit_rate": null,
+        "reaction_rate": 0.0,
+        "label": "unproven"
+      },
+      "cat:regulation:sec": {
+        "scored": 37,
+        "hits": 0,
+        "against": 0,
+        "reactions": 14,
+        "quiet": 23,
+        "hit_rate": null,
+        "reaction_rate": 0.378,
+        "label": "proven"
+      },
+      "dir:bearish:hack": {
+        "scored": 53,
+        "hits": 13,
+        "against": 14,
+        "reactions": 0,
+        "quiet": 26,
+        "hit_rate": 0.481,
+        "reaction_rate": 0.509,
+        "label": "proven"
+      },
+      "cat:macro:interest rate": {
+        "scored": 2,
+        "hits": 0,
+        "against": 0,
+        "reactions": 1,
+        "quiet": 1,
+        "hit_rate": null,
+        "reaction_rate": 0.5,
+        "label": "unproven"
+      },
+      "dir:bullish:gains?": {
+        "scored": 6,
+        "hits": 2,
+        "against": 1,
+        "reactions": 0,
+        "quiet": 3,
+        "hit_rate": 0.667,
+        "reaction_rate": 0.5,
+        "label": "unproven"
+      },
+      "cat:macro:treasury": {
+        "scored": 2,
+        "hits": 0,
+        "against": 1,
+        "reactions": 0,
+        "quiet": 1,
+        "hit_rate": 0.0,
+        "reaction_rate": 0.5,
+        "label": "unproven"
+      },
+      "dir:bearish:sell-off": {
+        "scored": 2,
+        "hits": 0,
+        "against": 1,
+        "reactions": 0,
+        "quiet": 1,
+        "hit_rate": 0.0,
+        "reaction_rate": 0.5,
+        "label": "unproven"
+      },
+      "cat:protocol:upgrade": {
+        "scored": 34,
+        "hits": 0,
+        "against": 0,
+        "reactions": 2,
+        "quiet": 32,
+        "hit_rate": null,
+        "reaction_rate": 0.059,
+        "label": "proven"
+      },
+      "dir:bearish:drops?": {
+        "scored": 2,
+        "hits": 0,
+        "against": 0,
+        "reactions": 0,
+        "quiet": 2,
+        "hit_rate": null,
+        "reaction_rate": 0.0,
+        "label": "unproven"
+      },
+      "coin:SOL:solana": {
+        "scored": 12,
+        "hits": 0,
+        "against": 0,
+        "reactions": 5,
+        "quiet": 7,
+        "hit_rate": null,
+        "reaction_rate": 0.417,
+        "label": "unproven"
+      },
+      "cat:exchange:exchange": {
+        "scored": 6,
+        "hits": 2,
+        "against": 0,
+        "reactions": 0,
+        "quiet": 4,
+        "hit_rate": 1.0,
+        "reaction_rate": 0.333,
+        "label": "unproven"
+      },
+      "cat:exchange:coinbase": {
+        "scored": 46,
+        "hits": 0,
+        "against": 3,
+        "reactions": 8,
+        "quiet": 35,
+        "hit_rate": 0.0,
+        "reaction_rate": 0.239,
+        "label": "proven"
+      },
+      "dir:bullish:surge": {
+        "scored": 14,
+        "hits": 0,
+        "against": 0,
+        "reactions": 0,
+        "quiet": 14,
+        "hit_rate": null,
+        "reaction_rate": 0.0,
+        "label": "unproven"
+      },
+      "cat:regulation:senate": {
+        "scored": 42,
+        "hits": 0,
+        "against": 2,
+        "reactions": 11,
+        "quiet": 29,
+        "hit_rate": 0.0,
+        "reaction_rate": 0.31,
+        "label": "proven"
+      },
+      "cat:regulation:an": {
+        "scored": 42,
+        "hits": 3,
+        "against": 2,
+        "reactions": 6,
+        "quiet": 31,
+        "hit_rate": 0.6,
+        "reaction_rate": 0.262,
+        "label": "proven"
+      },
+      "dir:bearish:an": {
+        "scored": 28,
+        "hits": 3,
+        "against": 2,
+        "reactions": 0,
+        "quiet": 23,
+        "hit_rate": 0.6,
+        "reaction_rate": 0.179,
+        "label": "proven"
+      },
+      "cat:macro:rate hike": {
+        "scored": 2,
+        "hits": 0,
+        "against": 0,
+        "reactions": 0,
+        "quiet": 2,
+        "hit_rate": null,
+        "reaction_rate": 0.0,
+        "label": "unproven"
+      },
+      "coin:ETH:eth": {
+        "scored": 4,
+        "hits": 0,
+        "against": 0,
+        "reactions": 0,
+        "quiet": 4,
+        "hit_rate": null,
+        "reaction_rate": 0.0,
+        "label": "unproven"
+      },
+      "cat:regulation:regulator": {
+        "scored": 2,
+        "hits": 0,
+        "against": 0,
+        "reactions": 0,
+        "quiet": 2,
+        "hit_rate": null,
+        "reaction_rate": 0.0,
+        "label": "unproven"
+      },
+      "dir:bullish:launch": {
+        "scored": 28,
+        "hits": 0,
+        "against": 6,
+        "reactions": 0,
+        "quiet": 22,
+        "hit_rate": 0.0,
+        "reaction_rate": 0.214,
+        "label": "proven"
+      },
+      "coin:XRP:xrp": {
+        "scored": 2,
+        "hits": 0,
+        "against": 0,
+        "reactions": 2,
+        "quiet": 0,
+        "hit_rate": null,
+        "reaction_rate": 1.0,
+        "label": "unproven"
+      },
+      "dir:bearish:fraud": {
+        "scored": 2,
+        "hits": 0,
+        "against": 0,
+        "reactions": 0,
+        "quiet": 2,
+        "hit_rate": null,
+        "reaction_rate": 0.0,
+        "label": "unproven"
+      },
+      "cat:exchange:ybit": {
+        "scored": 14,
+        "hits": 7,
+        "against": 0,
+        "reactions": 0,
+        "quiet": 7,
+        "hit_rate": 1.0,
+        "reaction_rate": 0.5,
+        "label": "unproven"
+      },
+      "cat:macro:inflation": {
+        "scored": 16,
+        "hits": 0,
+        "against": 0,
+        "reactions": 5,
+        "quiet": 11,
+        "hit_rate": null,
+        "reaction_rate": 0.312,
+        "label": "unproven"
+      },
+      "cat:macro:federal reserve": {
+        "scored": 42,
+        "hits": 0,
+        "against": 0,
+        "reactions": 16,
+        "quiet": 26,
+        "hit_rate": null,
+        "reaction_rate": 0.381,
+        "label": "proven"
+      },
+      "dir:bullish:rall": {
+        "scored": 4,
+        "hits": 0,
+        "against": 0,
+        "reactions": 0,
+        "quiet": 4,
+        "hit_rate": null,
+        "reaction_rate": 0.0,
+        "label": "unproven"
+      },
+      "cat:exchange:inance": {
+        "scored": 18,
+        "hits": 0,
+        "against": 0,
+        "reactions": 1,
+        "quiet": 17,
+        "hit_rate": null,
+        "reaction_rate": 0.056,
+        "label": "unproven"
+      },
+      "cat:etf:etfs": {
+        "scored": 18,
+        "hits": 0,
+        "against": 3,
+        "reactions": 0,
+        "quiet": 15,
+        "hit_rate": 0.0,
+        "reaction_rate": 0.167,
+        "label": "unproven"
+      },
+      "dir:bullish:adopts?": {
+        "scored": 14,
+        "hits": 0,
+        "against": 2,
+        "reactions": 0,
+        "quiet": 12,
+        "hit_rate": 0.0,
+        "reaction_rate": 0.143,
+        "label": "unproven"
+      },
+      "dir:mixed:bull=rall|bear=outflows?": {
+        "scored": 4,
+        "hits": 0,
+        "against": 0,
+        "reactions": 2,
+        "quiet": 2,
+        "hit_rate": null,
+        "reaction_rate": 0.5,
+        "label": "unproven"
+      },
+      "cat:regulation:congress": {
+        "scored": 14,
+        "hits": 0,
+        "against": 0,
+        "reactions": 6,
+        "quiet": 8,
+        "hit_rate": null,
+        "reaction_rate": 0.429,
+        "label": "unproven"
+      },
+      "cat:exchange:kraken": {
+        "scored": 42,
+        "hits": 0,
+        "against": 3,
+        "reactions": 8,
+        "quiet": 31,
+        "hit_rate": 0.0,
+        "reaction_rate": 0.262,
+        "label": "proven"
+      },
+      "cat:market_structure:liquidation": {
+        "scored": 2,
+        "hits": 0,
+        "against": 0,
+        "reactions": 0,
+        "quiet": 2,
+        "hit_rate": null,
+        "reaction_rate": 0.0,
+        "label": "unproven"
+      },
+      "dir:bullish:climbs?": {
+        "scored": 2,
+        "hits": 0,
+        "against": 0,
+        "reactions": 0,
+        "quiet": 2,
+        "hit_rate": null,
+        "reaction_rate": 0.0,
+        "label": "unproven"
+      },
+      "coin:BTC:tc": {
+        "scored": 2,
+        "hits": 0,
+        "against": 0,
+        "reactions": 0,
+        "quiet": 2,
+        "hit_rate": null,
+        "reaction_rate": 0.0,
+        "label": "unproven"
+      },
+      "dir:mixed:bull=rises?|bear=hack": {
+        "scored": 14,
+        "hits": 0,
+        "against": 0,
+        "reactions": 11,
+        "quiet": 3,
+        "hit_rate": null,
+        "reaction_rate": 0.786,
+        "label": "unproven"
+      },
+      "coin:ETH:ether": {
+        "scored": 4,
+        "hits": 0,
+        "against": 1,
+        "reactions": 0,
+        "quiet": 3,
+        "hit_rate": 0.0,
+        "reaction_rate": 0.25,
+        "label": "unproven"
+      },
+      "dir:bearish:outflows?": {
+        "scored": 4,
+        "hits": 0,
+        "against": 1,
+        "reactions": 0,
+        "quiet": 3,
+        "hit_rate": 0.0,
+        "reaction_rate": 0.25,
+        "label": "unproven"
+      },
+      "dir:mixed:bull=adopts?|bear=an": {
+        "scored": 14,
+        "hits": 0,
+        "against": 0,
+        "reactions": 6,
+        "quiet": 8,
+        "hit_rate": null,
+        "reaction_rate": 0.429,
+        "label": "unproven"
+      },
+      "cat:market_structure:open interest": {
+        "scored": 2,
+        "hits": 0,
+        "against": 0,
+        "reactions": 0,
+        "quiet": 2,
+        "hit_rate": null,
+        "reaction_rate": 0.0,
+        "label": "unproven"
+      },
+      "dir:bullish:record high": {
+        "scored": 2,
+        "hits": 0,
+        "against": 0,
+        "reactions": 0,
+        "quiet": 2,
+        "hit_rate": null,
+        "reaction_rate": 0.0,
+        "label": "unproven"
+      },
+      "cat:exchange:okx": {
+        "scored": 14,
+        "hits": 0,
+        "against": 0,
+        "reactions": 4,
+        "quiet": 10,
+        "hit_rate": null,
+        "reaction_rate": 0.286,
+        "label": "unproven"
+      },
+      "coin:HYPE:hyperliquid": {
+        "scored": 2,
+        "hits": 1,
+        "against": 1,
+        "reactions": 0,
+        "quiet": 0,
+        "hit_rate": 0.5,
+        "reaction_rate": 1.0,
+        "label": "unproven"
+      },
+      "cat:regulation:ill": {
+        "scored": 14,
+        "hits": 0,
+        "against": 0,
+        "reactions": 2,
+        "quiet": 12,
+        "hit_rate": null,
+        "reaction_rate": 0.143,
+        "label": "unproven"
+      }
+    }
+  },
+  "lead_items": [
+    "40ef57f37e7ebf52",
+    "14a435aee2cb33bc",
+    "9415886a231dd1bc",
+    "d07b7bba3c55d381",
+    "85f498ab727f5ef6",
+    "4e67174fa9be66aa",
+    "e91f0aebeeeac455",
+    "14f9353e756f6c2a",
+    "a23a7a90bf81c519",
+    "ea458af3db7da51c"
+  ],
+  "items": [
+    {
+      "id": "88ff9f4a6975e1b0",
+      "title": "Bitcoin Developers Publish Waystone Proposal to Upgrade Bitcoin\u2019s Cryptography, Dropping Tripwire",
+      "url": "https://bitcoinmagazine.com/news/bitcoin-developers-publish-waystone",
+      "source": "Bitcoin Magazine",
+      "sources": [
+        "Bitcoin Magazine"
+      ],
+      "tier": 3,
+      "published_at": "2026-12-18T16:30:00Z",
+      "published_et": "2026-12-18 16:30 UTC",
+      "coins": [
+        "BTC"
+      ],
+      "market_wide": false,
+      "category": "protocol",
+      "direction": "unrated",
+      "rules": [
+        "coin:BTC:itcoin",
+        "cat:protocol:upgrade",
+        "dir:unrated:no-wording-match"
+      ],
+      "rank_score": 0.2,
+      "source_score": {
+        "label": "unproven",
+        "scored": 14,
+        "hit_rate": 0.0,
+        "reaction_rate": 0.286
+      }
+    },
+    {
+      "id": "8b44bf807e9224e3",
+      "title": "I\u2019d still keep buying BTC if it fell back to $1. So what scares me about this Bitcoin bear market?",
+      "url": "https://cryptoslate.com/bitcoin-was-also-down-65-this-far-into-the-last-bear-market-why-does-it-feel-so-much-worse-now/",
+      "source": "CryptoSlate",
+      "sources": [
+        "CryptoSlate"
+      ],
+      "tier": 3,
+      "published_at": "2026-12-18T16:05:42Z",
+      "published_et": "2026-12-18 16:05 UTC",
+      "coins": [
+        "BTC"
+      ],
+      "market_wide": false,
+      "category": "other",
+      "direction": "bearish",
+      "rules": [
+        "coin:BTC:itcoin",
+        "cat:other:default",
+        "dir:bearish:falls?"
+      ],
+      "rank_score": 0.17,
+      "source_score": {
+        "label": "proven",
+        "scored": 53,
+        "hit_rate": 0.0,
+        "reaction_rate": 0.17
+      }
+    },
+    {
+      "id": "0a6fa8c480f5c0c7",
+      "title": "Block (XYZ) Charged With Bank Secrecy Act Violation, Agrees to $964 Million Cash App Deal",
+      "url": "https://bitcoinmagazine.com/news/block-xyz-charged-with-bank-secrecy",
+      "source": "Bitcoin Magazine",
+      "sources": [
+        "Bitcoin Magazine"
+      ],
+      "tier": 3,
+      "published_at": "2026-12-18T15:45:00Z",
+      "published_et": "2026-12-18 15:45 UTC",
+      "coins": [
+        "BTC"
+      ],
+      "market_wide": false,
+      "category": "regulation",
+      "direction": "unrated",
+      "rules": [
+        "coin:BTC:itcoin",
+        "cat:regulation:charged",
+        "dir:unrated:no-wording-match"
+      ],
+      "rank_score": 0.287,
+      "source_score": {
+        "label": "unproven",
+        "scored": 14,
+        "hit_rate": 0.0,
+        "reaction_rate": 0.286
+      }
+    },
+    {
+      "id": "dafd59d329f7858f",
+      "title": "Bitcoin needs to reclaim $45,250 for some efficient miners to cover electricity costs",
+      "url": "https://cryptoslate.com/bitcoin-needs-to-reclaim-45250-for-some-efficient-miners-to-cover-electricity-costs/",
+      "source": "CryptoSlate",
+      "sources": [
+        "CryptoSlate"
+      ],
+      "tier": 3,
+      "published_at": "2026-12-18T15:00:02Z",
+      "published_et": "2026-12-18 15:00 UTC",
+      "coins": [
+        "BTC"
+      ],
+      "market_wide": false,
+      "category": "other",
+      "direction": "unrated",
+      "rules": [
+        "coin:BTC:itcoin",
+        "cat:other:default",
+        "dir:unrated:no-wording-match"
+      ],
+      "rank_score": 0.171,
+      "source_score": {
+        "label": "proven",
+        "scored": 53,
+        "hit_rate": 0.0,
+        "reaction_rate": 0.17
+      }
+    },
+    {
+      "id": "3b285c1d93bae5a2",
+      "title": "VanEck Says Bitcoin Whale Buying Is Address Migration, Not Accumulation",
+      "url": "https://bitcoinmagazine.com/news/vaneck-says-bitcoin-whale-buying",
+      "source": "Bitcoin Magazine",
+      "sources": [
+        "Bitcoin Magazine"
+      ],
+      "tier": 3,
+      "published_at": "2026-12-18T14:49:21Z",
+      "published_et": "2026-12-18 14:49 UTC",
+      "coins": [
+        "BTC"
+      ],
+      "market_wide": false,
+      "category": "market_structure",
+      "direction": "unrated",
+      "rules": [
+        "coin:BTC:itcoin",
+        "cat:market_structure:whale",
+        "dir:unrated:no-wording-match"
+      ],
+      "rank_score": 0.257,
+      "source_score": {
+        "label": "unproven",
+        "scored": 14,
+        "hit_rate": 0.0,
+        "reaction_rate": 0.286
+      }
+    },
+    {
+      "id": "b431ea497743c593",
+      "title": "Here\u2019s what happened in crypto today",
+      "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "sources": [
+        "Cointelegraph"
+      ],
+      "tier": 3,
+      "published_at": "2026-12-18T14:43:56Z",
+      "published_et": "2026-12-18 14:43 UTC",
+      "coins": [
+        "BTC"
+      ],
+      "market_wide": false,
+      "category": "other",
+      "direction": "unrated",
+      "rules": [
+        "coin:BTC:itcoin",
+        "cat:other:default",
+        "dir:unrated:no-wording-match"
+      ],
+      "rank_score": 0.421,
+      "source_score": {
+        "label": "proven",
+        "scored": 231,
+        "hit_rate": 0.5,
+        "reaction_rate": 0.342
+      }
+    },
+    {
+      "id": "d09aa3507b145619",
+      "title": "Bitget secures Dubai license for spot and margin crypto trading",
+      "url": "https://cointelegraph.com/news/bitget-receives-full-vasp-license-dubais-vara?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "sources": [
+        "Cointelegraph"
+      ],
+      "tier": 3,
+      "published_at": "2026-12-18T14:35:31Z",
+      "published_et": "2026-12-18 14:35 UTC",
+      "coins": [
+        "BTC",
+        "ETH",
+        "SOL",
+        "XRP",
+        "DOGE",
+        "HYPE",
+        "BNB"
+      ],
+      "market_wide": true,
+      "category": "other",
+      "direction": "bullish",
+      "rules": [
+        "scope:market-wide",
+        "cat:other:default",
+        "dir:bullish:approv"
+      ],
+      "rank_score": 0.444,
+      "source_score": {
+        "label": "proven",
+        "scored": 231,
+        "hit_rate": 0.5,
+        "reaction_rate": 0.342
+      }
+    },
+    {
+      "id": "0456e27218a1280d",
+      "title": "Bitcoin Price Falls Below $44,000 as Micron Slides and Bank of Japan Hikes Rates",
+      "url": "https://bitcoinmagazine.com/markets/bitcoin-price-falls-below-44000-as-micron",
+      "source": "Bitcoin Magazine",
+      "sources": [
+        "Bitcoin Magazine"
+      ],
+      "tier": 3,
+      "published_at": "2026-12-18T14:03:57Z",
+      "published_et": "2026-12-18 14:03 UTC",
+      "coins": [
+        "BTC"
+      ],
+      "market_wide": false,
+      "category": "other",
+      "direction": "bearish",
+      "rules": [
+        "coin:BTC:itcoin",
+        "cat:other:default",
+        "dir:bearish:falls?"
+      ],
+      "rank_score": 0.341,
+      "source_score": {
+        "label": "unproven",
+        "scored": 14,
+        "hit_rate": 0.0,
+        "reaction_rate": 0.286
+      }
+    },
+    {
+      "id": "7afde620551d0ec5",
+      "title": "Standard Chartered sticks with bullish Arbitrum outlook despite crypto selloff",
+      "url": "https://www.theblock.co/news/markets/2026-12-18-standard-chartered-sticks-with-bullish-arbitrum-outlook-despite-crypto-selloff-456108",
+      "source": "The Block",
+      "sources": [
+        "The Block"
+      ],
+      "tier": 2,
+      "published_at": "2026-12-18T14:00:00Z",
+      "published_et": "2026-12-18 14:00 UTC",
+      "coins": [
+        "BTC"
+      ],
+      "market_wide": false,
+      "category": "other",
+      "direction": "bullish",
+      "rules": [
+        "coin:BTC:itcoin",
+        "cat:other:default",
+        "dir:bullish:ullish"
+      ],
+      "rank_score": 0.398,
+      "source_score": {
+        "label": "proven",
+        "scored": 168,
+        "hit_rate": 0.455,
+        "reaction_rate": 0.25
+      }
+    },
+    {
+      "id": "4a0e3bff85c207d3",
+      "title": "Bittensor moves validators to post-quantum signatures, can activate emergency switch in under five minutes",
+      "url": "https://www.theblock.co/news/ecosystems/2026-12-18-bittensor-moves-validators-to-post-quantum-signatures-can-activate-emergency-switch-in-under-five-minutes-456121",
+      "source": "The Block",
+      "sources": [
+        "The Block"
+      ],
+      "tier": 2,
+      "published_at": "2026-12-18T14:00:00Z",
+      "published_et": "2026-12-18 14:00 UTC",
+      "coins": [
+        "BTC",
+        "ETH",
+        "SOL",
+        "XRP",
+        "DOGE",
+        "HYPE",
+        "BNB"
+      ],
+      "market_wide": true,
+      "category": "protocol",
+      "direction": "unrated",
+      "rules": [
+        "scope:market-wide",
+        "cat:protocol:validator",
+        "dir:unrated:no-wording-match"
+      ],
+      "rank_score": 0.359,
+      "source_score": {
+        "label": "proven",
+        "scored": 168,
+        "hit_rate": 0.455,
+        "reaction_rate": 0.25
+      }
+    },
+    {
+      "id": "bd9e722d0710a1be",
+      "title": "JPMorgan Says Bitcoin Positioning Turns Bearish on Quantum Fears as Dimon Sets July Target",
+      "url": "https://bitcoinmagazine.com/news/jpmorgan-says-bitcoin-positioning-bearish",
+      "source": "Bitcoin Magazine",
+      "sources": [
+        "Bitcoin Magazine"
+      ],
+      "tier": 3,
+      "published_at": "2026-12-18T13:54:50Z",
+      "published_et": "2026-12-18 13:54 UTC",
+      "coins": [
+        "BTC"
+      ],
+      "market_wide": false,
+      "category": "other",
+      "direction": "bearish",
+      "rules": [
+        "coin:BTC:itcoin",
+        "cat:other:default",
+        "dir:bearish:earish"
+      ],
+      "rank_score": 0.341,
+      "source_score": {
+        "label": "unproven",
+        "scored": 14,
+        "hit_rate": 0.0,
+        "reaction_rate": 0.286
+      }
+    },
+    {
+      "id": "e6b4a6d22cf48c8a",
+      "title": "World Liberty Financial agrees to pay $36.5K in Justin Sun legal costs",
+      "url": "https://cointelegraph.com/news/world-liberty-pay-365k-justin-sun-legal-fees?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "sources": [
+        "Cointelegraph"
+      ],
+      "tier": 3,
+      "published_at": "2026-12-18T13:51:47Z",
+      "published_et": "2026-12-18 13:51 UTC",
+      "coins": [
+        "BTC",
+        "ETH",
+        "SOL",
+        "XRP",
+        "DOGE",
+        "HYPE",
+        "BNB"
+      ],
+      "market_wide": true,
+      "category": "regulation",
+      "direction": "unrated",
+      "rules": [
+        "scope:market-wide",
+        "cat:regulation:sanction",
+        "dir:unrated:no-wording-match"
+      ],
+      "rank_score": 0.414,
+      "source_score": {
+        "label": "proven",
+        "scored": 231,
+        "hit_rate": 0.5,
+        "reaction_rate": 0.342
+      }
+    },
+    {
+      "id": "2784afc7cd7ece90",
+      "title": "Bitcoin ETFs bleed $1.15 billion in six days as Ethereum attracts fresh capital",
+      "url": "https://cryptoslate.com/bitcoin-etfs-bleed-1-15-billion-in-six-days-as-ethereum-attracts-fresh-capital/",
+      "source": "CryptoSlate",
+      "sources": [
+        "CryptoSlate"
+      ],
+      "tier": 3,
+      "published_at": "2026-12-18T13:50:26Z",
+      "published_et": "2026-12-18 13:50 UTC",
+      "coins": [
+        "BTC",
+        "ETH"
+      ],
+      "market_wide": false,
+      "category": "etf",
+      "direction": "bullish",
+      "rules": [
+        "coin:BTC:itcoin",
+        "coin:ETH:ethereum",
+        "cat:etf:etf",
+        "dir:bullish:inflows?"
+      ],
+      "rank_score": 0.081,
+      "source_score": {
+        "label": "proven",
+        "scored": 53,
+        "hit_rate": 0.0,
+        "reaction_rate": 0.17
+      }
+    },
+    {
+      "id": "0f6d24d770e46fe7",
+      "title": "SEC Publishes Updated Market Statistics, Highlighting Increases in Proceeds Raised From IPO and Follow-On Offerings",
+      "url": "https://www.sec.gov/newsroom/press-releases/2026-135-sec-publishes-updated-market-statistics-highlighting-increases-proceeds-raised-ipo-follow-offerings",
+      "source": "SEC",
+      "sources": [
+        "SEC"
+      ],
+      "tier": 1,
+      "published_at": "2026-12-18T13:50:00Z",
+      "published_et": "2026-12-18 13:50 UTC",
+      "coins": [
+        "BTC",
+        "ETH",
+        "SOL",
+        "XRP",
+        "DOGE",
+        "HYPE",
+        "BNB"
+      ],
+      "market_wide": true,
+      "category": "regulation",
+      "direction": "unrated",
+      "rules": [
+        "scope:market-wide",
+        "cat:regulation:sec",
+        "dir:unrated:no-wording-match"
+      ],
+      "rank_score": 0.328,
+      "source_score": {
+        "label": "unproven",
+        "scored": 7,
+        "hit_rate": null,
+        "reaction_rate": 0.571
+      }
+    },
+    {
+      "id": "0fe753c7b8203e43",
+      "title": "North Korean Hackers Posed as Crypto Firm 'CITA Lab' to Target DevOps Staff: FBI",
+      "url": "https://decrypt.co/385371/north-korean-hackers-posed-as-crypto-firm-cita-lab-to-target-devops-staff-fbi",
+      "source": "Decrypt",
+      "sources": [
+        "Decrypt"
+      ],
+      "tier": 3,
+      "published_at": "2026-12-18T13:18:36Z",
+      "published_et": "2026-12-18 13:18 UTC",
+      "coins": [
+        "BTC",
+        "ETH",
+        "SOL",
+        "XRP",
+        "DOGE",
+        "HYPE",
+        "BNB"
+      ],
+      "market_wide": true,
+      "category": "other",
+      "direction": "bearish",
+      "rules": [
+        "scope:market-wide",
+        "cat:other:default",
+        "dir:bearish:hack"
+      ],
+      "rank_score": 0.357,
+      "source_score": {
+        "label": "proven",
+        "scored": 161,
+        "hit_rate": 0.316,
+        "reaction_rate": 0.41
+      }
+    },
+    {
+      "id": "719e087891e268cf",
+      "title": "Morning Minute: Anthropic Offers $100M to Test Claude\u2019s Biology Ideas",
+      "url": "https://decrypt.co/385368/morning-minute-anthropic-offers-100m-to-test-claudes-biology-ideas",
+      "source": "Decrypt",
+      "sources": [
+        "Decrypt"
+      ],
+      "tier": 3,
+      "published_at": "2026-12-18T13:07:43Z",
+      "published_et": "2026-12-18 13:07 UTC",
+      "coins": [
+        "BTC",
+        "ETH",
+        "SOL",
+        "XRP",
+        "DOGE",
+        "HYPE",
+        "BNB"
+      ],
+      "market_wide": true,
+      "category": "other",
+      "direction": "unrated",
+      "rules": [
+        "scope:market-wide",
+        "cat:other:default",
+        "dir:unrated:no-wording-match"
+      ],
+      "rank_score": 0.34,
+      "source_score": {
+        "label": "proven",
+        "scored": 161,
+        "hit_rate": 0.316,
+        "reaction_rate": 0.41
+      }
+    },
+    {
+      "id": "b5248c7b5e9f1128",
+      "title": "Why Bitcoin's $40K Zone Is 'A Level to Watch Rather Than a Line to Defend'",
+      "url": "https://decrypt.co/385365/why-bitcoins-40k-zone-is-a-level-to-watch-rather-than-a-line-to-defend",
+      "source": "Decrypt",
+      "sources": [
+        "Decrypt"
+      ],
+      "tier": 3,
+      "published_at": "2026-12-18T12:55:58Z",
+      "published_et": "2026-12-18 12:55 UTC",
+      "coins": [
+        "BTC"
+      ],
+      "market_wide": false,
+      "category": "other",
+      "direction": "unrated",
+      "rules": [
+        "coin:BTC:itcoin",
+        "cat:other:default",
+        "dir:unrated:no-wording-match"
+      ],
+      "rank_score": 0.329,
+      "source_score": {
+        "label": "proven",
+        "scored": 161,
+        "hit_rate": 0.316,
+        "reaction_rate": 0.41
+      }
+    },
+    {
+      "id": "fa91ea7e59ac6d1b",
+      "title": "Japan\u2019s interest rates hit 1.5% but Bitcoin\u2019s bigger risk could be a stronger yen",
+      "url": "https://cryptoslate.com/japans-interest-rates-hit-1-5-but-bitcoins-bigger-risk-could-be-a-stronger-yen/",
+      "source": "CryptoSlate",
+      "sources": [
+        "CryptoSlate"
+      ],
+      "tier": 3,
+      "published_at": "2026-12-18T12:30:46Z",
+      "published_et": "2026-12-18 12:30 UTC",
+      "coins": [
+        "BTC"
+      ],
+      "market_wide": false,
+      "category": "macro",
+      "direction": "unrated",
+      "rules": [
+        "coin:BTC:itcoin",
+        "cat:macro:interest rate",
+        "dir:unrated:no-wording-match"
+      ],
+      "rank_score": 0.154,
+      "source_score": {
+        "label": "proven",
+        "scored": 53,
+        "hit_rate": 0.0,
+        "reaction_rate": 0.17
+      }
+    },
+    {
+      "id": "e91f0aebeeeac455",
+      "title": "Bitcoin\u2019s year in summary: More pain, less gain",
+      "url": "https://www.coindesk.com/daybook-us/2026/12/18/bitcoin-s-year-in-summary-more-pain-less-gain",
+      "source": "CoinDesk",
+      "sources": [
+        "CoinDesk"
+      ],
+      "tier": 2,
+      "published_at": "2026-12-18T12:22:40Z",
+      "published_et": "2026-12-18 12:22 UTC",
+      "coins": [
+        "BTC"
+      ],
+      "market_wide": false,
+      "category": "other",
+      "direction": "bullish",
+      "rules": [
+        "coin:BTC:itcoin",
+        "cat:other:default",
+        "dir:bullish:gains?"
+      ],
+      "rank_score": 0.67,
+      "source_score": {
+        "label": "proven",
+        "scored": 114,
+        "hit_rate": 1.0,
+        "reaction_rate": 0.272
+      }
+    },
+    {
+      "id": "918a0ab31aa07ebb",
+      "title": "Aave weighs $53M treasury contribution to clear Kelp debt on Ethereum",
+      "url": "https://cointelegraph.com/news/aave-weighs-treasury-contribution-clear-kelp-exploit-debt?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "sources": [
+        "Cointelegraph"
+      ],
+      "tier": 3,
+      "published_at": "2026-12-18T12:00:07Z",
+      "published_et": "2026-12-18 12:00 UTC",
+      "coins": [
+        "ETH"
+      ],
+      "market_wide": false,
+      "category": "macro",
+      "direction": "bearish",
+      "rules": [
+        "coin:ETH:ethereum",
+        "cat:macro:treasury",
+        "dir:bearish:sell-off"
+      ],
+      "rank_score": 0.406,
+      "source_score": {
+        "label": "proven",
+        "scored": 231,
+        "hit_rate": 0.5,
+        "reaction_rate": 0.342
+      }
+    },
+    {
+      "id": "4cf266a36a417c3a",
+      "title": "Bitcoin Developers Drop 'Tripwire' in Revised Quantum-Era Upgrade Plan Dubbed 'Waystone'",
+      "url": "https://decrypt.co/385362/bitcoin-developers-drop-tripwire-in-revised-quantum-era-upgrade-plan-dubbed-waystone",
+      "source": "Decrypt",
+      "sources": [
+        "Decrypt"
+      ],
+      "tier": 3,
+      "published_at": "2026-12-18T11:40:30Z",
+      "published_et": "2026-12-18 11:40 UTC",
+      "coins": [
+        "BTC"
+      ],
+      "market_wide": false,
+      "category": "protocol",
+      "direction": "bearish",
+      "rules": [
+        "coin:BTC:itcoin",
+        "cat:protocol:upgrade",
+        "dir:bearish:drops?"
+      ],
+      "rank_score": 0.243,
+      "source_score": {
+        "label": "proven",
+        "scored": 161,
+        "hit_rate": 0.316,
+        "reaction_rate": 0.41
+      }
+    },
+    {
+      "id": "dfcac6862754dae8",
+      "title": "Solana is racing to protect crypto exchange deposits from future quantum attacks",
+      "url": "https://cryptoslate.com/solana-is-racing-to-protect-crypto-exchange-deposits-from-future-quantum-attacks/",
+      "source": "CryptoSlate",
+      "sources": [
+        "CryptoSlate"
+      ],
+      "tier": 3,
+      "published_at": "2026-12-18T11:20:29Z",
+      "published_et": "2026-12-18 11:20 UTC",
+      "coins": [
+        "SOL"
+      ],
+      "market_wide": false,
+      "category": "exchange",
+      "direction": "unrated",
+      "rules": [
+        "coin:SOL:solana",
+        "cat:exchange:exchange",
+        "dir:unrated:no-wording-match"
+      ],
+      "rank_score": 0.141,
+      "source_score": {
+        "label": "proven",
+        "scored": 53,
+        "hit_rate": 0.0,
+        "reaction_rate": 0.17
+      }
+    },
+    {
+      "id": "20ae2c8cb6bc5f5f",
+      "title": "Japan\u2019s ruling parties propose easing tax reporting for trust-type stablecoins, paving the way for open onchain circulation",
+      "url": "https://www.theblock.co/news/regulation/2026-12-18-japan-tax-reporting-trust-type-stablecoins-456092",
+      "source": "The Block",
+      "sources": [
+        "The Block"
+      ],
+      "tier": 2,
+      "published_at": "2026-12-18T11:17:06Z",
+      "published_et": "2026-12-18 11:17 UTC",
+      "coins": [
+        "BTC",
+        "ETH",
+        "SOL",
+        "XRP",
+        "DOGE",
+        "HYPE",
+        "BNB"
+      ],
+      "market_wide": true,
+      "category": "other",
+      "direction": "unrated",
+      "rules": [
+        "scope:market-wide",
+        "cat:other:default",
+        "dir:unrated:no-wording-match"
+      ],
+      "rank_score": 0.409,
+      "source_score": {
+        "label": "proven",
+        "scored": 168,
+        "hit_rate": 0.455,
+        "reaction_rate": 0.25
+      }
+    },
+    {
+      "id": "01f24b0c24d4c240",
+      "title": "OKX credits regulated derivatives for its European volume surge",
+      "url": "https://cointelegraph.com/news/perps-okx-22x-surge-europe-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "sources": [
+        "Cointelegraph"
+      ],
+      "tier": 3,
+      "published_at": "2026-12-18T11:03:17Z",
+      "published_et": "2026-12-18 11:03 UTC",
+      "coins": [
+        "BTC",
+        "ETH",
+        "SOL",
+        "XRP",
+        "DOGE",
+        "HYPE",
+        "BNB"
+      ],
+      "market_wide": true,
+      "category": "exchange",
+      "direction": "bullish",
+      "rules": [
+        "scope:market-wide",
+        "cat:exchange:coinbase",
+        "dir:bullish:surge"
+      ],
+      "rank_score": 0.385,
+      "source_score": {
+        "label": "proven",
+        "scored": 231,
+        "hit_rate": 0.5,
+        "reaction_rate": 0.342
+      }
+    },
+    {
+      "id": "46b4e0862c4e38ba",
+      "title": "Four dormant Bitcoin addresses move nearly $92 million in BTC for the first time in over a decade",
+      "url": "https://www.theblock.co/news/markets/2026-12-18-four-dormant-bitcoin-addresses-move-nearly-92-million-in-btc-for-the-first-time-in-over-a-decade-456093",
+      "source": "The Block",
+      "sources": [
+        "The Block"
+      ],
+      "tier": 2,
+      "published_at": "2026-12-18T10:42:08Z",
+      "published_et": "2026-12-18 10:42 UTC",
+      "coins": [
+        "BTC"
+      ],
+      "market_wide": false,
+      "category": "other",
+      "direction": "unrated",
+      "rules": [
+        "coin:BTC:itcoin",
+        "cat:other:default",
+        "dir:unrated:no-wording-match"
+      ],
+      "rank_score": 0.399,
+      "source_score": {
+        "label": "proven",
+        "scored": 168,
+        "hit_rate": 0.455,
+        "reaction_rate": 0.25
+      }
+    },
+    {
+      "id": "14f9353e756f6c2a",
+      "title": "Live updates: Bitcoin pulls off worst levels as stocks edge higher",
+      "url": "https://www.coindesk.com/tech/2026/12/18/live-updates-bitcoin-slips-to-usd44-000-as-tech-stocks-hold-most-of-thursday-s-gains",
+      "source": "CoinDesk",
+      "sources": [
+        "CoinDesk"
+      ],
+      "tier": 2,
+      "published_at": "2026-12-18T10:37:46Z",
+      "published_et": "2026-12-18 10:37 UTC",
+      "coins": [
+        "BTC"
+      ],
+      "market_wide": false,
+      "category": "other",
+      "direction": "bullish",
+      "rules": [
+        "coin:BTC:itcoin",
+        "cat:other:default",
+        "dir:bullish:gains?"
+      ],
+      "rank_score": 0.67,
+      "source_score": {
+        "label": "proven",
+        "scored": 114,
+        "hit_rate": 1.0,
+        "reaction_rate": 0.272
+      }
+    },
+    {
+      "id": "60fcd7f64405f6ee",
+      "title": "Lutnick Expects Indictment 'Very Soon' for Alice Huang, Woman at Center of Nvidia Scandal",
+      "url": "https://decrypt.co/385359/lutnick-expects-indictment-very-soon-for-alice-huang-woman-at-center-of-nvidia-scandal",
+      "source": "Decrypt",
+      "sources": [
+        "Decrypt"
+      ],
+      "tier": 3,
+      "published_at": "2026-12-18T10:31:02Z",
+      "published_et": "2026-12-18 10:31 UTC",
+      "coins": [
+        "BTC",
+        "ETH",
+        "SOL",
+        "XRP",
+        "DOGE",
+        "HYPE",
+        "BNB"
+      ],
+      "market_wide": true,
+      "category": "regulation",
+      "direction": "unrated",
+      "rules": [
+        "scope:market-wide",
+        "cat:regulation:senate",
+        "dir:unrated:no-wording-match"
+      ],
+      "rank_score": 0.317,
+      "source_score": {
+        "label": "proven",
+        "scored": 161,
+        "hit_rate": 0.316,
+        "reaction_rate": 0.41
+      }
+    },
+    {
+      "id": "8ceb831f83721ed4",
+      "title": "KuCoin faces EU transaction ban as customers race against January 7 withdrawal deadline",
+      "url": "https://cryptoslate.com/kucoin-faces-eu-transaction-ban-as-customers-race-against-january-7-withdrawal-deadline/",
+      "source": "CryptoSlate",
+      "sources": [
+        "CryptoSlate"
+      ],
+      "tier": 3,
+      "published_at": "2026-12-18T10:00:01Z",
+      "published_et": "2026-12-18 10:00 UTC",
+      "coins": [
+        "BTC",
+        "ETH",
+        "SOL",
+        "XRP",
+        "DOGE",
+        "HYPE",
+        "BNB"
+      ],
+      "market_wide": true,
+      "category": "regulation",
+      "direction": "bearish",
+      "rules": [
+        "scope:market-wide",
+        "cat:regulation:an",
+        "dir:bearish:an"
+      ],
+      "rank_score": 0.144,
+      "source_score": {
+        "label": "proven",
+        "scored": 53,
+        "hit_rate": 0.0,
+        "reaction_rate": 0.17
+      }
+    },
+    {
+      "id": "68a2fcf339e867d1",
+      "title": "Bitcoin developers unveil \u2018Waystone\u2019 to protect BTC from quantum theft",
+      "url": "https://cointelegraph.com/news/bitcoin-developers-controversial-quantum-security-plan-waystone?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "sources": [
+        "Cointelegraph"
+      ],
+      "tier": 3,
+      "published_at": "2026-12-18T09:54:19Z",
+      "published_et": "2026-12-18 09:54 UTC",
+      "coins": [
+        "BTC"
+      ],
+      "market_wide": false,
+      "category": "other",
+      "direction": "unrated",
+      "rules": [
+        "coin:BTC:itcoin",
+        "cat:other:default",
+        "dir:unrated:no-wording-match"
+      ],
+      "rank_score": 0.421,
+      "source_score": {
+        "label": "proven",
+        "scored": 231,
+        "hit_rate": 0.5,
+        "reaction_rate": 0.342
+      }
+    },
+    {
+      "id": "5fa540d5fd6339ee",
+      "title": "FBI says TraderTraitor used fake company to target crypto firms as North Korean thefts near $8 billion",
+      "url": "https://www.theblock.co/news/regulation/2026-12-18-fbi-tradertraitor-fake-company-north-korean-thefts-456080",
+      "source": "The Block",
+      "sources": [
+        "The Block"
+      ],
+      "tier": 2,
+      "published_at": "2026-12-18T09:19:56Z",
+      "published_et": "2026-12-18 09:19 UTC",
+      "coins": [
+        "BTC",
+        "ETH",
+        "SOL",
+        "XRP",
+        "DOGE",
+        "HYPE",
+        "BNB"
+      ],
+      "market_wide": true,
+      "category": "other",
+      "direction": "bearish",
+      "rules": [
+        "scope:market-wide",
+        "cat:other:default",
+        "dir:bearish:hack"
+      ],
+      "rank_score": 0.426,
+      "source_score": {
+        "label": "proven",
+        "scored": 168,
+        "hit_rate": 0.455,
+        "reaction_rate": 0.25
+      }
+    },
+    {
+      "id": "486c920c9d570aef",
+      "title": "A $2.7 billion ETF attracted just $1 in tokenized assets for every $500,000 under management",
+      "url": "https://cryptoslate.com/a-2-7-billion-etf-attracted-just-1-in-tokenized-assets-for-every-500000-under-management/",
+      "source": "CryptoSlate",
+      "sources": [
+        "CryptoSlate"
+      ],
+      "tier": 3,
+      "published_at": "2026-12-18T08:55:36Z",
+      "published_et": "2026-12-18 08:55 UTC",
+      "coins": [
+        "BTC",
+        "ETH",
+        "SOL",
+        "XRP",
+        "DOGE",
+        "HYPE",
+        "BNB"
+      ],
+      "market_wide": true,
+      "category": "etf",
+      "direction": "unrated",
+      "rules": [
+        "scope:market-wide",
+        "cat:etf:etf",
+        "dir:unrated:no-wording-match"
+      ],
+      "rank_score": 0.095,
+      "source_score": {
+        "label": "proven",
+        "scored": 53,
+        "hit_rate": 0.0,
+        "reaction_rate": 0.17
+      }
+    },
+    {
+      "id": "3f38fe7156b9e4fe",
+      "title": "Bank of Japan lifts rates to 31-year high as global tightening picks up",
+      "url": "https://www.coindesk.com/markets/2026/12/18/bank-of-japan-lift-rates-to-31-year-high-as-global-tightening-continues-bitcoin-barely-budges",
+      "source": "CoinDesk",
+      "sources": [
+        "CoinDesk"
+      ],
+      "tier": 2,
+      "published_at": "2026-12-18T07:52:10Z",
+      "published_et": "2026-12-18 07:52 UTC",
+      "coins": [
+        "BTC"
+      ],
+      "market_wide": false,
+      "category": "macro",
+      "direction": "unrated",
+      "rules": [
+        "coin:BTC:itcoin",
+        "cat:macro:rate hike",
+        "dir:unrated:no-wording-match"
+      ],
+      "rank_score": 0.654,
+      "source_score": {
+        "label": "proven",
+        "scored": 114,
+        "hit_rate": 1.0,
+        "reaction_rate": 0.272
+      }
+    },
+    {
+      "id": "7c85bfac8a8555b6",
+      "title": "Ether reclaims No. 2 spot from USDT as Bitcoin slips below $45K",
+      "url": "https://cointelegraph.com/markets/ether-reclaims-usdt-largest-bitcoin-below?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "sources": [
+        "Cointelegraph"
+      ],
+      "tier": 3,
+      "published_at": "2026-12-18T07:24:15Z",
+      "published_et": "2026-12-18 07:24 UTC",
+      "coins": [
+        "BTC",
+        "ETH"
+      ],
+      "market_wide": false,
+      "category": "etf",
+      "direction": "bullish",
+      "rules": [
+        "coin:BTC:itcoin",
+        "coin:ETH:eth",
+        "cat:etf:etf",
+        "dir:bullish:inflows?"
+      ],
+      "rank_score": 0.322,
+      "source_score": {
+        "label": "proven",
+        "scored": 231,
+        "hit_rate": 0.5,
+        "reaction_rate": 0.342
+      }
+    },
+    {
+      "id": "f8922f5f4439a907",
+      "title": "Jack Dorsey\u2019s Block to pay $964 million to settle DOJ anti-money laundering charges",
+      "url": "https://www.theblock.co/news/regulation/2026-12-18-jack-dorsey-block-settle-charges-456074",
+      "source": "The Block",
+      "sources": [
+        "The Block"
+      ],
+      "tier": 2,
+      "published_at": "2026-12-18T06:12:39Z",
+      "published_et": "2026-12-18 06:12 UTC",
+      "coins": [
+        "BTC",
+        "ETH",
+        "SOL",
+        "XRP",
+        "DOGE",
+        "HYPE",
+        "BNB"
+      ],
+      "market_wide": true,
+      "category": "other",
+      "direction": "unrated",
+      "rules": [
+        "scope:market-wide",
+        "cat:other:default",
+        "dir:unrated:no-wording-match"
+      ],
+      "rank_score": 0.409,
+      "source_score": {
+        "label": "proven",
+        "scored": 168,
+        "hit_rate": 0.455,
+        "reaction_rate": 0.25
+      }
+    },
+    {
+      "id": "c6ea23553a025385",
+      "title": "JPMorgan says quantum fears turn bitcoin traders \u2018extremely bearish\u2019, Justin Drake warns of a more serious cryptographic attack, and more",
+      "url": "https://www.theblock.co/newsletters/the-daily/2026-12-18-jpmorgan-quantum-bitcoin-traders-extremely-bearish-justin-drake-warns-more-serious-cryptographic-attack-crypto-news-456033",
+      "source": "The Block",
+      "sources": [
+        "The Block"
+      ],
+      "tier": 2,
+      "published_at": "2026-12-18T05:40:00Z",
+      "published_et": "2026-12-18 05:40 UTC",
+      "coins": [
+        "BTC",
+        "ETH"
+      ],
+      "market_wide": false,
+      "category": "other",
+      "direction": "bearish",
+      "rules": [
+        "coin:BTC:itcoin",
+        "coin:ETH:ethereum",
+        "cat:other:default",
+        "dir:bearish:earish"
+      ],
+      "rank_score": 0.395,
+      "source_score": {
+        "label": "proven",
+        "scored": 168,
+        "hit_rate": 0.455,
+        "reaction_rate": 0.25
+      }
+    },
+    {
+      "id": "85f498ab727f5ef6",
+      "title": "Bitcoin developers pitch 'Waystone' to guard against quantum computers",
+      "url": "https://www.coindesk.com/tech/2026/12/18/bitcoin-developers-pitch-waystone-to-guard-against-quantum-computers",
+      "source": "CoinDesk",
+      "sources": [
+        "CoinDesk"
+      ],
+      "tier": 2,
+      "published_at": "2026-12-18T05:30:56Z",
+      "published_et": "2026-12-18 05:30 UTC",
+      "coins": [
+        "BTC"
+      ],
+      "market_wide": false,
+      "category": "other",
+      "direction": "unrated",
+      "rules": [
+        "coin:BTC:itcoin",
+        "cat:other:default",
+        "dir:unrated:no-wording-match"
+      ],
+      "rank_score": 0.671,
+      "source_score": {
+        "label": "proven",
+        "scored": 114,
+        "hit_rate": 1.0,
+        "reaction_rate": 0.272
+      }
+    },
+    {
+      "id": "3da5a2017817a512",
+      "title": "Bitcoin developers publish revised \u2018Waystone\u2019 quantum upgrade proposal following community pushback",
+      "url": "https://www.theblock.co/news/ecosystems/2026-12-17-bitcoin-developers-revise-post-quantum-upgrade-proposal-456053",
+      "source": "The Block",
+      "sources": [
+        "The Block"
+      ],
+      "tier": 2,
+      "published_at": "2026-12-18T04:44:13Z",
+      "published_et": "2026-12-18 04:44 UTC",
+      "coins": [
+        "BTC"
+      ],
+      "market_wide": false,
+      "category": "protocol",
+      "direction": "unrated",
+      "rules": [
+        "coin:BTC:itcoin",
+        "cat:protocol:upgrade",
+        "dir:unrated:no-wording-match"
+      ],
+      "rank_score": 0.327,
+      "source_score": {
+        "label": "proven",
+        "scored": 168,
+        "hit_rate": 0.455,
+        "reaction_rate": 0.25
+      }
+    },
+    {
+      "id": "35a582af38715bfd",
+      "title": "Crypto firms make case for flexibility in Ethereum\u2019s quantum upgrade",
+      "url": "https://cointelegraph.com/news/crypto-firms-make-case-for-flexibility-in-ethereums-quantum-upgrade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "sources": [
+        "Cointelegraph"
+      ],
+      "tier": 3,
+      "published_at": "2026-12-18T04:43:46Z",
+      "published_et": "2026-12-18 04:43 UTC",
+      "coins": [
+        "ETH"
+      ],
+      "market_wide": false,
+      "category": "regulation",
+      "direction": "unrated",
+      "rules": [
+        "coin:ETH:ethereum",
+        "cat:regulation:regulator",
+        "dir:unrated:no-wording-match"
+      ],
+      "rank_score": 0.401,
+      "source_score": {
+        "label": "proven",
+        "scored": 231,
+        "hit_rate": 0.5,
+        "reaction_rate": 0.342
+      }
+    },
+    {
+      "id": "cba756f925bc26f7",
+      "title": "Ethereum\u2019s January upgrade could leave stETH balances temporarily out of sync with staking rewards",
+      "url": "https://cryptoslate.com/ethereums-january-upgrade-could-leave-steth-balances-temporarily-out-of-sync-with-staking-rewards/",
+      "source": "CryptoSlate",
+      "sources": [
+        "CryptoSlate"
+      ],
+      "tier": 3,
+      "published_at": "2026-12-18T03:30:54Z",
+      "published_et": "2026-12-18 03:30 UTC",
+      "coins": [
+        "ETH"
+      ],
+      "market_wide": false,
+      "category": "protocol",
+      "direction": "unrated",
+      "rules": [
+        "coin:ETH:ethereum",
+        "cat:protocol:upgrade",
+        "dir:unrated:no-wording-match"
+      ],
+      "rank_score": 0.105,
+      "source_score": {
+        "label": "proven",
+        "scored": 53,
+        "hit_rate": 0.0,
+        "reaction_rate": 0.17
+      }
+    },
+    {
+      "id": "b2810f69d8913199",
+      "title": "\u2018No longer just a crypto company\u2019: Coinbase CEO Brian Armstrong declares agentic finance as new strategy focus",
+      "url": "https://www.theblock.co/news/business/2026-12-17-coinbase-ceo-brian-armstrong-declares-agentic-finance-456043",
+      "source": "The Block",
+      "sources": [
+        "The Block"
+      ],
+      "tier": 2,
+      "published_at": "2026-12-18T02:36:49Z",
+      "published_et": "2026-12-18 02:36 UTC",
+      "coins": [
+        "BTC",
+        "ETH",
+        "SOL",
+        "XRP",
+        "DOGE",
+        "HYPE",
+        "BNB"
+      ],
+      "market_wide": true,
+      "category": "exchange",
+      "direction": "unrated",
+      "rules": [
+        "scope:market-wide",
+        "cat:exchange:coinbase",
+        "dir:unrated:no-wording-match"
+      ],
+      "rank_score": 0.365,
+      "source_score": {
+        "label": "proven",
+        "scored": 168,
+        "hit_rate": 0.455,
+        "reaction_rate": 0.25
+      }
+    },
+    {
+      "id": "a176a89ca1f12fcb",
+      "title": "Coinbase joins OKX in offering retail perpetual futures in Australia",
+      "url": "https://cointelegraph.com/news/coinbase-joins-okx-in-offering-retail-perpetual-futures-in-australia?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "sources": [
+        "Cointelegraph"
+      ],
+      "tier": 3,
+      "published_at": "2026-12-18T01:45:14Z",
+      "published_et": "2026-12-18 01:45 UTC",
+      "coins": [
+        "BTC",
+        "ETH",
+        "SOL",
+        "XRP",
+        "DOGE",
+        "HYPE",
+        "BNB"
+      ],
+      "market_wide": true,
+      "category": "exchange",
+      "direction": "bullish",
+      "rules": [
+        "scope:market-wide",
+        "cat:exchange:coinbase",
+        "dir:bullish:launch"
+      ],
+      "rank_score": 0.38,
+      "source_score": {
+        "label": "proven",
+        "scored": 231,
+        "hit_rate": 0.5,
+        "reaction_rate": 0.342
+      }
+    },
+    {
+      "id": "aa4f4650b6d05f54",
+      "title": "Zcash activates an opt-in quantum defense for its $8 billion public pool",
+      "url": "https://cryptoslate.com/zcash-activates-an-opt-in-quantum-defense-for-its-8-billion-public-pool/",
+      "source": "CryptoSlate",
+      "sources": [
+        "CryptoSlate"
+      ],
+      "tier": 3,
+      "published_at": "2026-12-18T01:10:45Z",
+      "published_et": "2026-12-18 01:10 UTC",
+      "coins": [
+        "BTC",
+        "ETH",
+        "SOL",
+        "XRP",
+        "DOGE",
+        "HYPE",
+        "BNB"
+      ],
+      "market_wide": true,
+      "category": "other",
+      "direction": "unrated",
+      "rules": [
+        "scope:market-wide",
+        "cat:other:default",
+        "dir:unrated:no-wording-match"
+      ],
+      "rank_score": 0.182,
+      "source_score": {
+        "label": "proven",
+        "scored": 53,
+        "hit_rate": 0.0,
+        "reaction_rate": 0.17
+      }
+    },
+    {
+      "id": "cc113a77f01053d7",
+      "title": "Block agrees to $964M penalty over Cash App anti-money laundering failures",
+      "url": "https://cointelegraph.com/news/block-agrees-to-964m-penalty-over-cash-app-anti-money-laundering-failures?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "sources": [
+        "Cointelegraph"
+      ],
+      "tier": 3,
+      "published_at": "2026-12-18T00:18:02Z",
+      "published_et": "2026-12-18 00:18 UTC",
+      "coins": [
+        "BTC"
+      ],
+      "market_wide": false,
+      "category": "other",
+      "direction": "unrated",
+      "rules": [
+        "coin:BTC:itcoin",
+        "cat:other:default",
+        "dir:unrated:no-wording-match"
+      ],
+      "rank_score": 0.421,
+      "source_score": {
+        "label": "proven",
+        "scored": 231,
+        "hit_rate": 0.5,
+        "reaction_rate": 0.342
+      }
+    },
+    {
+      "id": "23cae1bd348cea94",
+      "title": "Uphold\u2019s new XRP yield product could leave users waiting days to recover their tokens",
+      "url": "https://cryptoslate.com/upholds-new-xrp-yield-product-could-leave-users-waiting-days-to-recover-their-tokens/",
+      "source": "CryptoSlate",
+      "sources": [
+        "CryptoSlate"
+      ],
+      "tier": 3,
+      "published_at": "2026-12-17T23:50:43Z",
+      "published_et": "2026-12-17 23:50 UTC",
+      "coins": [
+        "XRP"
+      ],
+      "market_wide": false,
+      "category": "other",
+      "direction": "unrated",
+      "rules": [
+        "coin:XRP:xrp",
+        "cat:other:default",
+        "dir:unrated:no-wording-match"
+      ],
+      "rank_score": 0.183,
+      "source_score": {
+        "label": "proven",
+        "scored": 53,
+        "hit_rate": 0.0,
+        "reaction_rate": 0.17
+      }
+    },
+    {
+      "id": "0eef05ff37579c99",
+      "title": "Ledger Customer Data Exposed Again, This Time Through Bitcoin Wallet Maker\u2019s Reviews Vendor",
+      "url": "https://decrypt.co/385337/ledger-customer-data-exposed-bitcoin-wallet-yotpo-breach",
+      "source": "Decrypt",
+      "sources": [
+        "Decrypt"
+      ],
+      "tier": 3,
+      "published_at": "2026-12-17T22:59:41Z",
+      "published_et": "2026-12-17 22:59 UTC",
+      "coins": [
+        "BTC"
+      ],
+      "market_wide": false,
+      "category": "other",
+      "direction": "unrated",
+      "rules": [
+        "coin:BTC:itcoin",
+        "cat:other:default",
+        "dir:unrated:no-wording-match"
+      ],
+      "rank_score": 0.329,
+      "source_score": {
+        "label": "proven",
+        "scored": 161,
+        "hit_rate": 0.316,
+        "reaction_rate": 0.41
+      }
+    },
+    {
+      "id": "e662493a4196cdf3",
+      "title": "Jack Dorsey's Block to Pay Nearly $1 Billion Over Cash App's Money-Laundering Failures",
+      "url": "https://decrypt.co/385348/jack-dorsey-block-pay-nearly-1-billion-cash-app-money-laundering-failures",
+      "source": "Decrypt",
+      "sources": [
+        "Decrypt"
+      ],
+      "tier": 3,
+      "published_at": "2026-12-17T22:41:13Z",
+      "published_et": "2026-12-17 22:41 UTC",
+      "coins": [
+        "BTC"
+      ],
+      "market_wide": false,
+      "category": "other",
+      "direction": "bearish",
+      "rules": [
+        "coin:BTC:itcoin",
+        "cat:other:default",
+        "dir:bearish:fraud"
+      ],
+      "rank_score": 0.328,
+      "source_score": {
+        "label": "proven",
+        "scored": 161,
+        "hit_rate": 0.316,
+        "reaction_rate": 0.41
+      }
+    },
+    {
+      "id": "de3725e9950ae748",
+      "title": "Daniel Holbrook: Why Distressed Real Estate Capital Could Flow Into Bitcoin",
+      "url": "https://bitcoinmagazine.com/videos/daniel-holbrook-why-distressed-real-estate-capital-could-flow-into-bitcoin",
+      "source": "Bitcoin Magazine",
+      "sources": [
+        "Bitcoin Magazine"
+      ],
+      "tier": 3,
+      "published_at": "2026-12-17T22:27:14Z",
+      "published_et": "2026-12-17 22:27 UTC",
+      "coins": [
+        "BTC"
+      ],
+      "market_wide": false,
+      "category": "other",
+      "direction": "unrated",
+      "rules": [
+        "coin:BTC:itcoin",
+        "cat:other:default",
+        "dir:unrated:no-wording-match"
+      ],
+      "rank_score": 0.343,
+      "source_score": {
+        "label": "unproven",
+        "scored": 14,
+        "hit_rate": 0.0,
+        "reaction_rate": 0.286
+      }
+    },
+    {
+      "id": "f9b23376cfec7dae",
+      "title": "North Korean hackers\u2019 record $8B haul, AI IPOs could hit crypto: Asia Express",
+      "url": "https://cointelegraph.com/magazine/north-korean-hackers-record-8b-haul-ai-ipos-could-hit-crypto-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "sources": [
+        "Cointelegraph"
+      ],
+      "tier": 3,
+      "published_at": "2026-12-17T22:02:28Z",
+      "published_et": "2026-12-17 22:02 UTC",
+      "coins": [
+        "BTC",
+        "ETH",
+        "SOL",
+        "XRP",
+        "DOGE",
+        "HYPE",
+        "BNB"
+      ],
+      "market_wide": true,
+      "category": "exchange",
+      "direction": "bearish",
+      "rules": [
+        "scope:market-wide",
+        "cat:exchange:ybit",
+        "dir:bearish:hack"
+      ],
+      "rank_score": 0.419,
+      "source_score": {
+        "label": "proven",
+        "scored": 231,
+        "hit_rate": 0.5,
+        "reaction_rate": 0.342
+      }
+    },
+    {
+      "id": "14a435aee2cb33bc",
+      "title": "Cash App builder Block to pay $1 billion to settle Bank Secrecy Act violations",
+      "url": "https://www.coindesk.com/policy/2026/12/17/cash-app-builder-block-to-pay-usd1-billion-to-settle-bank-secrecy-act-violations",
+      "source": "CoinDesk",
+      "sources": [
+        "CoinDesk"
+      ],
+      "tier": 2,
+      "published_at": "2026-12-17T21:47:02Z",
+      "published_et": "2026-12-17 21:47 UTC",
+      "coins": [
+        "BTC",
+        "ETH",
+        "SOL",
+        "XRP",
+        "DOGE",
+        "HYPE",
+        "BNB"
+      ],
+      "market_wide": true,
+      "category": "other",
+      "direction": "unrated",
+      "rules": [
+        "scope:market-wide",
+        "cat:other:default",
+        "dir:unrated:no-wording-match"
+      ],
+      "rank_score": 0.682,
+      "source_score": {
+        "label": "proven",
+        "scored": 114,
+        "hit_rate": 1.0,
+        "reaction_rate": 0.272
+      }
+    },
+    {
+      "id": "a6e5a84920a86b25",
+      "title": "Base forms quantum security group with Coinbase, Ledger and Uniswap",
+      "url": "https://cointelegraph.com/news/base-forms-quantum-security-group-with-coinbase-ledger-and-uniswap?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "sources": [
+        "Cointelegraph"
+      ],
+      "tier": 3,
+      "published_at": "2026-12-17T21:44:08Z",
+      "published_et": "2026-12-17 21:44 UTC",
+      "coins": [
+        "ETH"
+      ],
+      "market_wide": false,
+      "category": "exchange",
+      "direction": "unrated",
+      "rules": [
+        "coin:ETH:ethereum",
+        "cat:exchange:coinbase",
+        "dir:unrated:no-wording-match"
+      ],
+      "rank_score": 0.382,
+      "source_score": {
+        "label": "proven",
+        "scored": 231,
+        "hit_rate": 0.5,
+        "reaction_rate": 0.342
+      }
+    },
+    {
+      "id": "a9bcffbdf0523746",
+      "title": "Senate Panel Threatens to Compel Nvidia\u2019s Board Chair to Testify Over AI Chip Exports to China",
+      "url": "https://decrypt.co/385333/senate-panel-threatens-nvidia-board-testify-ai-chip-exports-china",
+      "source": "Decrypt",
+      "sources": [
+        "Decrypt"
+      ],
+      "tier": 3,
+      "published_at": "2026-12-17T21:35:52Z",
+      "published_et": "2026-12-17 21:35 UTC",
+      "coins": [
+        "BTC",
+        "ETH",
+        "SOL",
+        "XRP",
+        "DOGE",
+        "HYPE",
+        "BNB"
+      ],
+      "market_wide": true,
+      "category": "regulation",
+      "direction": "unrated",
+      "rules": [
+        "scope:market-wide",
+        "cat:regulation:senate",
+        "dir:unrated:no-wording-match"
+      ],
+      "rank_score": 0.317,
+      "source_score": {
+        "label": "proven",
+        "scored": 161,
+        "hit_rate": 0.316,
+        "reaction_rate": 0.41
+      }
+    },
+    {
+      "id": "bd00588f70d597ae",
+      "title": "Japan\u2019s megabanks near stablecoin trading approval: Report",
+      "url": "https://cointelegraph.com/news/japans-megabanks-stablecoin-trading-approval-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "sources": [
+        "Cointelegraph"
+      ],
+      "tier": 3,
+      "published_at": "2026-12-17T20:55:43Z",
+      "published_et": "2026-12-17 20:55 UTC",
+      "coins": [
+        "BTC",
+        "ETH",
+        "SOL",
+        "XRP",
+        "DOGE",
+        "HYPE",
+        "BNB"
+      ],
+      "market_wide": true,
+      "category": "other",
+      "direction": "bullish",
+      "rules": [
+        "scope:market-wide",
+        "cat:other:default",
+        "dir:bullish:approv"
+      ],
+      "rank_score": 0.444,
+      "source_score": {
+        "label": "proven",
+        "scored": 231,
+        "hit_rate": 0.5,
+        "reaction_rate": 0.342
+      }
+    },
+    {
+      "id": "9415886a231dd1bc",
+      "title": "UBS joins stablecoin reserve race with new fund, plans tokenized shares for 2027",
+      "url": "https://www.coindesk.com/business/2026/12/17/ubs-joins-stablecoin-reserve-race-with-new-fund-plans-tokenized-shares-for-2027",
+      "source": "CoinDesk",
+      "sources": [
+        "CoinDesk"
+      ],
+      "tier": 2,
+      "published_at": "2026-12-17T20:44:33Z",
+      "published_et": "2026-12-17 20:44 UTC",
+      "coins": [
+        "BTC",
+        "ETH",
+        "SOL",
+        "XRP",
+        "DOGE",
+        "HYPE",
+        "BNB"
+      ],
+      "market_wide": true,
+      "category": "other",
+      "direction": "unrated",
+      "rules": [
+        "scope:market-wide",
+        "cat:other:default",
+        "dir:unrated:no-wording-match"
+      ],
+      "rank_score": 0.682,
+      "source_score": {
+        "label": "proven",
+        "scored": 114,
+        "hit_rate": 1.0,
+        "reaction_rate": 0.272
+      }
+    },
+    {
+      "id": "7aa69bb80874803c",
+      "title": "Joe Consorti: Fed Risks Massive Policy Error \u2013 Bitcoin to be the \u201cFastest Horse\u201d in 2027",
+      "url": "https://bitcoinmagazine.com/videos/joe-consorti-fed-risks-massive-policy-error-bitcoin-to-be-the-fastest-horse-in-2027",
+      "source": "Bitcoin Magazine",
+      "sources": [
+        "Bitcoin Magazine"
+      ],
+      "tier": 3,
+      "published_at": "2026-12-17T20:35:38Z",
+      "published_et": "2026-12-17 20:35 UTC",
+      "coins": [
+        "BTC"
+      ],
+      "market_wide": false,
+      "category": "macro",
+      "direction": "unrated",
+      "rules": [
+        "coin:BTC:itcoin",
+        "cat:macro:inflation",
+        "dir:unrated:no-wording-match"
+      ],
+      "rank_score": 0.308,
+      "source_score": {
+        "label": "unproven",
+        "scored": 14,
+        "hit_rate": 0.0,
+        "reaction_rate": 0.286
+      }
+    },
+    {
+      "id": "b4314e635f408fe8",
+      "title": "Federal Reserve Board invites comment on proposal to update more than 20 fixed-dollar thresholds across its banking regulations to reflect changes in the economy",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261217a.htm",
+      "source": "Federal Reserve",
+      "sources": [
+        "Federal Reserve"
+      ],
+      "tier": 1,
+      "published_at": "2026-12-17T20:30:00Z",
+      "published_et": "2026-12-17 20:30 UTC",
+      "coins": [
+        "BTC",
+        "ETH",
+        "SOL",
+        "XRP",
+        "DOGE",
+        "HYPE",
+        "BNB"
+      ],
+      "market_wide": true,
+      "category": "macro",
+      "direction": "unrated",
+      "rules": [
+        "scope:market-wide",
+        "cat:macro:federal reserve",
+        "dir:unrated:no-wording-match"
+      ],
+      "rank_score": 0.365,
+      "source_score": {
+        "label": "proven",
+        "scored": 42,
+        "hit_rate": null,
+        "reaction_rate": 0.381
+      }
+    },
+    {
+      "id": "a2bfbe9fae636991",
+      "title": "JPMorgan says bitcoin positioning turns \u2018extremely bearish\u2019 amid quantum fears",
+      "url": "https://www.theblock.co/news/markets/2026-12-17-jpmorgan-says-bitcoin-positioning-turns-extremely-bearish-amid-quantum-fears-456018",
+      "source": "The Block",
+      "sources": [
+        "The Block"
+      ],
+      "tier": 2,
+      "published_at": "2026-12-17T20:22:00Z",
+      "published_et": "2026-12-17 20:22 UTC",
+      "coins": [
+        "BTC"
+      ],
+      "market_wide": false,
+      "category": "other",
+      "direction": "bearish",
+      "rules": [
+        "coin:BTC:itcoin",
+        "cat:other:default",
+        "dir:bearish:earish"
+      ],
+      "rank_score": 0.398,
+      "source_score": {
+        "label": "proven",
+        "scored": 168,
+        "hit_rate": 0.455,
+        "reaction_rate": 0.25
+      }
+    },
+    {
+      "id": "4ff29bfe564f990e",
+      "title": "Brazil\u2019s Mercado Bitcoin Reopens Crypto Withdrawals Six Weeks After Hack",
+      "url": "https://decrypt.co/385319/brazil-mercado-bitcoin-reopens-crypto-withdrawals-six-weeks-after-hack",
+      "source": "Decrypt",
+      "sources": [
+        "Decrypt"
+      ],
+      "tier": 3,
+      "published_at": "2026-12-17T20:05:41Z",
+      "published_et": "2026-12-17 20:05 UTC",
+      "coins": [
+        "BTC",
+        "ETH"
+      ],
+      "market_wide": false,
+      "category": "exchange",
+      "direction": "bearish",
+      "rules": [
+        "coin:BTC:itcoin",
+        "coin:ETH:ethereum",
+        "cat:exchange:exchange",
+        "dir:bearish:hack"
+      ],
+      "rank_score": 0.304,
+      "source_score": {
+        "label": "proven",
+        "scored": 161,
+        "hit_rate": 0.316,
+        "reaction_rate": 0.41
+      }
+    },
+    {
+      "id": "86c9e8807b9e4ba2",
+      "title": "S&P ranks Ethereum lowest risk for DeFi lending, ahead of Solana and Base",
+      "url": "https://cointelegraph.com/news/sp-ranks-ethereum-lowest-risk-defi-lending-solana-base?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "sources": [
+        "Cointelegraph"
+      ],
+      "tier": 3,
+      "published_at": "2026-12-17T20:05:06Z",
+      "published_et": "2026-12-17 20:05 UTC",
+      "coins": [
+        "ETH",
+        "SOL"
+      ],
+      "market_wide": false,
+      "category": "other",
+      "direction": "unrated",
+      "rules": [
+        "coin:ETH:ethereum",
+        "coin:SOL:solana",
+        "cat:other:default",
+        "dir:unrated:no-wording-match"
+      ],
+      "rank_score": 0.426,
+      "source_score": {
+        "label": "proven",
+        "scored": 231,
+        "hit_rate": 0.5,
+        "reaction_rate": 0.342
+      }
+    },
+    {
+      "id": "c94e2475079cd81c",
+      "title": "Bitcoin Price Soars Above $46,000 as Strategy (MSTR) and Strive (ASST) Jump 10%",
+      "url": "https://bitcoinmagazine.com/markets/bitcoin-price-soars-above-46000",
+      "source": "Bitcoin Magazine",
+      "sources": [
+        "Bitcoin Magazine"
+      ],
+      "tier": 3,
+      "published_at": "2026-12-17T19:19:08Z",
+      "published_et": "2026-12-17 19:19 UTC",
+      "coins": [
+        "BTC"
+      ],
+      "market_wide": false,
+      "category": "other",
+      "direction": "bullish",
+      "rules": [
+        "coin:BTC:itcoin",
+        "cat:other:default",
+        "dir:bullish:rall"
+      ],
+      "rank_score": 0.341,
+      "source_score": {
+        "label": "unproven",
+        "scored": 14,
+        "hit_rate": 0.0,
+        "reaction_rate": 0.286
+      }
+    },
+    {
+      "id": "e377927409eb6edb",
+      "title": "Solo Bitcoin Miner Wins 3.1379 BTC Block as Bitcoin\u2019s Smallest Rigs Beat Long Odds",
+      "url": "https://bitcoinmagazine.com/news/solo-bitcoin-miner-wins-3-1379-btc-block",
+      "source": "Bitcoin Magazine",
+      "sources": [
+        "Bitcoin Magazine"
+      ],
+      "tier": 3,
+      "published_at": "2026-12-17T19:09:08Z",
+      "published_et": "2026-12-17 19:09 UTC",
+      "coins": [
+        "BTC"
+      ],
+      "market_wide": false,
+      "category": "other",
+      "direction": "unrated",
+      "rules": [
+        "coin:BTC:itcoin",
+        "cat:other:default",
+        "dir:unrated:no-wording-match"
+      ],
+      "rank_score": 0.343,
+      "source_score": {
+        "label": "unproven",
+        "scored": 14,
+        "hit_rate": 0.0,
+        "reaction_rate": 0.286
+      }
+    },
+    {
+      "id": "81b06376f747e437",
+      "title": "Binance lays out post-quantum plan with infrastructure upgrades, wallet migration and $10M funding",
+      "url": "https://www.theblock.co/news/business/2026-12-17-binance-post-quantum-plan-infrastructure-upgrades-wallet-migration-10m-funding-456008",
+      "source": "The Block",
+      "sources": [
+        "The Block"
+      ],
+      "tier": 2,
+      "published_at": "2026-12-17T19:08:48Z",
+      "published_et": "2026-12-17 19:08 UTC",
+      "coins": [
+        "BTC",
+        "ETH",
+        "SOL",
+        "XRP",
+        "DOGE",
+        "HYPE",
+        "BNB"
+      ],
+      "market_wide": true,
+      "category": "exchange",
+      "direction": "unrated",
+      "rules": [
+        "scope:market-wide",
+        "cat:exchange:inance",
+        "dir:unrated:no-wording-match"
+      ],
+      "rank_score": 0.371,
+      "source_score": {
+        "label": "proven",
+        "scored": 168,
+        "hit_rate": 0.455,
+        "reaction_rate": 0.25
+      }
+    },
+    {
+      "id": "d30e9a03605bcbca",
+      "title": "The SEC Just Blessed DeFi Lending\u2014Without Writing a Rule",
+      "url": "https://decrypt.co/385310/sec-just-blessed-defi-lending-without-writing-rule",
+      "source": "Decrypt",
+      "sources": [
+        "Decrypt"
+      ],
+      "tier": 3,
+      "published_at": "2026-12-17T18:46:03Z",
+      "published_et": "2026-12-17 18:46 UTC",
+      "coins": [
+        "BTC",
+        "ETH",
+        "SOL",
+        "XRP",
+        "DOGE",
+        "HYPE",
+        "BNB"
+      ],
+      "market_wide": true,
+      "category": "regulation",
+      "direction": "unrated",
+      "rules": [
+        "scope:market-wide",
+        "cat:regulation:sec",
+        "dir:unrated:no-wording-match"
+      ],
+      "rank_score": 0.322,
+      "source_score": {
+        "label": "proven",
+        "scored": 161,
+        "hit_rate": 0.316,
+        "reaction_rate": 0.41
+      }
+    },
+    {
+      "id": "d35b084b46963e76",
+      "title": "Russia, Brazil move to close gaps in crypto regulation",
+      "url": "https://cointelegraph.com/news/russia-brazil-move-close-gaps-crypto-regulation?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "sources": [
+        "Cointelegraph"
+      ],
+      "tier": 3,
+      "published_at": "2026-12-17T18:45:33Z",
+      "published_et": "2026-12-17 18:45 UTC",
+      "coins": [
+        "BTC",
+        "ETH",
+        "SOL",
+        "XRP",
+        "DOGE",
+        "HYPE",
+        "BNB"
+      ],
+      "market_wide": true,
+      "category": "regulation",
+      "direction": "bullish",
+      "rules": [
+        "scope:market-wide",
+        "cat:regulation:senate",
+        "dir:bullish:approv"
+      ],
+      "rank_score": 0.421,
+      "source_score": {
+        "label": "proven",
+        "scored": 231,
+        "hit_rate": 0.5,
+        "reaction_rate": 0.342
+      }
+    },
+    {
+      "id": "f7f5cbfab87e7dcf",
+      "title": "Bitcoin\u2019s \u201cExistential Crisis\u201d is A Buying Opportunity | Frank Corva",
+      "url": "https://bitcoinmagazine.com/videos/bitcoins-existential-crisis-is-a-buying-opportunity-frank-corva",
+      "source": "Bitcoin Magazine",
+      "sources": [
+        "Bitcoin Magazine"
+      ],
+      "tier": 3,
+      "published_at": "2026-12-17T18:35:29Z",
+      "published_et": "2026-12-17 18:35 UTC",
+      "coins": [
+        "BTC"
+      ],
+      "market_wide": false,
+      "category": "other",
+      "direction": "unrated",
+      "rules": [
+        "coin:BTC:itcoin",
+        "cat:other:default",
+        "dir:unrated:no-wording-match"
+      ],
+      "rank_score": 0.343,
+      "source_score": {
+        "label": "unproven",
+        "scored": 14,
+        "hit_rate": 0.0,
+        "reaction_rate": 0.286
+      }
+    },
+    {
+      "id": "4aac5b37b4cabb7e",
+      "title": "Ondo Perps adopts Chainlink Data Streams for 16 US stock perps, including Apple, Coinbase and Tesla",
+      "url": "https://www.theblock.co/news/business/2026-12-17-ondo-perps-chainlink-data-streams-us-stock-perpetuals-455969",
+      "source": "The Block",
+      "sources": [
+        "The Block"
+      ],
+      "tier": 2,
+      "published_at": "2026-12-17T18:05:02Z",
+      "published_et": "2026-12-17 18:05 UTC",
+      "coins": [
+        "BTC",
+        "ETH",
+        "SOL",
+        "XRP",
+        "DOGE",
+        "HYPE",
+        "BNB"
+      ],
+      "market_wide": true,
+      "category": "etf",
+      "direction": "bullish",
+      "rules": [
+        "scope:market-wide",
+        "cat:etf:etfs",
+        "dir:bullish:adopts?"
+      ],
+      "rank_score": 0.343,
+      "source_score": {
+        "label": "proven",
+        "scored": 168,
+        "hit_rate": 0.455,
+        "reaction_rate": 0.25
+      }
+    },
+    {
+      "id": "1f0af53859252867",
+      "title": "Bitcoin Bounces But Fear Index Stays Low: Is a Double Bottom Forming?",
+      "url": "https://decrypt.co/385303/bitcoin-bounces-fear-index-double-bottom-forming",
+      "source": "Decrypt",
+      "sources": [
+        "Decrypt"
+      ],
+      "tier": 3,
+      "published_at": "2026-12-17T18:01:58Z",
+      "published_et": "2026-12-17 18:01 UTC",
+      "coins": [
+        "BTC"
+      ],
+      "market_wide": false,
+      "category": "other",
+      "direction": "unrated",
+      "rules": [
+        "coin:BTC:itcoin",
+        "cat:other:default",
+        "dir:unrated:no-wording-match"
+      ],
+      "rank_score": 0.329,
+      "source_score": {
+        "label": "proven",
+        "scored": 161,
+        "hit_rate": 0.316,
+        "reaction_rate": 0.41
+      }
+    },
+    {
+      "id": "e0668172bda6801a",
+      "title": "Coinbase\u2019s Base enlists Aave, Uniswap and 31 others to prepare for quantum threats",
+      "url": "https://www.coindesk.com/tech/2026/12/17/coinbase-s-base-enlists-aave-uniswap-and-31-others-to-prepare-for-quantum-threats",
+      "source": "CoinDesk",
+      "sources": [
+        "CoinDesk"
+      ],
+      "tier": 2,
+      "published_at": "2026-12-17T18:00:00Z",
+      "published_et": "2026-12-17 18:00 UTC",
+      "coins": [
+        "ETH"
+      ],
+      "market_wide": false,
+      "category": "exchange",
+      "direction": "unrated",
+      "rules": [
+        "coin:ETH:ethereum",
+        "cat:exchange:coinbase",
+        "dir:unrated:no-wording-match"
+      ],
+      "rank_score": 0.632,
+      "source_score": {
+        "label": "proven",
+        "scored": 114,
+        "hit_rate": 1.0,
+        "reaction_rate": 0.272
+      }
+    },
+    {
+      "id": "d3182fd4d41cc662",
+      "title": "Bitcoin holds above $45K as tech stocks rally, ECB raises rates",
+      "url": "https://cointelegraph.com/news/bitcoin-reclaims-45k-tech-stocks-rally-ecb-raises-rates?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "sources": [
+        "Cointelegraph"
+      ],
+      "tier": 3,
+      "published_at": "2026-12-17T17:35:38Z",
+      "published_et": "2026-12-17 17:35 UTC",
+      "coins": [
+        "BTC"
+      ],
+      "market_wide": false,
+      "category": "etf",
+      "direction": "mixed",
+      "rules": [
+        "coin:BTC:itcoin",
+        "cat:etf:etf",
+        "dir:mixed:bull=rall|bear=outflows?"
+      ],
+      "rank_score": 0.322,
+      "source_score": {
+        "label": "proven",
+        "scored": 231,
+        "hit_rate": 0.5,
+        "reaction_rate": 0.342
+      }
+    },
+    {
+      "id": "acedad4b9e392f38",
+      "title": "Crypto lobby resets Washington strategy as Democrats take Congress",
+      "url": "https://cointelegraph.com/news/crypto-advocacy-groups-seek-to-depoliticize-industry-after-us-midterms?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "sources": [
+        "Cointelegraph"
+      ],
+      "tier": 3,
+      "published_at": "2026-12-17T17:12:06Z",
+      "published_et": "2026-12-17 17:12 UTC",
+      "coins": [
+        "BTC",
+        "ETH",
+        "SOL",
+        "XRP",
+        "DOGE",
+        "HYPE",
+        "BNB"
+      ],
+      "market_wide": true,
+      "category": "regulation",
+      "direction": "unrated",
+      "rules": [
+        "scope:market-wide",
+        "cat:regulation:congress",
+        "dir:unrated:no-wording-match"
+      ],
+      "rank_score": 0.409,
+      "source_score": {
+        "label": "proven",
+        "scored": 231,
+        "hit_rate": 0.5,
+        "reaction_rate": 0.342
+      }
+    },
+    {
+      "id": "b13f29f03ffed192",
+      "title": "Kraken's Parent Unveils New Way to Buy Into Private Companies Before They IPO",
+      "url": "https://decrypt.co/385301/kraken-parent-xpo-buy-into-private-companies-before-ipo",
+      "source": "Decrypt",
+      "sources": [
+        "Decrypt"
+      ],
+      "tier": 3,
+      "published_at": "2026-12-17T17:06:05Z",
+      "published_et": "2026-12-17 17:06 UTC",
+      "coins": [
+        "BTC",
+        "ETH",
+        "SOL",
+        "XRP",
+        "DOGE",
+        "HYPE",
+        "BNB"
+      ],
+      "market_wide": true,
+      "category": "exchange",
+      "direction": "unrated",
+      "rules": [
+        "scope:market-wide",
+        "cat:exchange:kraken",
+        "dir:unrated:no-wording-match"
+      ],
+      "rank_score": 0.297,
+      "source_score": {
+        "label": "proven",
+        "scored": 161,
+        "hit_rate": 0.316,
+        "reaction_rate": 0.41
+      }
+    },
+    {
+      "id": "517aaad79e5fc442",
+      "title": "Bitcoin Fell 32%. Tokenized Assets Grew 65%",
+      "url": "https://www.theblock.co/newsletters/tokenization-briefing/2026-12-17-bitcoin-fell-32-tokenized-assets-grew-65-455688",
+      "source": "The Block",
+      "sources": [
+        "The Block"
+      ],
+      "tier": 2,
+      "published_at": "2026-12-17T17:00:00Z",
+      "published_et": "2026-12-17 17:00 UTC",
+      "coins": [
+        "BTC"
+      ],
+      "market_wide": false,
+      "category": "regulation",
+      "direction": "unrated",
+      "rules": [
+        "coin:BTC:itcoin",
+        "cat:regulation:sec",
+        "dir:unrated:no-wording-match"
+      ],
+      "rank_score": 0.381,
+      "source_score": {
+        "label": "proven",
+        "scored": 168,
+        "hit_rate": 0.455,
+        "reaction_rate": 0.25
+      }
+    },
+    {
+      "id": "9bc955db7da47424",
+      "title": "Eigen Labs proposes ending token inflation and scaling back crypto operations to focus on AI",
+      "url": "https://www.theblock.co/news/markets/2026-12-17-eigen-labs-proposes-ending-token-inflation-scaling-back-crypto-operations-focus-on-ai-455974",
+      "source": "The Block",
+      "sources": [
+        "The Block"
+      ],
+      "tier": 2,
+      "published_at": "2026-12-17T16:55:02Z",
+      "published_et": "2026-12-17 16:55 UTC",
+      "coins": [
+        "BTC",
+        "ETH",
+        "SOL",
+        "XRP",
+        "DOGE",
+        "HYPE",
+        "BNB"
+      ],
+      "market_wide": true,
+      "category": "macro",
+      "direction": "unrated",
+      "rules": [
+        "scope:market-wide",
+        "cat:macro:inflation",
+        "dir:unrated:no-wording-match"
+      ],
+      "rank_score": 0.397,
+      "source_score": {
+        "label": "proven",
+        "scored": 168,
+        "hit_rate": 0.455,
+        "reaction_rate": 0.25
+      }
+    },
+    {
+      "id": "e5b7c994bd199568",
+      "title": "Ethereum earns top score in S&P Global blockchain risk report, Base ranks last",
+      "url": "https://www.theblock.co/news/ecosystems/2026-12-17-ethereum-earns-top-score-sp-global-blockchain-risk-report-base-ranks-last-455943",
+      "source": "The Block",
+      "sources": [
+        "The Block"
+      ],
+      "tier": 2,
+      "published_at": "2026-12-17T16:28:17Z",
+      "published_et": "2026-12-17 16:28 UTC",
+      "coins": [
+        "ETH",
+        "SOL"
+      ],
+      "market_wide": false,
+      "category": "other",
+      "direction": "unrated",
+      "rules": [
+        "coin:ETH:ethereum",
+        "coin:SOL:solana",
+        "cat:other:default",
+        "dir:unrated:no-wording-match"
+      ],
+      "rank_score": 0.404,
+      "source_score": {
+        "label": "proven",
+        "scored": 168,
+        "hit_rate": 0.455,
+        "reaction_rate": 0.25
+      }
+    },
+    {
+      "id": "d4b3cc583055a309",
+      "title": "Ethereum Foundation Found a 'Much More Devastating Attack' on Bitcoin's Cryptography",
+      "url": "https://decrypt.co/385298/ethereum-foundation-much-more-devastating-attack-cryptography-bitcoin",
+      "source": "Decrypt",
+      "sources": [
+        "Decrypt"
+      ],
+      "tier": 3,
+      "published_at": "2026-12-17T16:26:58Z",
+      "published_et": "2026-12-17 16:26 UTC",
+      "coins": [
+        "BTC",
+        "ETH"
+      ],
+      "market_wide": false,
+      "category": "exchange",
+      "direction": "unrated",
+      "rules": [
+        "coin:BTC:itcoin",
+        "coin:ETH:ethereum",
+        "cat:exchange:inance",
+        "dir:unrated:no-wording-match"
+      ],
+      "rank_score": 0.287,
+      "source_score": {
+        "label": "proven",
+        "scored": 161,
+        "hit_rate": 0.316,
+        "reaction_rate": 0.41
+      }
+    },
+    {
+      "id": "3eb60bbfaec1e068",
+      "title": "Bitcoin rebounds back above $45,000 as 24-hour liquidations top $500 million",
+      "url": "https://www.theblock.co/news/markets/2026-12-17-bitcoin-rebounds-above-45000-24-hour-liquidations-top-500-million-455966",
+      "source": "The Block",
+      "sources": [
+        "The Block"
+      ],
+      "tier": 2,
+      "published_at": "2026-12-17T16:20:22Z",
+      "published_et": "2026-12-17 16:20 UTC",
+      "coins": [
+        "BTC"
+      ],
+      "market_wide": false,
+      "category": "market_structure",
+      "direction": "bullish",
+      "rules": [
+        "coin:BTC:itcoin",
+        "cat:market_structure:liquidation",
+        "dir:bullish:climbs?"
+      ],
+      "rank_score": 0.372,
+      "source_score": {
+        "label": "proven",
+        "scored": 168,
+        "hit_rate": 0.455,
+        "reaction_rate": 0.25
+      }
+    },
+    {
+      "id": "d07b7bba3c55d381",
+      "title": "Crypto for Advisors: Payments, trust and AI: the year in digital assets",
+      "url": "https://www.coindesk.com/coindesk-indices/2026/12/17/crypto-for-advisors-payments-trust-and-ai-the-year-in-digital-assets",
+      "source": "CoinDesk",
+      "sources": [
+        "CoinDesk"
+      ],
+      "tier": 2,
+      "published_at": "2026-12-17T16:11:38Z",
+      "published_et": "2026-12-17 16:11 UTC",
+      "coins": [
+        "BTC",
+        "ETH",
+        "SOL",
+        "XRP",
+        "DOGE",
+        "HYPE",
+        "BNB"
+      ],
+      "market_wide": true,
+      "category": "other",
+      "direction": "unrated",
+      "rules": [
+        "scope:market-wide",
+        "cat:other:default",
+        "dir:unrated:no-wording-match"
+      ],
+      "rank_score": 0.682,
+      "source_score": {
+        "label": "proven",
+        "scored": 114,
+        "hit_rate": 1.0,
+        "reaction_rate": 0.272
+      }
+    },
+    {
+      "id": "ea458af3db7da51c",
+      "title": "EU cuts off Kyrgyzstan\u2019s entire crypto sector in latest Russia sanctions package",
+      "url": "https://www.coindesk.com/policy/2026/12/17/eu-cuts-off-kyrgyzstan-s-entire-crypto-sector-in-latest-russia-sanctions-package",
+      "source": "CoinDesk",
+      "sources": [
+        "CoinDesk"
+      ],
+      "tier": 2,
+      "published_at": "2026-12-17T16:09:17Z",
+      "published_et": "2026-12-17 16:09 UTC",
+      "coins": [
+        "BTC",
+        "ETH",
+        "SOL",
+        "XRP",
+        "DOGE",
+        "HYPE",
+        "BNB"
+      ],
+      "market_wide": true,
+      "category": "regulation",
+      "direction": "unrated",
+      "rules": [
+        "scope:market-wide",
+        "cat:regulation:sanction",
+        "dir:unrated:no-wording-match"
+      ],
+      "rank_score": 0.664,
+      "source_score": {
+        "label": "proven",
+        "scored": 114,
+        "hit_rate": 1.0,
+        "reaction_rate": 0.272
+      }
+    },
+    {
+      "id": "d16138edb5839383",
+      "title": "CleanSpark sells 7,442 BTC and secures 585 MW in Texas from ERCOT",
+      "url": "https://www.theblock.co/news/business/2026-12-17-cleanspark-ercot-585-mw-sells-7442-btc-455953",
+      "source": "The Block",
+      "sources": [
+        "The Block"
+      ],
+      "tier": 2,
+      "published_at": "2026-12-17T16:01:35Z",
+      "published_et": "2026-12-17 16:01 UTC",
+      "coins": [
+        "BTC"
+      ],
+      "market_wide": false,
+      "category": "other",
+      "direction": "unrated",
+      "rules": [
+        "coin:BTC:tc",
+        "cat:other:default",
+        "dir:unrated:no-wording-match"
+      ],
+      "rank_score": 0.411,
+      "source_score": {
+        "label": "proven",
+        "scored": 168,
+        "hit_rate": 0.455,
+        "reaction_rate": 0.25
+      }
+    },
+    {
+      "id": "657db3d308b5e142",
+      "title": "Federal Reserve Board issues enforcement action with former employee of Heritage State Bank",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261217a.htm",
+      "source": "Federal Reserve",
+      "sources": [
+        "Federal Reserve"
+      ],
+      "tier": 1,
+      "published_at": "2026-12-17T16:00:00Z",
+      "published_et": "2026-12-17 16:00 UTC",
+      "coins": [
+        "BTC",
+        "ETH",
+        "SOL",
+        "XRP",
+        "DOGE",
+        "HYPE",
+        "BNB"
+      ],
+      "market_wide": true,
+      "category": "macro",
+      "direction": "unrated",
+      "rules": [
+        "scope:market-wide",
+        "cat:macro:federal reserve",
+        "dir:unrated:no-wording-match"
+      ],
+      "rank_score": 0.365,
+      "source_score": {
+        "label": "proven",
+        "scored": 42,
+        "hit_rate": null,
+        "reaction_rate": 0.381
+      }
+    },
+    {
+      "id": "8bfcff3c68583960",
+      "title": "Federal Reserve Board announces termination of enforcement action with Peoples-Marion Bancorp, Inc. and The Peoples Bank",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261217b.htm",
+      "source": "Federal Reserve",
+      "sources": [
+        "Federal Reserve"
+      ],
+      "tier": 1,
+      "published_at": "2026-12-17T16:00:00Z",
+      "published_et": "2026-12-17 16:00 UTC",
+      "coins": [
+        "BTC",
+        "ETH",
+        "SOL",
+        "XRP",
+        "DOGE",
+        "HYPE",
+        "BNB"
+      ],
+      "market_wide": true,
+      "category": "macro",
+      "direction": "unrated",
+      "rules": [
+        "scope:market-wide",
+        "cat:macro:federal reserve",
+        "dir:unrated:no-wording-match"
+      ],
+      "rank_score": 0.365,
+      "source_score": {
+        "label": "proven",
+        "scored": 42,
+        "hit_rate": null,
+        "reaction_rate": 0.381
+      }
+    },
+    {
+      "id": "3807ad6c48f532dd",
+      "title": "Morning Minute: AI Takes Aim at Bitcoin\u2019s Cryptography",
+      "url": "https://decrypt.co/385273/morning-minute-ai-bitcoin-cryptography",
+      "source": "Decrypt",
+      "sources": [
+        "Decrypt"
+      ],
+      "tier": 3,
+      "published_at": "2026-12-17T15:27:34Z",
+      "published_et": "2026-12-17 15:27 UTC",
+      "coins": [
+        "BTC"
+      ],
+      "market_wide": false,
+      "category": "other",
+      "direction": "mixed",
+      "rules": [
+        "coin:BTC:itcoin",
+        "cat:other:default",
+        "dir:mixed:bull=rall|bear=outflows?"
+      ],
+      "rank_score": 0.328,
+      "source_score": {
+        "label": "proven",
+        "scored": 161,
+        "hit_rate": 0.316,
+        "reaction_rate": 0.41
+      }
+    },
+    {
+      "id": "293a42fd6052e0e7",
+      "title": "KuCoin Global to challenge EU transaction ban over Russia sanctions, urges affected users to withdraw funds",
+      "url": "https://www.theblock.co/news/regulation/2026-12-17-kucoin-global-challenge-eu-transaction-ban-russia-sanctions-urges-users-withdraw-funds-455938",
+      "source": "The Block",
+      "sources": [
+        "The Block"
+      ],
+      "tier": 2,
+      "published_at": "2026-12-17T15:17:39Z",
+      "published_et": "2026-12-17 15:17 UTC",
+      "coins": [
+        "BTC",
+        "ETH",
+        "SOL",
+        "XRP",
+        "DOGE",
+        "HYPE",
+        "BNB"
+      ],
+      "market_wide": true,
+      "category": "regulation",
+      "direction": "bearish",
+      "rules": [
+        "scope:market-wide",
+        "cat:regulation:an",
+        "dir:bearish:an"
+      ],
+      "rank_score": 0.371,
+      "source_score": {
+        "label": "proven",
+        "scored": 168,
+        "hit_rate": 0.455,
+        "reaction_rate": 0.25
+      }
+    },
+    {
+      "id": "51b078bf9cfb0b28",
+      "title": "Kraken parent Payward launches xPO to tokenize shares in private companies",
+      "url": "https://www.theblock.co/news/business/2026-12-17-kraken-payward-xpo-tokenized-private-company-shares-455937",
+      "source": "The Block",
+      "sources": [
+        "The Block"
+      ],
+      "tier": 2,
+      "published_at": "2026-12-17T15:09:30Z",
+      "published_et": "2026-12-17 15:09 UTC",
+      "coins": [
+        "BTC",
+        "ETH",
+        "SOL",
+        "XRP",
+        "DOGE",
+        "HYPE",
+        "BNB"
+      ],
+      "market_wide": true,
+      "category": "exchange",
+      "direction": "bullish",
+      "rules": [
+        "scope:market-wide",
+        "cat:exchange:kraken",
+        "dir:bullish:launch"
+      ],
+      "rank_score": 0.359,
+      "source_score": {
+        "label": "proven",
+        "scored": 168,
+        "hit_rate": 0.455,
+        "reaction_rate": 0.25
+      }
+    },
+    {
+      "id": "94facd5c596aa657",
+      "title": "Avalanche unveils Quill to bring post-quantum security to multisig wallets",
+      "url": "https://www.theblock.co/news/ecosystems/2026-12-17-avalanche-unveils-quill-bring-post-quantum-security-multisig-wallets-455835",
+      "source": "The Block",
+      "sources": [
+        "The Block"
+      ],
+      "tier": 2,
+      "published_at": "2026-12-17T14:00:00Z",
+      "published_et": "2026-12-17 14:00 UTC",
+      "coins": [
+        "BTC",
+        "ETH",
+        "SOL",
+        "XRP",
+        "DOGE",
+        "HYPE",
+        "BNB"
+      ],
+      "market_wide": true,
+      "category": "other",
+      "direction": "unrated",
+      "rules": [
+        "scope:market-wide",
+        "cat:other:default",
+        "dir:unrated:no-wording-match"
+      ],
+      "rank_score": 0.409,
+      "source_score": {
+        "label": "proven",
+        "scored": 168,
+        "hit_rate": 0.455,
+        "reaction_rate": 0.25
+      }
+    },
+    {
+      "id": "c816839f9c688ef3",
+      "title": "Crypto theft hits record $10B in 2026 as AI reshapes security threats: Chainalysis",
+      "url": "https://cointelegraph.com/news/crypto-theft-hits-record-10b-2026-ai-security-threats-chainalysis?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "sources": [
+        "Cointelegraph"
+      ],
+      "tier": 3,
+      "published_at": "2026-12-17T14:00:00Z",
+      "published_et": "2026-12-17 14:00 UTC",
+      "coins": [
+        "BTC",
+        "ETH",
+        "SOL",
+        "XRP",
+        "DOGE",
+        "HYPE",
+        "BNB"
+      ],
+      "market_wide": true,
+      "category": "other",
+      "direction": "mixed",
+      "rules": [
+        "scope:market-wide",
+        "cat:other:default",
+        "dir:mixed:bull=rises?|bear=hack"
+      ],
+      "rank_score": 0.436,
+      "source_score": {
+        "label": "proven",
+        "scored": 231,
+        "hit_rate": 0.5,
+        "reaction_rate": 0.342
+      }
+    },
+    {
+      "id": "65d953660212ce3d",
+      "title": "Crypto ETFs face uncertain 2027 recovery after billions in US outflows",
+      "url": "https://cointelegraph.com/news/crypto-etfs-recovery-uncertain-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "sources": [
+        "Cointelegraph"
+      ],
+      "tier": 3,
+      "published_at": "2026-12-17T13:13:17Z",
+      "published_et": "2026-12-17 13:13 UTC",
+      "coins": [
+        "BTC",
+        "ETH"
+      ],
+      "market_wide": false,
+      "category": "etf",
+      "direction": "bearish",
+      "rules": [
+        "coin:BTC:itcoin",
+        "coin:ETH:ether",
+        "cat:etf:etfs",
+        "dir:bearish:outflows?"
+      ],
+      "rank_score": 0.334,
+      "source_score": {
+        "label": "proven",
+        "scored": 231,
+        "hit_rate": 0.5,
+        "reaction_rate": 0.342
+      }
+    },
+    {
+      "id": "1711f5af13e0cc4a",
+      "title": "Kraken's parent bets on tokenization to help private companies raise capital without an IPO",
+      "url": "https://www.coindesk.com/tokenization/2026/12/16/kraken-parent-wants-to-help-private-companies-raise-money-through-tokenization-without-going-public",
+      "source": "CoinDesk",
+      "sources": [
+        "CoinDesk"
+      ],
+      "tier": 2,
+      "published_at": "2026-12-17T13:00:00Z",
+      "published_et": "2026-12-17 13:00 UTC",
+      "coins": [
+        "BTC",
+        "ETH",
+        "SOL",
+        "XRP",
+        "DOGE",
+        "HYPE",
+        "BNB"
+      ],
+      "market_wide": true,
+      "category": "exchange",
+      "direction": "unrated",
+      "rules": [
+        "scope:market-wide",
+        "cat:exchange:kraken",
+        "dir:unrated:no-wording-match"
+      ],
+      "rank_score": 0.639,
+      "source_score": {
+        "label": "proven",
+        "scored": 114,
+        "hit_rate": 1.0,
+        "reaction_rate": 0.272
+      }
+    },
+    {
+      "id": "fba8a3eee1264821",
+      "title": "Tokenized stocks find an unlikely growth engine in memecoins",
+      "url": "https://cointelegraph.com/news/tokenized-stocks-find-unlikely-growth-engine-memecoins?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "sources": [
+        "Cointelegraph"
+      ],
+      "tier": 3,
+      "published_at": "2026-12-17T13:00:00Z",
+      "published_et": "2026-12-17 13:00 UTC",
+      "coins": [
+        "BTC",
+        "ETH",
+        "SOL",
+        "XRP",
+        "DOGE",
+        "HYPE",
+        "BNB"
+      ],
+      "market_wide": true,
+      "category": "other",
+      "direction": "unrated",
+      "rules": [
+        "scope:market-wide",
+        "cat:other:default",
+        "dir:unrated:no-wording-match"
+      ],
+      "rank_score": 0.432,
+      "source_score": {
+        "label": "proven",
+        "scored": 231,
+        "hit_rate": 0.5,
+        "reaction_rate": 0.342
+      }
+    },
+    {
+      "id": "2396e77ec80f9552",
+      "title": "Fireblocks claims its security tool prevented $500M in potential crypto theft",
+      "url": "https://cointelegraph.com/news/fireblocks-api-system-prevented-500m-crypto-theft?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "sources": [
+        "Cointelegraph"
+      ],
+      "tier": 3,
+      "published_at": "2026-12-17T12:30:46Z",
+      "published_et": "2026-12-17 12:30 UTC",
+      "coins": [
+        "BTC",
+        "ETH",
+        "SOL",
+        "XRP",
+        "DOGE",
+        "HYPE",
+        "BNB"
+      ],
+      "market_wide": true,
+      "category": "other",
+      "direction": "unrated",
+      "rules": [
+        "scope:market-wide",
+        "cat:other:default",
+        "dir:unrated:no-wording-match"
+      ],
+      "rank_score": 0.432,
+      "source_score": {
+        "label": "proven",
+        "scored": 231,
+        "hit_rate": 0.5,
+        "reaction_rate": 0.342
+      }
+    },
+    {
+      "id": "a23a7a90bf81c519",
+      "title": "Bitcoin's scariest signal is here and it has a bullish history",
+      "url": "https://www.coindesk.com/daybook-us/2026/12/17/bitcoin-s-scariest-signal-is-here-and-it-has-a-bullish-history",
+      "source": "CoinDesk",
+      "sources": [
+        "CoinDesk"
+      ],
+      "tier": 2,
+      "published_at": "2026-12-17T12:22:17Z",
+      "published_et": "2026-12-17 12:22 UTC",
+      "coins": [
+        "BTC"
+      ],
+      "market_wide": false,
+      "category": "other",
+      "direction": "bullish",
+      "rules": [
+        "coin:BTC:itcoin",
+        "cat:other:default",
+        "dir:bullish:ullish"
+      ],
+      "rank_score": 0.67,
+      "source_score": {
+        "label": "proven",
+        "scored": 114,
+        "hit_rate": 1.0,
+        "reaction_rate": 0.272
+      }
+    },
+    {
+      "id": "8a450246f6e9a756",
+      "title": "Solana co-founder eyes quantum-resistant block finality in Q1 2027",
+      "url": "https://cointelegraph.com/news/solana-founder-q1-2027-quantum-resistant-consensus-finality?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "sources": [
+        "Cointelegraph"
+      ],
+      "tier": 3,
+      "published_at": "2026-12-17T11:39:11Z",
+      "published_et": "2026-12-17 11:39 UTC",
+      "coins": [
+        "SOL"
+      ],
+      "market_wide": false,
+      "category": "protocol",
+      "direction": "unrated",
+      "rules": [
+        "coin:SOL:solana",
+        "cat:protocol:validator",
+        "dir:unrated:no-wording-match"
+      ],
+      "rank_score": 0.379,
+      "source_score": {
+        "label": "proven",
+        "scored": 231,
+        "hit_rate": 0.5,
+        "reaction_rate": 0.342
+      }
+    },
+    {
+      "id": "4e67174fa9be66aa",
+      "title": "Live updates: Bitcoin reclaims $46,000 as Nasdaq rockets 4% higher",
+      "url": "https://www.coindesk.com/tech/2026/12/17/live-updates-bitcoin-reclaims-usd45-000-as-dollar-eases-and-tech-stocks-rally",
+      "source": "CoinDesk",
+      "sources": [
+        "CoinDesk"
+      ],
+      "tier": 2,
+      "published_at": "2026-12-17T11:06:15Z",
+      "published_et": "2026-12-17 11:06 UTC",
+      "coins": [
+        "BTC"
+      ],
+      "market_wide": false,
+      "category": "other",
+      "direction": "unrated",
+      "rules": [
+        "coin:BTC:itcoin",
+        "cat:other:default",
+        "dir:unrated:no-wording-match"
+      ],
+      "rank_score": 0.671,
+      "source_score": {
+        "label": "proven",
+        "scored": 114,
+        "hit_rate": 1.0,
+        "reaction_rate": 0.272
+      }
+    },
+    {
+      "id": "b105587e5f2b422c",
+      "title": "EU adopts 22nd Russia sanctions package targeting crypto firms",
+      "url": "https://cointelegraph.com/news/eu-22-russia-sanctions-package-crypto-firms?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "sources": [
+        "Cointelegraph"
+      ],
+      "tier": 3,
+      "published_at": "2026-12-17T10:51:54Z",
+      "published_et": "2026-12-17 10:51 UTC",
+      "coins": [
+        "BTC",
+        "ETH",
+        "SOL",
+        "XRP",
+        "DOGE",
+        "HYPE",
+        "BNB"
+      ],
+      "market_wide": true,
+      "category": "regulation",
+      "direction": "mixed",
+      "rules": [
+        "scope:market-wide",
+        "cat:regulation:an",
+        "dir:mixed:bull=adopts?|bear=an"
+      ],
+      "rank_score": 0.404,
+      "source_score": {
+        "label": "proven",
+        "scored": 231,
+        "hit_rate": 0.5,
+        "reaction_rate": 0.342
+      }
+    },
+    {
+      "id": "40ef57f37e7ebf52",
+      "title": "Nobody is leaving bitcoin futures even at bear market depths. Here's why that matters",
+      "url": "https://www.coindesk.com/markets/2026/12/17/nobody-is-leaving-bitcoin-futures-even-at-bear-market-depths-here-s-why-that-matters",
+      "source": "CoinDesk",
+      "sources": [
+        "CoinDesk"
+      ],
+      "tier": 2,
+      "published_at": "2026-12-17T09:38:54Z",
+      "published_et": "2026-12-17 09:38 UTC",
+      "coins": [
+        "BTC"
+      ],
+      "market_wide": false,
+      "category": "market_structure",
+      "direction": "bullish",
+      "rules": [
+        "coin:BTC:itcoin",
+        "cat:market_structure:open interest",
+        "dir:bullish:record high"
+      ],
+      "rank_score": 0.735,
+      "source_score": {
+        "label": "proven",
+        "scored": 114,
+        "hit_rate": 1.0,
+        "reaction_rate": 0.272
+      }
+    },
+    {
+      "id": "fbeaa72e2245839f",
+      "title": "Zcash activates quantum-resistant payments in latest network upgrade",
+      "url": "https://cointelegraph.com/news/zcash-introduces-quantum-resistant-payments-nu8-mainnet-upgrade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "sources": [
+        "Cointelegraph"
+      ],
+      "tier": 3,
+      "published_at": "2026-12-17T09:26:02Z",
+      "published_et": "2026-12-17 09:26 UTC",
+      "coins": [
+        "BTC",
+        "ETH",
+        "SOL",
+        "XRP",
+        "DOGE",
+        "HYPE",
+        "BNB"
+      ],
+      "market_wide": true,
+      "category": "protocol",
+      "direction": "unrated",
+      "rules": [
+        "scope:market-wide",
+        "cat:protocol:upgrade",
+        "dir:unrated:no-wording-match"
+      ],
+      "rank_score": 0.36,
+      "source_score": {
+        "label": "proven",
+        "scored": 231,
+        "hit_rate": 0.5,
+        "reaction_rate": 0.342
+      }
+    },
+    {
+      "id": "ea2f6d4f364d963d",
+      "title": "Bitcoin reclaims $45K as tech stocks rally on US-China chip optimism",
+      "url": "https://cointelegraph.com/markets/bitcoin-45k-tech-stocks-rally-us-china-chips?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "sources": [
+        "Cointelegraph"
+      ],
+      "tier": 3,
+      "published_at": "2026-12-17T08:17:35Z",
+      "published_et": "2026-12-17 08:17 UTC",
+      "coins": [
+        "BTC"
+      ],
+      "market_wide": false,
+      "category": "other",
+      "direction": "bullish",
+      "rules": [
+        "coin:BTC:itcoin",
+        "cat:other:default",
+        "dir:bullish:rall"
+      ],
+      "rank_score": 0.42,
+      "source_score": {
+        "label": "proven",
+        "scored": 231,
+        "hit_rate": 0.5,
+        "reaction_rate": 0.342
+      }
+    },
+    {
+      "id": "48f995294cb964b5",
+      "title": "Major privacy coin debuts quantum defenses on its mainnet",
+      "url": "https://www.coindesk.com/tech/2026/12/17/major-privacy-coin-debuts-quantum-defenses-on-its-mainnet-with-a-catch",
+      "source": "CoinDesk",
+      "sources": [
+        "CoinDesk"
+      ],
+      "tier": 2,
+      "published_at": "2026-12-17T05:19:56Z",
+      "published_et": "2026-12-17 05:19 UTC",
+      "coins": [
+        "BTC",
+        "ETH",
+        "SOL",
+        "XRP",
+        "DOGE",
+        "HYPE",
+        "BNB"
+      ],
+      "market_wide": true,
+      "category": "protocol",
+      "direction": "unrated",
+      "rules": [
+        "scope:market-wide",
+        "cat:protocol:upgrade",
+        "dir:unrated:no-wording-match"
+      ],
+      "rank_score": 0.61,
+      "source_score": {
+        "label": "proven",
+        "scored": 114,
+        "hit_rate": 1.0,
+        "reaction_rate": 0.272
+      }
+    },
+    {
+      "id": "8335677f4d89fa4a",
+      "title": "Justin Drake urges Tornado Cash users to exit \u2018over the coming days\u2019",
+      "url": "https://cointelegraph.com/news/justin-drake-urges-tornado-cash-users-to-exit-over-the-coming-days?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "sources": [
+        "Cointelegraph"
+      ],
+      "tier": 3,
+      "published_at": "2026-12-17T05:14:29Z",
+      "published_et": "2026-12-17 05:14 UTC",
+      "coins": [
+        "ETH"
+      ],
+      "market_wide": false,
+      "category": "other",
+      "direction": "unrated",
+      "rules": [
+        "coin:ETH:ethereum",
+        "cat:other:default",
+        "dir:unrated:no-wording-match"
+      ],
+      "rank_score": 0.426,
+      "source_score": {
+        "label": "proven",
+        "scored": 231,
+        "hit_rate": 0.5,
+        "reaction_rate": 0.342
+      }
+    },
+    {
+      "id": "c04020a82f89c81a",
+      "title": "SEC staff says certain DeFi lending activities don\u2019t require registration",
+      "url": "https://cointelegraph.com/news/sec-staff-says-certain-defi-lending-activities-dont-require-registration?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "sources": [
+        "Cointelegraph"
+      ],
+      "tier": 3,
+      "published_at": "2026-12-17T00:44:15Z",
+      "published_et": "2026-12-17 00:44 UTC",
+      "coins": [
+        "BTC",
+        "ETH",
+        "SOL",
+        "XRP",
+        "DOGE",
+        "HYPE",
+        "BNB"
+      ],
+      "market_wide": true,
+      "category": "regulation",
+      "direction": "unrated",
+      "rules": [
+        "scope:market-wide",
+        "cat:regulation:sec",
+        "dir:unrated:no-wording-match"
+      ],
+      "rank_score": 0.414,
+      "source_score": {
+        "label": "proven",
+        "scored": 231,
+        "hit_rate": 0.5,
+        "reaction_rate": 0.342
+      }
+    },
+    {
+      "id": "a363cf264a2930dc",
+      "title": "Robinhood joins crypto firms seeking US national bank charters",
+      "url": "https://cointelegraph.com/news/robinhood-joins-crypto-firms-seeking-us-national-bank-charters?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "sources": [
+        "Cointelegraph"
+      ],
+      "tier": 3,
+      "published_at": "2026-12-16T23:54:23Z",
+      "published_et": "2026-12-16 23:54 UTC",
+      "coins": [
+        "BTC",
+        "ETH",
+        "SOL",
+        "XRP",
+        "DOGE",
+        "HYPE",
+        "BNB"
+      ],
+      "market_wide": true,
+      "category": "exchange",
+      "direction": "unrated",
+      "rules": [
+        "scope:market-wide",
+        "cat:exchange:okx",
+        "dir:unrated:no-wording-match"
+      ],
+      "rank_score": 0.394,
+      "source_score": {
+        "label": "proven",
+        "scored": 231,
+        "hit_rate": 0.5,
+        "reaction_rate": 0.342
+      }
+    },
+    {
+      "id": "9cfe4d310efcc2c5",
+      "title": "From Reading Lips to Guessing PINs: GPT-6.3 Astra Is Getting Creepy",
+      "url": "https://decrypt.co/385260/reading-lips-guessing-pins-gpt-6-3-astra-getting-creepy",
+      "source": "Decrypt",
+      "sources": [
+        "Decrypt"
+      ],
+      "tier": 3,
+      "published_at": "2026-12-16T22:15:02Z",
+      "published_et": "2026-12-16 22:15 UTC",
+      "coins": [
+        "BTC",
+        "ETH",
+        "SOL",
+        "XRP",
+        "DOGE",
+        "HYPE",
+        "BNB"
+      ],
+      "market_wide": true,
+      "category": "other",
+      "direction": "unrated",
+      "rules": [
+        "scope:market-wide",
+        "cat:other:default",
+        "dir:unrated:no-wording-match"
+      ],
+      "rank_score": 0.34,
+      "source_score": {
+        "label": "proven",
+        "scored": 161,
+        "hit_rate": 0.316,
+        "reaction_rate": 0.41
+      }
+    },
+    {
+      "id": "4162c84f2a838d58",
+      "title": "Bitcoin mining could make a comeback as AI economics shift: Schwab strategist",
+      "url": "https://cointelegraph.com/interview/bitcoin-mining-comeback-ai-economics-shift-schwab-strategist?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "sources": [
+        "Cointelegraph"
+      ],
+      "tier": 3,
+      "published_at": "2026-12-16T21:44:46Z",
+      "published_et": "2026-12-16 21:44 UTC",
+      "coins": [
+        "BTC"
+      ],
+      "market_wide": false,
+      "category": "other",
+      "direction": "unrated",
+      "rules": [
+        "coin:BTC:itcoin",
+        "cat:other:default",
+        "dir:unrated:no-wording-match"
+      ],
+      "rank_score": 0.421,
+      "source_score": {
+        "label": "proven",
+        "scored": 231,
+        "hit_rate": 0.5,
+        "reaction_rate": 0.342
+      }
+    },
+    {
+      "id": "91ce35e3160f0a8d",
+      "title": "Commodity markets split on 24/7 trading as crypto platforms gain ground",
+      "url": "https://cointelegraph.com/news/commodity-markets-split-24-trading-crypto-platforms-gain-ground?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "sources": [
+        "Cointelegraph"
+      ],
+      "tier": 3,
+      "published_at": "2026-12-16T21:19:53Z",
+      "published_et": "2026-12-16 21:19 UTC",
+      "coins": [
+        "HYPE"
+      ],
+      "market_wide": false,
+      "category": "other",
+      "direction": "bullish",
+      "rules": [
+        "coin:HYPE:hyperliquid",
+        "cat:other:default",
+        "dir:bullish:gains?"
+      ],
+      "rank_score": 0.443,
+      "source_score": {
+        "label": "proven",
+        "scored": 231,
+        "hit_rate": 0.5,
+        "reaction_rate": 0.342
+      }
+    },
+    {
+      "id": "1f62e46db6be493a",
+      "title": "Next U.S. House Speaker pushing AI bill of rights that starts with power to switch it off",
+      "url": "https://www.coindesk.com/policy/2026/12/16/next-u-s-house-speaker-pushing-ai-bill-of-rights-that-starts-with-power-to-switch-it-off",
+      "source": "CoinDesk",
+      "sources": [
+        "CoinDesk"
+      ],
+      "tier": 2,
+      "published_at": "2026-12-16T21:13:58Z",
+      "published_et": "2026-12-16 21:13 UTC",
+      "coins": [
+        "BTC",
+        "ETH",
+        "SOL",
+        "XRP",
+        "DOGE",
+        "HYPE",
+        "BNB"
+      ],
+      "market_wide": true,
+      "category": "regulation",
+      "direction": "unrated",
+      "rules": [
+        "scope:market-wide",
+        "cat:regulation:ill",
+        "dir:unrated:no-wording-match"
+      ],
+      "rank_score": 0.659,
+      "source_score": {
+        "label": "proven",
+        "scored": 114,
+        "hit_rate": 1.0,
+        "reaction_rate": 0.272
+      }
+    },
+    {
+      "id": "70249fbb304e72e7",
+      "title": "Chinese Researcher Uses OpenAI to Attack Bitcoin's Cryptography\u2014Should Holders Be Worried?",
+      "url": "https://decrypt.co/385258/chinese-researcher-uses-openai-attack-bitcoin-cryptography",
+      "source": "Decrypt",
+      "sources": [
+        "Decrypt"
+      ],
+      "tier": 3,
+      "published_at": "2026-12-16T20:36:03Z",
+      "published_et": "2026-12-16 20:36 UTC",
+      "coins": [
+        "BTC"
+      ],
+      "market_wide": false,
+      "category": "other",
+      "direction": "unrated",
+      "rules": [
+        "coin:BTC:itcoin",
+        "cat:other:default",
+        "dir:unrated:no-wording-match"
+      ],
+      "rank_score": 0.329,
+      "source_score": {
+        "label": "proven",
+        "scored": 161,
+        "hit_rate": 0.316,
+        "reaction_rate": 0.41
+      }
+    },
+    {
+      "id": "bc653cfa97800878",
+      "title": "Anthropic Refuses to Share Full AI Safety Report With UK Lawmakers, Even in Confidence",
+      "url": "https://decrypt.co/385254/anthropic-refuses-share-full-ai-safety-report-uk-lawmakers",
+      "source": "Decrypt",
+      "sources": [
+        "Decrypt"
+      ],
+      "tier": 3,
+      "published_at": "2026-12-16T19:46:03Z",
+      "published_et": "2026-12-16 19:46 UTC",
+      "coins": [
+        "BTC",
+        "ETH",
+        "SOL",
+        "XRP",
+        "DOGE",
+        "HYPE",
+        "BNB"
+      ],
+      "market_wide": true,
+      "category": "other",
+      "direction": "unrated",
+      "rules": [
+        "scope:market-wide",
+        "cat:other:default",
+        "dir:unrated:no-wording-match"
+      ],
+      "rank_score": 0.34,
+      "source_score": {
+        "label": "proven",
+        "scored": 161,
+        "hit_rate": 0.316,
+        "reaction_rate": 0.41
+      }
+    },
+    {
+      "id": "076194341ebbe43a",
+      "title": "Cathie Wood Buys the Dip Again: ARK Adds $16M of Coinbase and Circle at One-Year Lows",
+      "url": "https://decrypt.co/385253/cathie-wood-buys-dip-again-ark-16m-coinbase-circle",
+      "source": "Decrypt",
+      "sources": [
+        "Decrypt"
+      ],
+      "tier": 3,
+      "published_at": "2026-12-16T19:17:12Z",
+      "published_et": "2026-12-16 19:17 UTC",
+      "coins": [
+        "BTC",
+        "ETH",
+        "SOL",
+        "XRP",
+        "DOGE",
+        "HYPE",
+        "BNB"
+      ],
+      "market_wide": true,
+      "category": "etf",
+      "direction": "unrated",
+      "rules": [
+        "scope:market-wide",
+        "cat:etf:etf",
+        "dir:unrated:no-wording-match"
+      ],
+      "rank_score": 0.253,
+      "source_score": {
+        "label": "proven",
+        "scored": 161,
+        "hit_rate": 0.316,
+        "reaction_rate": 0.41
+      }
+    },
+    {
+      "id": "c2a49da9fa7c0c3f",
+      "title": "US Justice Department Hit by AI-Powered Hackers Exploiting Microsoft Flaw",
+      "url": "https://decrypt.co/385250/justice-department-ai-powered-hack-microsoft-flaw",
+      "source": "Decrypt",
+      "sources": [
+        "Decrypt"
+      ],
+      "tier": 3,
+      "published_at": "2026-12-16T18:19:29Z",
+      "published_et": "2026-12-16 18:19 UTC",
+      "coins": [
+        "BTC",
+        "ETH",
+        "SOL",
+        "XRP",
+        "DOGE",
+        "HYPE",
+        "BNB"
+      ],
+      "market_wide": true,
+      "category": "other",
+      "direction": "bearish",
+      "rules": [
+        "scope:market-wide",
+        "cat:other:default",
+        "dir:bearish:hack"
+      ],
+      "rank_score": 0.357,
+      "source_score": {
+        "label": "proven",
+        "scored": 161,
+        "hit_rate": 0.316,
+        "reaction_rate": 0.41
+      }
+    },
+    {
+      "id": "42b8ef91d22d25d6",
+      "title": "Nvidia\u2019s Jensen Huang Admits to More Affairs as Legal Troubles Mount",
+      "url": "https://decrypt.co/385247/nvidias-jensen-huang-admits-more-affairs-legal-troubles-mount",
+      "source": "Decrypt",
+      "sources": [
+        "Decrypt"
+      ],
+      "tier": 3,
+      "published_at": "2026-12-16T17:15:02Z",
+      "published_et": "2026-12-16 17:15 UTC",
+      "coins": [
+        "BTC",
+        "ETH",
+        "SOL",
+        "XRP",
+        "DOGE",
+        "HYPE",
+        "BNB"
+      ],
+      "market_wide": true,
+      "category": "other",
+      "direction": "unrated",
+      "rules": [
+        "scope:market-wide",
+        "cat:other:default",
+        "dir:unrated:no-wording-match"
+      ],
+      "rank_score": 0.34,
+      "source_score": {
+        "label": "proven",
+        "scored": 161,
+        "hit_rate": 0.316,
+        "reaction_rate": 0.41
+      }
+    },
+    {
+      "id": "339c95f7225fffa5",
+      "title": "Bitcoin Keeps Sliding as Extreme Fear Grips Crypto Market",
+      "url": "https://decrypt.co/385229/bitcoin-price-sliding-extreme-fear-crypto-market",
+      "source": "Decrypt",
+      "sources": [
+        "Decrypt"
+      ],
+      "tier": 3,
+      "published_at": "2026-12-16T16:18:09Z",
+      "published_et": "2026-12-16 16:18 UTC",
+      "coins": [
+        "BTC"
+      ],
+      "market_wide": false,
+      "category": "etf",
+      "direction": "unrated",
+      "rules": [
+        "coin:BTC:itcoin",
+        "cat:etf:etf",
+        "dir:unrated:no-wording-match"
+      ],
+      "rank_score": 0.242,
+      "source_score": {
+        "label": "proven",
+        "scored": 161,
+        "hit_rate": 0.316,
+        "reaction_rate": 0.41
+      }
+    },
+    {
+      "id": "5576d54b5e25b8ab",
+      "title": "SEC Charges Investment Adviser RTW with Repeat Beneficial Ownership Reporting Violations During Contested Director Election",
+      "url": "https://www.sec.gov/newsroom/press-releases/2026-134-sec-charges-investment-adviser-rtw-repeat-beneficial-ownership-reporting-violations-during-contested",
+      "source": "SEC",
+      "sources": [
+        "SEC"
+      ],
+      "tier": 1,
+      "published_at": "2026-12-16T14:30:24Z",
+      "published_et": "2026-12-16 14:30 UTC",
+      "coins": [
+        "BTC",
+        "ETH",
+        "SOL",
+        "XRP",
+        "DOGE",
+        "HYPE",
+        "BNB"
+      ],
+      "market_wide": true,
+      "category": "regulation",
+      "direction": "unrated",
+      "rules": [
+        "scope:market-wide",
+        "cat:regulation:sec",
+        "dir:unrated:no-wording-match"
+      ],
+      "rank_score": 0.328,
+      "source_score": {
+        "label": "unproven",
+        "scored": 7,
+        "hit_rate": null,
+        "reaction_rate": 0.571
+      }
+    },
+    {
+      "id": "74940cfdad511517",
+      "title": "From Apple Shares to Treasuries: Coinbase Adds BlackRock ETFs to Its Base Lineup",
+      "url": "https://decrypt.co/385223/coinbase-blackrock-etfs-base-lineup",
+      "source": "Decrypt",
+      "sources": [
+        "Decrypt"
+      ],
+      "tier": 3,
+      "published_at": "2026-12-16T13:01:02Z",
+      "published_et": "2026-12-16 13:01 UTC",
+      "coins": [
+        "BTC",
+        "ETH",
+        "SOL",
+        "XRP",
+        "DOGE",
+        "HYPE",
+        "BNB"
+      ],
+      "market_wide": true,
+      "category": "etf",
+      "direction": "unrated",
+      "rules": [
+        "scope:market-wide",
+        "cat:etf:etfs",
+        "dir:unrated:no-wording-match"
+      ],
+      "rank_score": 0.27,
+      "source_score": {
+        "label": "proven",
+        "scored": 161,
+        "hit_rate": 0.316,
+        "reaction_rate": 0.41
+      }
+    },
+    {
+      "id": "864b0d8314acf96c",
+      "title": "xQc\u2019s Rage Coding Session Shows Why AI Prompt Engineering Is Officially Dead",
+      "url": "https://decrypt.co/385215/xqc-rage-coding-ai-prompt-engineering-officially-dead",
+      "source": "Decrypt",
+      "sources": [
+        "Decrypt"
+      ],
+      "tier": 3,
+      "published_at": "2026-12-15T22:32:00Z",
+      "published_et": "2026-12-15 22:32 UTC",
+      "coins": [
+        "BTC",
+        "ETH",
+        "SOL",
+        "XRP",
+        "DOGE",
+        "HYPE",
+        "BNB"
+      ],
+      "market_wide": true,
+      "category": "other",
+      "direction": "unrated",
+      "rules": [
+        "scope:market-wide",
+        "cat:other:default",
+        "dir:unrated:no-wording-match"
+      ],
+      "rank_score": 0.34,
+      "source_score": {
+        "label": "proven",
+        "scored": 161,
+        "hit_rate": 0.316,
+        "reaction_rate": 0.41
+      }
+    },
+    {
+      "id": "976a88d922b47224",
+      "title": "Zcash Is Preparing to Go Quantum-Resistant: Here's How",
+      "url": "https://decrypt.co/385211/zcash-quantum-resistant-upgrade-mainnet",
+      "source": "Decrypt",
+      "sources": [
+        "Decrypt"
+      ],
+      "tier": 3,
+      "published_at": "2026-12-15T20:46:03Z",
+      "published_et": "2026-12-15 20:46 UTC",
+      "coins": [
+        "BTC",
+        "ETH",
+        "SOL",
+        "XRP",
+        "DOGE",
+        "HYPE",
+        "BNB"
+      ],
+      "market_wide": true,
+      "category": "protocol",
+      "direction": "unrated",
+      "rules": [
+        "scope:market-wide",
+        "cat:protocol:upgrade",
+        "dir:unrated:no-wording-match"
+      ],
+      "rank_score": 0.268,
+      "source_score": {
+        "label": "proven",
+        "scored": 161,
+        "hit_rate": 0.316,
+        "reaction_rate": 0.41
+      }
+    },
+    {
+      "id": "b7808ba269b1ae92",
+      "title": "Nvidia Halts Shipments to China of AI Chips It Is Legally Allowed to Sell",
+      "url": "https://decrypt.co/385210/nvidia-halts-shipments-china-ai-chips",
+      "source": "Decrypt",
+      "sources": [
+        "Decrypt"
+      ],
+      "tier": 3,
+      "published_at": "2026-12-15T20:26:28Z",
+      "published_et": "2026-12-15 20:26 UTC",
+      "coins": [
+        "BTC",
+        "ETH",
+        "SOL",
+        "XRP",
+        "DOGE",
+        "HYPE",
+        "BNB"
+      ],
+      "market_wide": true,
+      "category": "other",
+      "direction": "bearish",
+      "rules": [
+        "scope:market-wide",
+        "cat:other:default",
+        "dir:bearish:halts?"
+      ],
+      "rank_score": 0.344,
+      "source_score": {
+        "label": "proven",
+        "scored": 161,
+        "hit_rate": 0.316,
+        "reaction_rate": 0.41
+      }
+    },
+    {
+      "id": "68ff4429cb28ef83",
+      "title": "Anthropic Stock Jumps as Claude Maker Secures $1.9 Billion Australian Data Center Deal",
+      "url": "https://decrypt.co/385193/anthropic-stock-jumps-claude-maker-australian-data-center-deal",
+      "source": "Decrypt",
+      "sources": [
+        "Decrypt"
+      ],
+      "tier": 3,
+      "published_at": "2026-12-15T19:16:03Z",
+      "published_et": "2026-12-15 19:16 UTC",
+      "coins": [
+        "BTC",
+        "ETH",
+        "SOL",
+        "XRP",
+        "DOGE",
+        "HYPE",
+        "BNB"
+      ],
+      "market_wide": true,
+      "category": "other",
+      "direction": "bullish",
+      "rules": [
+        "scope:market-wide",
+        "cat:other:default",
+        "dir:bullish:rall"
+      ],
+      "rank_score": 0.344,
+      "source_score": {
+        "label": "proven",
+        "scored": 161,
+        "hit_rate": 0.316,
+        "reaction_rate": 0.41
+      }
+    },
+    {
+      "id": "018dffd95b3eb00f",
+      "title": "The SEC Just Cleared the Way for WisdomTree to Put ETF Shares Directly Onchain",
+      "url": "https://decrypt.co/385204/sec-clears-wisdomtree-etf-shares-onchain",
+      "source": "Decrypt",
+      "sources": [
+        "Decrypt"
+      ],
+      "tier": 3,
+      "published_at": "2026-12-15T18:46:03Z",
+      "published_et": "2026-12-15 18:46 UTC",
+      "coins": [
+        "BTC",
+        "ETH",
+        "SOL",
+        "XRP",
+        "DOGE",
+        "HYPE",
+        "BNB"
+      ],
+      "market_wide": true,
+      "category": "etf",
+      "direction": "unrated",
+      "rules": [
+        "scope:market-wide",
+        "cat:etf:etf",
+        "dir:unrated:no-wording-match"
+      ],
+      "rank_score": 0.253,
+      "source_score": {
+        "label": "proven",
+        "scored": 161,
+        "hit_rate": 0.316,
+        "reaction_rate": 0.41
+      }
+    },
+    {
+      "id": "f53d04eff9d39f2f",
+      "title": "Saylor's Strategy Admits It Overissued STRC to Fuel Its Bitcoin Buying",
+      "url": "https://decrypt.co/385190/saylos-strategy-admits-overissued-strc-fuel-bitcoin-buying",
+      "source": "Decrypt",
+      "sources": [
+        "Decrypt"
+      ],
+      "tier": 3,
+      "published_at": "2026-12-15T18:16:03Z",
+      "published_et": "2026-12-15 18:16 UTC",
+      "coins": [
+        "BTC"
+      ],
+      "market_wide": false,
+      "category": "macro",
+      "direction": "unrated",
+      "rules": [
+        "coin:BTC:itcoin",
+        "cat:macro:treasury",
+        "dir:unrated:no-wording-match"
+      ],
+      "rank_score": 0.312,
+      "source_score": {
+        "label": "proven",
+        "scored": 161,
+        "hit_rate": 0.316,
+        "reaction_rate": 0.41
+      }
+    },
+    {
+      "id": "b18c5060bc18481a",
+      "title": "SEC Hosts Examinations Summit With CFTC, FINRA and NFA",
+      "url": "https://www.sec.gov/newsroom/press-releases/2026-133-sec-hosts-examinations-summit-cftc-finra-nfa",
+      "source": "SEC",
+      "sources": [
+        "SEC"
+      ],
+      "tier": 1,
+      "published_at": "2026-12-15T18:00:14Z",
+      "published_et": "2026-12-15 18:00 UTC",
+      "coins": [
+        "BTC",
+        "ETH",
+        "SOL",
+        "XRP",
+        "DOGE",
+        "HYPE",
+        "BNB"
+      ],
+      "market_wide": true,
+      "category": "regulation",
+      "direction": "unrated",
+      "rules": [
+        "scope:market-wide",
+        "cat:regulation:sec",
+        "dir:unrated:no-wording-match"
+      ],
+      "rank_score": 0.328,
+      "source_score": {
+        "label": "unproven",
+        "scored": 7,
+        "hit_rate": null,
+        "reaction_rate": 0.571
+      }
+    },
+    {
+      "id": "701d7697e4068cfb",
+      "title": "ANT, NVDA, BTC, ETH, NEAR: Most Traded Perps on Decrypt",
+      "url": "https://decrypt.co/385175/ant-nvda-btc-eth-near-most-traded-perps-on-decrypt",
+      "source": "Decrypt",
+      "sources": [
+        "Decrypt"
+      ],
+      "tier": 3,
+      "published_at": "2026-12-15T17:29:27Z",
+      "published_et": "2026-12-15 17:29 UTC",
+      "coins": [
+        "BTC",
+        "ETH"
+      ],
+      "market_wide": false,
+      "category": "other",
+      "direction": "unrated",
+      "rules": [
+        "coin:BTC:itcoin",
+        "coin:ETH:ethereum",
+        "cat:other:default",
+        "dir:unrated:no-wording-match"
+      ],
+      "rank_score": 0.327,
+      "source_score": {
+        "label": "proven",
+        "scored": 161,
+        "hit_rate": 0.316,
+        "reaction_rate": 0.41
+      }
+    },
+    {
+      "id": "e2698e2e623d8462",
+      "title": "Remarks at 24/7 Roundtable",
+      "url": "https://www.cftc.gov/PressRoom/SpeechesTestimony/opaselig17",
+      "source": "CFTC",
+      "sources": [
+        "CFTC"
+      ],
+      "tier": 1,
+      "published_at": "2026-12-15T17:21:33Z",
+      "published_et": "2026-12-15 17:21 UTC",
+      "coins": [
+        "BTC",
+        "ETH",
+        "SOL",
+        "XRP",
+        "DOGE",
+        "HYPE",
+        "BNB"
+      ],
+      "market_wide": true,
+      "category": "regulation",
+      "direction": "unrated",
+      "rules": [
+        "scope:market-wide",
+        "cat:regulation:source-default",
+        "dir:unrated:no-wording-match"
+      ],
+      "rank_score": 0.319,
+      "source_score": {
+        "label": "unproven",
+        "scored": 0,
+        "hit_rate": null,
+        "reaction_rate": null
+      }
+    },
+    {
+      "id": "6bd90d4a3bc58c92",
+      "title": "Bitcoin Is Now Down 64% From Its Peak: What Happens Next?",
+      "url": "https://decrypt.co/385159/bitcoin-price-down-64-percent-from-peak-what-happens-next",
+      "source": "Decrypt",
+      "sources": [
+        "Decrypt"
+      ],
+      "tier": 3,
+      "published_at": "2026-12-15T17:15:36Z",
+      "published_et": "2026-12-15 17:15 UTC",
+      "coins": [
+        "BTC"
+      ],
+      "market_wide": false,
+      "category": "macro",
+      "direction": "bearish",
+      "rules": [
+        "coin:BTC:itcoin",
+        "cat:macro:inflation",
+        "dir:bearish:earish"
+      ],
+      "rank_score": 0.299,
+      "source_score": {
+        "label": "proven",
+        "scored": 161,
+        "hit_rate": 0.316,
+        "reaction_rate": 0.41
+      }
+    },
+    {
+      "id": "05c266084c64d129",
+      "title": "Ledger Traces Bitcoin Taproot Key Flaw to Randomness Bug, Affecting Eight Apps",
+      "url": "https://decrypt.co/385155/ledger-traces-bitcoin-taproot-key-flaw-to-randomness-bug-affecting-eight-apps",
+      "source": "Decrypt",
+      "sources": [
+        "Decrypt"
+      ],
+      "tier": 3,
+      "published_at": "2026-12-15T15:54:09Z",
+      "published_et": "2026-12-15 15:54 UTC",
+      "coins": [
+        "BTC"
+      ],
+      "market_wide": false,
+      "category": "other",
+      "direction": "unrated",
+      "rules": [
+        "coin:BTC:itcoin",
+        "cat:other:default",
+        "dir:unrated:no-wording-match"
+      ],
+      "rank_score": 0.329,
+      "source_score": {
+        "label": "proven",
+        "scored": 161,
+        "hit_rate": 0.316,
+        "reaction_rate": 0.41
+      }
+    },
+    {
+      "id": "be1d6acbb031f6b4",
+      "title": "Crypto Hack Losses Hit Record $9.6B in 2026 as Binance Heist Dominates: CertiK",
+      "url": "https://decrypt.co/385134/crypto-hack-losses-hit-record-9-6b-in-2026-as-binance-heist-dominates-certik",
+      "source": "Decrypt",
+      "sources": [
+        "Decrypt"
+      ],
+      "tier": 3,
+      "published_at": "2026-12-15T14:01:02Z",
+      "published_et": "2026-12-15 14:01 UTC",
+      "coins": [
+        "BTC",
+        "ETH",
+        "SOL",
+        "XRP",
+        "DOGE",
+        "HYPE",
+        "BNB"
+      ],
+      "market_wide": true,
+      "category": "exchange",
+      "direction": "bearish",
+      "rules": [
+        "scope:market-wide",
+        "cat:exchange:inance",
+        "dir:bearish:hack"
+      ],
+      "rank_score": 0.327,
+      "source_score": {
+        "label": "proven",
+        "scored": 161,
+        "hit_rate": 0.316,
+        "reaction_rate": 0.41
+      }
+    },
+    {
+      "id": "723d927bb550a84e",
+      "title": "Morning Minute: Will Clavicular Save Bitcoin?",
+      "url": "https://decrypt.co/385147/morning-minute-will-clavicular-save-bitcoin",
+      "source": "Decrypt",
+      "sources": [
+        "Decrypt"
+      ],
+      "tier": 3,
+      "published_at": "2026-12-15T13:38:39Z",
+      "published_et": "2026-12-15 13:38 UTC",
+      "coins": [
+        "BTC"
+      ],
+      "market_wide": false,
+      "category": "other",
+      "direction": "unrated",
+      "rules": [
+        "coin:BTC:itcoin",
+        "cat:other:default",
+        "dir:unrated:no-wording-match"
+      ],
+      "rank_score": 0.329,
+      "source_score": {
+        "label": "proven",
+        "scored": 161,
+        "hit_rate": 0.316,
+        "reaction_rate": 0.41
+      }
+    },
+    {
+      "id": "af9d977c7dfc5ccf",
+      "title": "Vitalik Buterin Says Ethereum Should Move to 160-Bit Security as AI Threat Looms",
+      "url": "https://decrypt.co/385131/vitalik-buterin-says-ethereum-should-move-to-160-bit-security-as-ai-threat-looms",
+      "source": "Decrypt",
+      "sources": [
+        "Decrypt"
+      ],
+      "tier": 3,
+      "published_at": "2026-12-15T11:50:46Z",
+      "published_et": "2026-12-15 11:50 UTC",
+      "coins": [
+        "ETH"
+      ],
+      "market_wide": false,
+      "category": "protocol",
+      "direction": "unrated",
+      "rules": [
+        "coin:ETH:ethereum",
+        "cat:protocol:upgrade",
+        "dir:unrated:no-wording-match"
+      ],
+      "rank_score": 0.263,
+      "source_score": {
+        "label": "proven",
+        "scored": 161,
+        "hit_rate": 0.316,
+        "reaction_rate": 0.41
+      }
+    },
+    {
+      "id": "e276bdb22bee7579",
+      "title": "Cyprus Operation Breaks Up $52M Crypto Investment Scam With 2,600 Victims",
+      "url": "https://decrypt.co/385129/cyprus-operation-breaks-up-52m-crypto-investment-scam-with-2600-victims",
+      "source": "Decrypt",
+      "sources": [
+        "Decrypt"
+      ],
+      "tier": 3,
+      "published_at": "2026-12-15T11:11:07Z",
+      "published_et": "2026-12-15 11:11 UTC",
+      "coins": [
+        "BTC",
+        "ETH",
+        "SOL",
+        "XRP",
+        "DOGE",
+        "HYPE",
+        "BNB"
+      ],
+      "market_wide": true,
+      "category": "other",
+      "direction": "unrated",
+      "rules": [
+        "scope:market-wide",
+        "cat:other:default",
+        "dir:unrated:no-wording-match"
+      ],
+      "rank_score": 0.34,
+      "source_score": {
+        "label": "proven",
+        "scored": 161,
+        "hit_rate": 0.316,
+        "reaction_rate": 0.41
+      }
+    },
+    {
+      "id": "a4d02b18a0b2e2da",
+      "title": "Bitcoin Dips to $44K as Strong Dollar and Central Bank Week Weigh on Crypto",
+      "url": "https://decrypt.co/385126/bitcoin-dips-to-44k-as-strong-dollar-and-central-bank-week-weigh-on-crypto",
+      "source": "Decrypt",
+      "sources": [
+        "Decrypt"
+      ],
+      "tier": 3,
+      "published_at": "2026-12-15T10:40:27Z",
+      "published_et": "2026-12-15 10:40 UTC",
+      "coins": [
+        "BTC"
+      ],
+      "market_wide": false,
+      "category": "macro",
+      "direction": "unrated",
+      "rules": [
+        "coin:BTC:itcoin",
+        "cat:macro:central bank",
+        "dir:unrated:no-wording-match"
+      ],
+      "rank_score": 0.312,
+      "source_score": {
+        "label": "proven",
+        "scored": 161,
+        "hit_rate": 0.316,
+        "reaction_rate": 0.41
+      }
+    },
+    {
+      "id": "2d2a14fdf71b0287",
+      "title": "SEC Approves 2027 PCAOB Budget and Accounting Support Fee",
+      "url": "https://www.sec.gov/newsroom/press-releases/2026-132-sec-approves-2027-pcaob-budget-accounting-support-fee",
+      "source": "SEC",
+      "sources": [
+        "SEC"
+      ],
+      "tier": 1,
+      "published_at": "2026-12-14T16:45:00Z",
+      "published_et": "2026-12-14 16:45 UTC",
+      "coins": [
+        "BTC",
+        "ETH",
+        "SOL",
+        "XRP",
+        "DOGE",
+        "HYPE",
+        "BNB"
+      ],
+      "market_wide": true,
+      "category": "regulation",
+      "direction": "bullish",
+      "rules": [
+        "scope:market-wide",
+        "cat:regulation:sec",
+        "dir:bullish:approv"
+      ],
+      "rank_score": 0.353,
+      "source_score": {
+        "label": "unproven",
+        "scored": 7,
+        "hit_rate": null,
+        "reaction_rate": 0.571
+      }
+    },
+    {
+      "id": "642ff535958a34c4",
+      "title": "SEC Proposes Amendments to Reduce Burdens and Streamline Reporting of Securities Loans, Short Positions",
+      "url": "https://www.sec.gov/newsroom/press-releases/2026-131-sec-proposes-amendments-reduce-burdens-streamline-reporting-securities-loans-short-positions",
+      "source": "SEC",
+      "sources": [
+        "SEC"
+      ],
+      "tier": 1,
+      "published_at": "2026-12-11T19:00:00Z",
+      "published_et": "2026-12-11 19:00 UTC",
+      "coins": [
+        "BTC",
+        "ETH",
+        "SOL",
+        "XRP",
+        "DOGE",
+        "HYPE",
+        "BNB"
+      ],
+      "market_wide": true,
+      "category": "regulation",
+      "direction": "unrated",
+      "rules": [
+        "scope:market-wide",
+        "cat:regulation:sec",
+        "dir:unrated:no-wording-match"
+      ],
+      "rank_score": 0.328,
+      "source_score": {
+        "label": "unproven",
+        "scored": 7,
+        "hit_rate": null,
+        "reaction_rate": 0.571
+      }
+    },
+    {
+      "id": "9c4c224a3a14c3c3",
+      "title": "SEC Seeks Candidates for Membership on the Investor Advisory Committee",
+      "url": "https://www.sec.gov/newsroom/press-releases/2026-130-sec-seeks-candidates-membership-investor-advisory-committee",
+      "source": "SEC",
+      "sources": [
+        "SEC"
+      ],
+      "tier": 1,
+      "published_at": "2026-12-11T17:39:07Z",
+      "published_et": "2026-12-11 17:39 UTC",
+      "coins": [
+        "BTC",
+        "ETH",
+        "SOL",
+        "XRP",
+        "DOGE",
+        "HYPE",
+        "BNB"
+      ],
+      "market_wide": true,
+      "category": "regulation",
+      "direction": "unrated",
+      "rules": [
+        "scope:market-wide",
+        "cat:regulation:sec",
+        "dir:unrated:no-wording-match"
+      ],
+      "rank_score": 0.328,
+      "source_score": {
+        "label": "unproven",
+        "scored": 7,
+        "hit_rate": null,
+        "reaction_rate": 0.571
+      }
+    }
+  ]
+}
