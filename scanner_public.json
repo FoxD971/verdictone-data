@@ -1,25 +1,25 @@
 {
-  "generated_et": "2026-12-18 09:23 EST",
+  "generated_et": "2026-12-18 09:38 EST",
   "source": "OKX public perpetual swaps (proxy)",
-  "freshness": "validated: all 7 symbols, last closed 15m 12-18 14:00Z (09:00 EST), 1m current at fetch 14:23Z, parallel fetch with per-request fresh clock, no data errors",
+  "freshness": "validated: all 7 symbols, last closed 15m 12-18 14:15Z (09:15 EST), 1m current at fetch 14:38Z, parallel fetch with per-request fresh clock, no data errors",
   "regime": {
-    "read": "Downtrend intact at the lows with a small bounce in progress: BTC closed the 09:00 EST 15m down at 44025.5 but price has bounced to 44172.4, ETH closed up small at 1426.87, and every other symbol closed the bar down; no long reclaim anywhere and all shorts are extended at the lows with no retest entry.",
-    "btc": "BTC closed 09:00 EST 15m down at 44025.5, low 43983.1, price 44172.4, 15m ADX 21.4 with -DI 29.6 leading, volume 0.86x, funding 0.0061%",
-    "eth": "ETH closed 09:00 EST 15m up at 1426.87, low 1424.16, price 1432.0, 15m ADX 19.8 with -DI 24.8 leading, volume 0.63x, funding -0.0006%"
+    "read": "Bounce bar at the lows, not a flip: every symbol closed the 09:15 EST 15m up, BTC at 44200.0 and ETH at 1438.54, but BTC is still below its 44575.7 swing high, ETH only re-entered its already-alerted long zone, and no symbol reclaimed a swing high; shorts are extended at the lows with no retest rejection, longs have no fresh reclaim.",
+    "btc": "BTC closed 09:15 EST 15m up at 44200.0, low 44004.9, price 44393.6, 15m ADX 21.3 with -DI 26.8 leading, volume 1.72x, funding 0.0062%",
+    "eth": "ETH closed 09:15 EST 15m up at 1438.54, low 1426.31, price 1440.84, 15m ADX 18.6 with +DI 22.5 leading, volume 1.95x, funding -0.0003%"
   },
   "symbols": [
     {
       "symbol": "BTC",
-      "price": 44172.4,
+      "price": 44393.6,
       "state": "flat",
       "levels": {
         "last_closed_15m": null
       },
       "long": {
-        "candidate_or_rejection": "rejection: no long, no closed 15m reclaim of 44575.7 swing high; 09:00 bar closed down at 44025.5. Level that changes it is a closed 15m above 44575.7"
+        "candidate_or_rejection": "rejection: no long, no closed 15m reclaim of 44575.7 swing high; 09:15 bar closed up at 44200.0 but well below that level. Level that changes it is a closed 15m above 44575.7"
       },
       "short": {
-        "candidate_or_rejection": "already-alerted open_unfilled short btc-short-2026-12-17-2130-support-loss, entry 44467.6-44682.5, stop 44760, TP1 44100 and TP2 43843.9 both already passed intrabar on earlier bars, no fill record so no resolution and no R, no second alert under v2.4. Price 44172.4 has bounced back above TP1 but remains below the entry zone; fresh short here has no retest entry.",
+        "candidate_or_rejection": "already-alerted open_unfilled short btc-short-2026-12-17-2130-support-loss, entry 44467.6-44682.5, stop 44760, TP1 44100 and TP2 43843.9 both already passed intrabar on earlier bars, no fill record so no resolution and no R, no second alert under v2.4. 09:15 bar closed up, price 44393.6 bounced toward the entry zone but is not in it; no fresh short confirmation this bar",
         "gates": {
           "gates": {
             "levels_sane": {
@@ -36,12 +36,12 @@
               "note": "short: stop 44760.0 > entry hi 44682.5, tp1 44100.0 and tp2 43843.9 < entry lo 44467.6"
             },
             "confirmation": {
-              "pass": true,
+              "pass": false,
               "value": {
-                "closed_15m": true,
-                "kind": "prior_support_loss_continuation; 09:00 bar closed down at 44025.5"
+                "closed_15m": false,
+                "kind": "no_fresh_short_confirmation_0915_bar_closed_up_at_44200"
               },
-              "note": "closed 15m confirmation present"
+              "note": "no closed 15m confirmation (wicks/intrabar never confirm)"
             },
             "btc_agreement": {
               "pass": false,
@@ -54,24 +54,24 @@
             "volume_or_adx": {
               "pass": true,
               "value": {
-                "volume_x": 0.86,
-                "volume_pass": false,
-                "adx": 21.4,
+                "volume_x": 1.72,
+                "volume_pass": true,
+                "adx": 21.3,
                 "adx_pass": true,
-                "plus_di": 14.6,
-                "minus_di": 29.6
+                "plus_di": 17.8,
+                "minus_di": 26.8
               },
-              "note": "volume 0.86x fails; ADX 21.4 with DI leading passes; either passing passes"
+              "note": "volume 1.72x passes; ADX 21.3 with DI leading passes; either passing passes"
             },
             "chase": {
-              "pass": false,
+              "pass": true,
               "value": {
-                "price_now": 44172.4,
+                "price_now": 44393.6,
                 "entry_ref": 44467.6,
-                "distance_R": 0.4571,
+                "distance_R": 0.1146,
                 "reached_tp1": false
               },
-              "note": "price 0.457R from entry edge 44467.6"
+              "note": "price 0.115R from entry edge 44467.6"
             },
             "tp1_reward": {
               "pass": false,
@@ -92,15 +92,15 @@
           "overall": {
             "all_pass": false,
             "failed": [
+              "confirmation",
               "btc_agreement",
-              "chase",
               "tp1_reward"
             ]
           },
           "all_pass": false,
           "failed": [
+            "confirmation",
             "btc_agreement",
-            "chase",
             "tp1_reward"
           ],
           "effective_stop": 45113.372515,
@@ -118,7 +118,7 @@
         }
       },
       "candidate_or_rejection": {
-        "candidate_or_rejection": "already-alerted open_unfilled short btc-short-2026-12-17-2130-support-loss, entry 44467.6-44682.5, stop 44760, TP1 44100 and TP2 43843.9 both already passed intrabar on earlier bars, no fill record so no resolution and no R, no second alert under v2.4. Price 44172.4 has bounced back above TP1 but remains below the entry zone; fresh short here has no retest entry.",
+        "candidate_or_rejection": "already-alerted open_unfilled short btc-short-2026-12-17-2130-support-loss, entry 44467.6-44682.5, stop 44760, TP1 44100 and TP2 43843.9 both already passed intrabar on earlier bars, no fill record so no resolution and no R, no second alert under v2.4. 09:15 bar closed up, price 44393.6 bounced toward the entry zone but is not in it; no fresh short confirmation this bar",
         "gates": {
           "gates": {
             "levels_sane": {
@@ -135,12 +135,12 @@
               "note": "short: stop 44760.0 > entry hi 44682.5, tp1 44100.0 and tp2 43843.9 < entry lo 44467.6"
             },
             "confirmation": {
-              "pass": true,
+              "pass": false,
               "value": {
-                "closed_15m": true,
-                "kind": "prior_support_loss_continuation; 09:00 bar closed down at 44025.5"
+                "closed_15m": false,
+                "kind": "no_fresh_short_confirmation_0915_bar_closed_up_at_44200"
               },
-              "note": "closed 15m confirmation present"
+              "note": "no closed 15m confirmation (wicks/intrabar never confirm)"
             },
             "btc_agreement": {
               "pass": false,
@@ -153,24 +153,24 @@
             "volume_or_adx": {
               "pass": true,
               "value": {
-                "volume_x": 0.86,
-                "volume_pass": false,
-                "adx": 21.4,
+                "volume_x": 1.72,
+                "volume_pass": true,
+                "adx": 21.3,
                 "adx_pass": true,
-                "plus_di": 14.6,
-                "minus_di": 29.6
+                "plus_di": 17.8,
+                "minus_di": 26.8
               },
-              "note": "volume 0.86x fails; ADX 21.4 with DI leading passes; either passing passes"
+              "note": "volume 1.72x passes; ADX 21.3 with DI leading passes; either passing passes"
             },
             "chase": {
-              "pass": false,
+              "pass": true,
               "value": {
-                "price_now": 44172.4,
+                "price_now": 44393.6,
                 "entry_ref": 44467.6,
-                "distance_R": 0.4571,
+                "distance_R": 0.1146,
                 "reached_tp1": false
               },
-              "note": "price 0.457R from entry edge 44467.6"
+              "note": "price 0.115R from entry edge 44467.6"
             },
             "tp1_reward": {
               "pass": false,
@@ -191,15 +191,15 @@
           "overall": {
             "all_pass": false,
             "failed": [
+              "confirmation",
               "btc_agreement",
-              "chase",
               "tp1_reward"
             ]
           },
           "all_pass": false,
           "failed": [
+            "confirmation",
             "btc_agreement",
-            "chase",
             "tp1_reward"
           ],
           "effective_stop": 45113.372515,
@@ -219,13 +219,13 @@
     },
     {
       "symbol": "ETH",
-      "price": 1432.0,
+      "price": 1440.84,
       "state": "flat",
       "levels": {
         "last_closed_15m": null
       },
       "long": {
-        "candidate_or_rejection": "already-alerted open_unfilled long eth-long-2026-12-18-0545-breakout, entry 1435.57-1440.22, stop 1420.0886315, TP1 1450.4, TP2 1494.6, price 1432.0 just below zone, 09:00 close 1426.87 below zone, episode unfilled with no fill record so no resolution and no R; gates now fail btc_agreement, volume_or_adx and tp1_reward, no new alert",
+        "candidate_or_rejection": "already-alerted open_unfilled long eth-long-2026-12-18-0545-breakout, entry 1435.57-1440.22, stop 1420.0886315, TP1 1450.4, TP2 1494.6: 09:15 bar closed at 1438.54 inside the entry zone on 1.95x volume and price now 1440.84 is just above the zone top, but there is no explicit fill record, so the episode stays open_unfilled with no resolution and no R, and no second alert under v2.4 (single alert per episode already delivered). Gates re-run in the ledger update",
         "gates": {
           "gates": {
             "levels_sane": {
@@ -245,71 +245,67 @@
               "pass": true,
               "value": {
                 "closed_15m": true,
-                "kind": "prior_breakout; no fresh confirmation this bar, 09:00 close 1426.87 below zone"
+                "kind": "0915_close_1438.54_inside_entry_zone_prior_breakout_episode"
               },
               "note": "closed 15m confirmation present"
             },
             "btc_agreement": {
-              "pass": false,
+              "pass": true,
               "value": {
-                "btc_closed_direction": "down",
+                "btc_closed_direction": "up",
                 "want": "up"
               },
-              "note": "BTC closed 15m down, does not agree with long"
+              "note": "BTC closed 15m up, agrees with long"
             },
             "volume_or_adx": {
-              "pass": false,
+              "pass": true,
               "value": {
-                "volume_x": 0.63,
-                "volume_pass": false,
-                "adx": 19.8,
+                "volume_x": 1.95,
+                "volume_pass": true,
+                "adx": 18.6,
                 "adx_pass": false,
-                "plus_di": 12.9,
-                "minus_di": 24.8
+                "plus_di": 22.5,
+                "minus_di": 21.5
               },
-              "note": "volume 0.63x fails; ADX 19.8 with DI not leading fails; either passing passes"
+              "note": "volume 1.95x passes; ADX 18.6 with DI leading fails; either passing passes"
             },
             "chase": {
               "pass": true,
               "value": {
-                "price_now": 1432.0,
-                "entry_ref": 1435.57,
-                "distance_R": 0.1725,
+                "price_now": 1440.84,
+                "entry_ref": 1440.22,
+                "distance_R": 0.0281,
                 "reached_tp1": false
               },
-              "note": "price 0.172R from entry edge 1435.57"
+              "note": "price 0.028R from entry edge 1440.22"
             },
             "tp1_reward": {
               "pass": false,
-              "value": 0.3334,
-              "note": "TP1 0.333R after 0.12% costs at worst zone edge 1440.22 with stop 1414.8686315; clean gate is >= 1.2R"
+              "value": 0.3824,
+              "note": "TP1 0.382R after 0.12% costs at worst zone edge 1440.22 with stop 1418.1186315; clean gate is >= 1.2R"
             },
             "stop_placement": {
               "pass": true,
               "value": {
                 "proposed_stop": 1420.0886315,
-                "adjusted_stop": 1414.8686315,
+                "adjusted_stop": 1418.1186315,
                 "adjusted": true,
-                "swing_extreme": 1415.3
+                "swing_extreme": 1418.55
               },
-              "note": "proposed stop 1420.0886315 was inside the swings; auto-adjusted to 1414.8686315 beyond extreme 1415.3"
+              "note": "proposed stop 1420.0886315 was inside the swings; auto-adjusted to 1418.1186315 beyond extreme 1418.55"
             }
           },
           "overall": {
             "all_pass": false,
             "failed": [
-              "btc_agreement",
-              "volume_or_adx",
               "tp1_reward"
             ]
           },
           "all_pass": false,
           "failed": [
-            "btc_agreement",
-            "volume_or_adx",
             "tp1_reward"
           ],
-          "effective_stop": 1414.8686315,
+          "effective_stop": 1418.1186315,
           "stop_adjusted": true,
           "episode_key": [
             "ETH",
@@ -319,15 +315,15 @@
               1435.6,
               1440.2
             ],
-            1414.9
+            1418.1
           ]
         }
       },
       "short": {
-        "candidate_or_rejection": "rejection: no fresh short, 09:00 closed up at 1426.87, no closed 15m loss of the 1420.52 swing low. Short trigger would be a closed 15m below 1420.52 with BTC agreeing down on a closed bar"
+        "candidate_or_rejection": "rejection: no fresh short, 09:15 closed up at 1438.54, no closed 15m loss of the 1420.52 swing low. Short trigger would be a closed 15m below 1420.52 with BTC agreeing down on a closed bar"
       },
       "candidate_or_rejection": {
-        "candidate_or_rejection": "already-alerted open_unfilled long eth-long-2026-12-18-0545-breakout, entry 1435.57-1440.22, stop 1420.0886315, TP1 1450.4, TP2 1494.6, price 1432.0 just below zone, 09:00 close 1426.87 below zone, episode unfilled with no fill record so no resolution and no R; gates now fail btc_agreement, volume_or_adx and tp1_reward, no new alert",
+        "candidate_or_rejection": "already-alerted open_unfilled long eth-long-2026-12-18-0545-breakout, entry 1435.57-1440.22, stop 1420.0886315, TP1 1450.4, TP2 1494.6: 09:15 bar closed at 1438.54 inside the entry zone on 1.95x volume and price now 1440.84 is just above the zone top, but there is no explicit fill record, so the episode stays open_unfilled with no resolution and no R, and no second alert under v2.4 (single alert per episode already delivered). Gates re-run in the ledger update",
         "gates": {
           "gates": {
             "levels_sane": {
@@ -347,71 +343,67 @@
               "pass": true,
               "value": {
                 "closed_15m": true,
-                "kind": "prior_breakout; no fresh confirmation this bar, 09:00 close 1426.87 below zone"
+                "kind": "0915_close_1438.54_inside_entry_zone_prior_breakout_episode"
               },
               "note": "closed 15m confirmation present"
             },
             "btc_agreement": {
-              "pass": false,
+              "pass": true,
               "value": {
-                "btc_closed_direction": "down",
+                "btc_closed_direction": "up",
                 "want": "up"
               },
-              "note": "BTC closed 15m down, does not agree with long"
+              "note": "BTC closed 15m up, agrees with long"
             },
             "volume_or_adx": {
-              "pass": false,
+              "pass": true,
               "value": {
-                "volume_x": 0.63,
-                "volume_pass": false,
-                "adx": 19.8,
+                "volume_x": 1.95,
+                "volume_pass": true,
+                "adx": 18.6,
                 "adx_pass": false,
-                "plus_di": 12.9,
-                "minus_di": 24.8
+                "plus_di": 22.5,
+                "minus_di": 21.5
               },
-              "note": "volume 0.63x fails; ADX 19.8 with DI not leading fails; either passing passes"
+              "note": "volume 1.95x passes; ADX 18.6 with DI leading fails; either passing passes"
             },
             "chase": {
               "pass": true,
               "value": {
-                "price_now": 1432.0,
-                "entry_ref": 1435.57,
-                "distance_R": 0.1725,
+                "price_now": 1440.84,
+                "entry_ref": 1440.22,
+                "distance_R": 0.0281,
                 "reached_tp1": false
               },
-              "note": "price 0.172R from entry edge 1435.57"
+              "note": "price 0.028R from entry edge 1440.22"
             },
             "tp1_reward": {
               "pass": false,
-              "value": 0.3334,
-              "note": "TP1 0.333R after 0.12% costs at worst zone edge 1440.22 with stop 1414.8686315; clean gate is >= 1.2R"
+              "value": 0.3824,
+              "note": "TP1 0.382R after 0.12% costs at worst zone edge 1440.22 with stop 1418.1186315; clean gate is >= 1.2R"
             },
             "stop_placement": {
               "pass": true,
               "value": {
                 "proposed_stop": 1420.0886315,
-                "adjusted_stop": 1414.8686315,
+                "adjusted_stop": 1418.1186315,
                 "adjusted": true,
-                "swing_extreme": 1415.3
+                "swing_extreme": 1418.55
               },
-              "note": "proposed stop 1420.0886315 was inside the swings; auto-adjusted to 1414.8686315 beyond extreme 1415.3"
+              "note": "proposed stop 1420.0886315 was inside the swings; auto-adjusted to 1418.1186315 beyond extreme 1418.55"
             }
           },
           "overall": {
             "all_pass": false,
             "failed": [
-              "btc_agreement",
-              "volume_or_adx",
               "tp1_reward"
             ]
           },
           "all_pass": false,
           "failed": [
-            "btc_agreement",
-            "volume_or_adx",
             "tp1_reward"
           ],
-          "effective_stop": 1414.8686315,
+          "effective_stop": 1418.1186315,
           "stop_adjusted": true,
           "episode_key": [
             "ETH",
@@ -421,35 +413,133 @@
               1435.6,
               1440.2
             ],
-            1414.9
+            1418.1
           ]
         }
       }
     },
     {
       "symbol": "SOL",
-      "price": 54.95,
+      "price": 55.15,
       "state": "flat",
       "levels": {
         "last_closed_15m": null
       },
       "long": {
-        "candidate_or_rejection": "rejection: no long, no closed 15m reclaim of 55.41 swing high; 09:00 closed 54.77. Level that changes it is a closed 15m above 55.41"
+        "candidate_or_rejection": "rejection: no long, no closed 15m reclaim of 55.41 swing high; 09:15 closed up at 55.06. Level that changes it is a closed 15m above 55.41"
       },
       "short": {
-        "candidate_or_rejection": "rejection as a fresh candidate: 09:00 closed 54.77, still below the 54.86 swing low but this is the same down move as the already-logged sol-short-2026-12-18-0300 episode, price near the 24h low 54.62 with no failed-retest entry zone, so no new episode and no chase. Failed retest of 54.86 to 55.09 would be the entry condition"
+        "candidate_or_rejection": "rejection as a fresh candidate: already-logged near miss sol-short-2026-12-18-0300 covers the down side, 09:15 closed up at 55.06 with no failed retest of 55.58 to 55.71, so no new episode and no chase",
+        "gates": {
+          "gates": {
+            "levels_sane": {
+              "pass": true,
+              "value": {
+                "stop": 55.9166935,
+                "entry": [
+                  55.58,
+                  55.71
+                ],
+                "tp1": 55.28,
+                "tp2": 55.09
+              },
+              "note": "short: stop 55.9166935 > entry hi 55.71, tp1 55.28 and tp2 55.09 < entry lo 55.58"
+            },
+            "confirmation": {
+              "pass": false,
+              "value": {
+                "closed_15m": false,
+                "kind": "0915_closed_up_at_55.06_no_failed_retest"
+              },
+              "note": "no closed 15m confirmation (wicks/intrabar never confirm)"
+            },
+            "btc_agreement": {
+              "pass": false,
+              "value": {
+                "btc_closed_direction": "up",
+                "want": "down"
+              },
+              "note": "BTC closed 15m up, does not agree with short"
+            },
+            "volume_or_adx": {
+              "pass": true,
+              "value": {
+                "volume_x": 1.37,
+                "volume_pass": true,
+                "adx": 23.3,
+                "adx_pass": true,
+                "plus_di": 17.7,
+                "minus_di": 24.1
+              },
+              "note": "volume 1.37x passes; ADX 23.3 with DI leading passes; either passing passes"
+            },
+            "chase": {
+              "pass": false,
+              "value": {
+                "price_now": 55.15,
+                "entry_ref": 55.58,
+                "distance_R": 1.2771,
+                "reached_tp1": true
+              },
+              "note": "price 1.277R from entry edge 55.58; price already reached TP1"
+            },
+            "tp1_reward": {
+              "pass": false,
+              "value": 0.6929,
+              "note": "TP1 0.693R after 0.12% costs at worst zone edge 55.58 with stop 55.9166935; clean gate is >= 1.2R"
+            },
+            "stop_placement": {
+              "pass": true,
+              "value": {
+                "proposed_stop": 55.9166935,
+                "adjusted_stop": 55.9166935,
+                "adjusted": false,
+                "swing_extreme": 55.9
+              },
+              "note": "stop 55.9166935 already strictly beyond extreme 55.9"
+            }
+          },
+          "overall": {
+            "all_pass": false,
+            "failed": [
+              "confirmation",
+              "btc_agreement",
+              "chase",
+              "tp1_reward"
+            ]
+          },
+          "all_pass": false,
+          "failed": [
+            "confirmation",
+            "btc_agreement",
+            "chase",
+            "tp1_reward"
+          ],
+          "effective_stop": 55.9166935,
+          "stop_adjusted": false,
+          "episode_key": [
+            "SOL",
+            "short",
+            55.58,
+            [
+              55.58,
+              55.71
+            ],
+            55.917
+          ]
+        }
       },
       "candidate_or_rejection": "rejected, see long and short"
     },
     {
       "symbol": "XRP",
-      "price": 0.7508,
+      "price": 0.7525,
       "state": "flat",
       "levels": {
         "last_closed_15m": null
       },
       "long": {
-        "candidate_or_rejection": "stood down by flip and invalidated: deep long plans xrp-long-2026-12-17-1830-deep-zone and xrp-long-2026-12-17-2115-deep-reclaim remain stood_down_by_flip, 09:00 closed 0.7482 below 0.7628 and below the 0.7585 invalidation, no revival. Gates re-run in the ledger updates for both plans",
+        "candidate_or_rejection": "stood down by flip and invalidated: deep long plans xrp-long-2026-12-17-1830-deep-zone and xrp-long-2026-12-17-2115-deep-reclaim remain stood_down_by_flip, 09:15 closed up at 0.7519 but still below 0.7628 and below the 0.7585 invalidation, no revival. Gates re-run in the ledger updates for both plans",
         "gates": {
           "gates": {
             "levels_sane": {
@@ -469,39 +559,39 @@
               "pass": false,
               "value": {
                 "closed_15m": false,
-                "kind": "deep_zone_arrival_no_reclaim_close_0.7482_below_0.7628_and_below_0.7585"
+                "kind": "deep_zone_no_reclaim_close_0.7519_below_0.7628_and_below_0.7585"
               },
               "note": "no closed 15m confirmation (wicks/intrabar never confirm)"
             },
             "btc_agreement": {
-              "pass": false,
+              "pass": true,
               "value": {
-                "btc_closed_direction": "down",
+                "btc_closed_direction": "up",
                 "want": "up"
               },
-              "note": "BTC closed 15m down, does not agree with long"
+              "note": "BTC closed 15m up, agrees with long"
             },
             "volume_or_adx": {
               "pass": true,
               "value": {
-                "volume_x": 1.28,
+                "volume_x": 1.79,
                 "volume_pass": true,
-                "adx": 21.7,
+                "adx": 22.1,
                 "adx_pass": false,
-                "plus_di": 17.1,
-                "minus_di": 39.8
+                "plus_di": 19.9,
+                "minus_di": 34.4
               },
-              "note": "volume 1.28x passes; ADX 21.7 with DI not leading fails; either passing passes"
+              "note": "volume 1.79x passes; ADX 22.1 with DI not leading fails; either passing passes"
             },
             "chase": {
               "pass": false,
               "value": {
-                "price_now": 0.7508,
+                "price_now": 0.7525,
                 "entry_ref": 0.7628,
-                "distance_R": 1.2208,
+                "distance_R": 1.0479,
                 "reached_tp1": false
               },
-              "note": "price 1.221R from entry edge 0.7628"
+              "note": "price 1.048R from entry edge 0.7628"
             },
             "tp1_reward": {
               "pass": false,
@@ -523,7 +613,6 @@
             "all_pass": false,
             "failed": [
               "confirmation",
-              "btc_agreement",
               "chase",
               "tp1_reward"
             ]
@@ -531,7 +620,6 @@
           "all_pass": false,
           "failed": [
             "confirmation",
-            "btc_agreement",
             "chase",
             "tp1_reward"
           ],
@@ -550,37 +638,225 @@
         }
       },
       "short": {
-        "candidate_or_rejection": "rejection as a fresh candidate: price 0.7508 is already well below the 0.7697 structure-flip level and below 0.7585, shorts here would be chasing into the lows with no failed retest of 0.7697 to 0.7720; no new short episode. Short entry only on a failed retest of that zone if price ever returns there"
+        "candidate_or_rejection": "rejection as a fresh candidate: price 0.7525 is already well below the 0.7697 structure-flip level and below 0.7585, shorts here would be chasing into the lows with no failed retest of 0.7697 to 0.7720; no new short episode. Short entry only on a failed retest of that zone if price ever returns there"
       },
       "candidate_or_rejection": "rejected, see long and short"
     },
     {
       "symbol": "DOGE",
-      "price": 0.04553,
+      "price": 0.04587,
       "state": "flat",
       "levels": {
         "last_closed_15m": null
       },
       "long": {
-        "candidate_or_rejection": "rejection: no long, no closed 15m reclaim of 0.04602 swing high. Level that changes it is a closed 15m above 0.04602"
+        "candidate_or_rejection": "rejection: no long, no closed 15m reclaim of 0.04602 swing high; 09:15 closed up at 0.04568. Level that changes it is a closed 15m above 0.04602"
       },
       "short": {
-        "candidate_or_rejection": "rejection as a fresh candidate: 09:00 closed 0.04537 below the 0.04559 area on 1.17x volume, but the already-logged doge-short-2026-12-18-0815 episode covers this down move and price is at the lows; no new episode, no chase"
+        "candidate_or_rejection": "near miss continuation, same episode as doge-short-2026-12-18-0815: 09:15 closed up at 0.04568 inside the 0.04559 to 0.04575 zone, which is not a failed-retest rejection, and gates fail confirmation and tp1_reward; no new candidate record, no alert",
+        "gates": {
+          "gates": {
+            "levels_sane": {
+              "pass": true,
+              "value": {
+                "stop": 0.046063701,
+                "entry": [
+                  0.04559,
+                  0.04575
+                ],
+                "tp1": 0.04536,
+                "tp2": 0.04536
+              },
+              "note": "short: stop 0.046063701 > entry hi 0.04575, tp1 0.04536 and tp2 0.04536 < entry lo 0.04559"
+            },
+            "confirmation": {
+              "pass": false,
+              "value": {
+                "closed_15m": false,
+                "kind": "0915_closed_up_at_0.04568_inside_zone_no_rejection"
+              },
+              "note": "no closed 15m confirmation (wicks/intrabar never confirm)"
+            },
+            "btc_agreement": {
+              "pass": false,
+              "value": {
+                "btc_closed_direction": "up",
+                "want": "down"
+              },
+              "note": "BTC closed 15m up, does not agree with short"
+            },
+            "volume_or_adx": {
+              "pass": true,
+              "value": {
+                "volume_x": 1.7,
+                "volume_pass": true,
+                "adx": 16.5,
+                "adx_pass": false,
+                "plus_di": 22.5,
+                "minus_di": 24.7
+              },
+              "note": "volume 1.7x passes; ADX 16.5 with DI leading fails; either passing passes"
+            },
+            "chase": {
+              "pass": true,
+              "value": {
+                "price_now": 0.04587,
+                "entry_ref": 0.04575,
+                "distance_R": 0.2533,
+                "reached_tp1": false
+              },
+              "note": "price 0.253R from entry edge 0.04575"
+            },
+            "tp1_reward": {
+              "pass": false,
+              "value": 0.2766,
+              "note": "TP1 0.277R after 0.12% costs at worst zone edge 0.04559 with stop 0.046223701; clean gate is >= 1.2R"
+            },
+            "stop_placement": {
+              "pass": true,
+              "value": {
+                "proposed_stop": 0.046063701,
+                "adjusted_stop": 0.046223701,
+                "adjusted": true,
+                "swing_extreme": 0.04621
+              },
+              "note": "proposed stop 0.046063701 was inside the swings; auto-adjusted to 0.046223701 beyond extreme 0.04621"
+            }
+          },
+          "overall": {
+            "all_pass": false,
+            "failed": [
+              "confirmation",
+              "btc_agreement",
+              "tp1_reward"
+            ]
+          },
+          "all_pass": false,
+          "failed": [
+            "confirmation",
+            "btc_agreement",
+            "tp1_reward"
+          ],
+          "effective_stop": 0.046223701,
+          "stop_adjusted": true,
+          "episode_key": [
+            "DOGE",
+            "short",
+            0.0456,
+            [
+              0.0456,
+              0.0457
+            ],
+            0.0462
+          ]
+        }
       },
       "candidate_or_rejection": "rejected, see long and short"
     },
     {
       "symbol": "HYPE",
-      "price": 63.475,
+      "price": 63.579,
       "state": "flat",
       "levels": {
         "last_closed_15m": null
       },
       "long": {
-        "candidate_or_rejection": "rejection: no long, no closed 15m reclaim of 64.799 spike high; 09:00 closed down at 63.28. Level that changes it is a closed 15m above 64.799"
+        "candidate_or_rejection": "near miss recheck, same episode as hype-long-2026-12-18-0145-breakout: 09:15 closed at 63.561 just above 63.531 on 1.35x volume, price 63.579 inside the 63.531 to 63.819 zone, but BTC closed up only as a bounce at the lows with no reclaim of its own swing high, and the long gates fail tp1_reward at the adjusted stop; review record only, no alert, no R",
+        "gates": {
+          "gates": {
+            "levels_sane": {
+              "pass": true,
+              "value": {
+                "stop": 62.8378975,
+                "entry": [
+                  63.531,
+                  63.819
+                ],
+                "tp1": 64.6,
+                "tp2": 66.528
+              },
+              "note": "long: stop 62.8378975 < entry lo 63.531, tp1 64.6 and tp2 66.528 > entry hi 63.819"
+            },
+            "confirmation": {
+              "pass": true,
+              "value": {
+                "closed_15m": true,
+                "kind": "0915_close_63.561_above_63.531_prior_breakout_episode_recheck"
+              },
+              "note": "closed 15m confirmation present"
+            },
+            "btc_agreement": {
+              "pass": true,
+              "value": {
+                "btc_closed_direction": "up",
+                "want": "up"
+              },
+              "note": "BTC closed 15m up, agrees with long"
+            },
+            "volume_or_adx": {
+              "pass": true,
+              "value": {
+                "volume_x": 1.35,
+                "volume_pass": true,
+                "adx": 16.3,
+                "adx_pass": false,
+                "plus_di": 21.6,
+                "minus_di": 21.2
+              },
+              "note": "volume 1.35x passes; ADX 16.3 with DI leading fails; either passing passes"
+            },
+            "chase": {
+              "pass": true,
+              "value": {
+                "price_now": 63.579,
+                "entry_ref": 63.531,
+                "distance_R": 0.0603,
+                "reached_tp1": false
+              },
+              "note": "price 0.060R from entry edge 63.531"
+            },
+            "tp1_reward": {
+              "pass": false,
+              "value": 0.6498,
+              "note": "TP1 0.650R after 0.12% costs at worst zone edge 63.819 with stop 62.734897499999995; clean gate is >= 1.2R"
+            },
+            "stop_placement": {
+              "pass": true,
+              "value": {
+                "proposed_stop": 62.8378975,
+                "adjusted_stop": 62.734897499999995,
+                "adjusted": true,
+                "swing_extreme": 62.754
+              },
+              "note": "proposed stop 62.8378975 was inside the swings; auto-adjusted to 62.734897499999995 beyond extreme 62.754"
+            }
+          },
+          "overall": {
+            "all_pass": false,
+            "failed": [
+              "tp1_reward"
+            ]
+          },
+          "all_pass": false,
+          "failed": [
+            "tp1_reward"
+          ],
+          "effective_stop": 62.734897499999995,
+          "stop_adjusted": true,
+          "episode_key": [
+            "HYPE",
+            "long",
+            63.531,
+            [
+              63.531,
+              63.819
+            ],
+            62.735
+          ]
+        }
       },
       "short": {
-        "candidate_or_rejection": "near miss continuation, same episode as hype-short-2026-12-18-0830-support-loss: third closed 15m below 63.53 at 63.28 on 2.07x volume with BTC agreeing down this bar, price now 63.475 is just below the 63.53 to 63.71 failed-retest zone (not a failed retest, the bar closed down away from it), and gates fail tp1_reward only; no new candidate record, no alert, entry only on a failed retest of 63.53 to 63.71",
+        "candidate_or_rejection": "near miss continuation, same episode as hype-short-2026-12-18-0830-support-loss: 09:15 closed up at 63.561, back above the 63.53 swing low, so this is not a failed-retest rejection and there is no fresh short confirmation; gates fail confirmation and tp1_reward, no new candidate record, no alert, entry only on a failed retest of 63.53 to 63.71",
         "gates": {
           "gates": {
             "levels_sane": {
@@ -597,42 +873,42 @@
               "note": "short: stop 63.877 > entry hi 63.71, tp1 62.754 and tp2 62.201 < entry lo 63.53"
             },
             "confirmation": {
-              "pass": true,
+              "pass": false,
               "value": {
-                "closed_15m": true,
-                "kind": "close_63.28_below_63.53_swing_low_third_close_same_episode_as_0830_near_miss"
+                "closed_15m": false,
+                "kind": "0915_closed_up_at_63.561_no_failed_retest_rejection"
               },
-              "note": "closed 15m confirmation present"
+              "note": "no closed 15m confirmation (wicks/intrabar never confirm)"
             },
             "btc_agreement": {
-              "pass": true,
+              "pass": false,
               "value": {
-                "btc_closed_direction": "down",
+                "btc_closed_direction": "up",
                 "want": "down"
               },
-              "note": "BTC closed 15m down, agrees with short"
+              "note": "BTC closed 15m up, does not agree with short"
             },
             "volume_or_adx": {
               "pass": true,
               "value": {
-                "volume_x": 2.07,
+                "volume_x": 1.35,
                 "volume_pass": true,
-                "adx": 17.4,
+                "adx": 16.3,
                 "adx_pass": false,
-                "plus_di": 18.3,
-                "minus_di": 23.3
+                "plus_di": 21.6,
+                "minus_di": 21.2
               },
-              "note": "volume 2.07x passes; ADX 17.4 with DI leading fails; either passing passes"
+              "note": "volume 1.35x passes; ADX 16.3 with DI not leading fails; either passing passes"
             },
             "chase": {
               "pass": true,
               "value": {
-                "price_now": 63.475,
+                "price_now": 63.579,
                 "entry_ref": 63.53,
-                "distance_R": 0.0427,
+                "distance_R": 0.038,
                 "reached_tp1": false
               },
-              "note": "price 0.043R from entry edge 63.53"
+              "note": "price 0.038R from entry edge 63.53"
             },
             "tp1_reward": {
               "pass": false,
@@ -653,11 +929,15 @@
           "overall": {
             "all_pass": false,
             "failed": [
+              "confirmation",
+              "btc_agreement",
               "tp1_reward"
             ]
           },
           "all_pass": false,
           "failed": [
+            "confirmation",
+            "btc_agreement",
             "tp1_reward"
           ],
           "effective_stop": 64.81808600000001,
@@ -678,24 +958,120 @@
     },
     {
       "symbol": "BNB",
-      "price": 430.72,
+      "price": 432.63,
       "state": "flat",
       "levels": {
         "last_closed_15m": null
       },
       "long": {
-        "candidate_or_rejection": "rejection: no long, no closed 15m reclaim of 435.08 swing high. Level that changes it is a closed 15m above 435.08"
+        "candidate_or_rejection": "rejection: no long, no closed 15m reclaim of 435.08 swing high; 09:15 closed up at 431.35. Level that changes it is a closed 15m above 435.08"
       },
       "short": {
-        "candidate_or_rejection": "rejection as a fresh candidate: 09:00 closed 429.1 below the 429.18 swing low on 1.5x volume, a marginal closed loss, but the already-logged bnb-short-2026-12-18-0130 episode covers the down side and price is at the lows with no failed retest; no new episode, no chase. Failed retest of 429.18 would be the entry condition"
+        "candidate_or_rejection": "near miss continuation, same episode as bnb-short-2026-12-18-0130: 09:15 closed up at 431.35 inside the 431.02 to 432.28 zone on 2.05x volume, which is not a failed-retest rejection, and gates fail confirmation and tp1_reward; no new candidate record, no alert, entry only on a failed retest rejection in that zone",
+        "gates": {
+          "gates": {
+            "levels_sane": {
+              "pass": true,
+              "value": {
+                "stop": 434.369495,
+                "entry": [
+                  431.02,
+                  432.28
+                ],
+                "tp1": 428.7,
+                "tp2": 425.57
+              },
+              "note": "short: stop 434.369495 > entry hi 432.28, tp1 428.7 and tp2 425.57 < entry lo 431.02"
+            },
+            "confirmation": {
+              "pass": false,
+              "value": {
+                "closed_15m": false,
+                "kind": "0915_closed_up_at_431.35_inside_zone_no_failed_retest_rejection"
+              },
+              "note": "no closed 15m confirmation (wicks/intrabar never confirm)"
+            },
+            "btc_agreement": {
+              "pass": false,
+              "value": {
+                "btc_closed_direction": "up",
+                "want": "down"
+              },
+              "note": "BTC closed 15m up, does not agree with short"
+            },
+            "volume_or_adx": {
+              "pass": true,
+              "value": {
+                "volume_x": 2.05,
+                "volume_pass": true,
+                "adx": 16.8,
+                "adx_pass": false,
+                "plus_di": 21.9,
+                "minus_di": 28.7
+              },
+              "note": "volume 2.05x passes; ADX 16.8 with DI leading fails; either passing passes"
+            },
+            "chase": {
+              "pass": true,
+              "value": {
+                "price_now": 432.63,
+                "entry_ref": 432.28,
+                "distance_R": 0.1195,
+                "reached_tp1": false
+              },
+              "note": "price 0.119R from entry edge 432.28"
+            },
+            "tp1_reward": {
+              "pass": false,
+              "value": 0.4303,
+              "note": "TP1 0.430R after 0.12% costs at worst zone edge 431.02 with stop 435.209495; clean gate is >= 1.2R"
+            },
+            "stop_placement": {
+              "pass": true,
+              "value": {
+                "proposed_stop": 434.369495,
+                "adjusted_stop": 435.209495,
+                "adjusted": true,
+                "swing_extreme": 435.08
+              },
+              "note": "proposed stop 434.369495 was inside the swings; auto-adjusted to 435.209495 beyond extreme 435.08"
+            }
+          },
+          "overall": {
+            "all_pass": false,
+            "failed": [
+              "confirmation",
+              "btc_agreement",
+              "tp1_reward"
+            ]
+          },
+          "all_pass": false,
+          "failed": [
+            "confirmation",
+            "btc_agreement",
+            "tp1_reward"
+          ],
+          "effective_stop": 435.209495,
+          "stop_adjusted": true,
+          "episode_key": [
+            "BNB",
+            "short",
+            431.0,
+            [
+              431.0,
+              432.3
+            ],
+            435.2
+          ]
+        }
       },
       "candidate_or_rejection": "rejected, see long and short"
     }
   ],
-  "best_candidate": "none clean: HYPE short is a third close below 63.53 in the same near-miss episode with price just below its retest zone, but gates fail tp1_reward; BTC short is already alerted and unfilled; all other shorts are at the lows with no retest entry, and no long has a reclaim",
-  "decision": "no-alert: no clean candidate and no entry owed. BTC short stays open_unfilled after passing TP1 and TP2 intrabar with no fill record (no R, no second alert under v2.4). ETH long stays open_unfilled just below its zone, gates weakening. HYPE short is a third close below 63.53 in the same near-miss episode, price just below its retest zone and gates fail tp1_reward, so no alert. XRP deep longs remain stood down by flip and invalidated, no revival. No material-move news search: no symbol meets the material-move threshold this bar (largest 1h move HYPE -0.88 pct), so no news search.",
+  "best_candidate": "none clean: ETH long is the closest, with a close inside its already-alerted entry zone, but it is the same episode already alerted (no second alert under v2.4), it has no explicit fill record, and its gates still fail tp1_reward at the adjusted stop; no other long has a reclaim and no short has a failed-retest entry",
+  "decision": "no-alert: no clean candidate and no never-alerted confirmed trigger owed. BTC short stays open_unfilled after passing TP1 and TP2 intrabar with no fill record (no R, no second alert under v2.4). ETH long stays open_unfilled: the 09:15 close at 1438.54 landed inside its entry zone, logged as a recheck on the same episode, no fill record so no filled state and no R. HYPE, BNB, SOL and DOGE shorts are all same-episode near misses with an up close and no failed-retest rejection. XRP deep longs remain stood down by flip and invalidated, no revival. News check triggered by BTC +1.18 pct in 1h: a web news search found no fresh catalyst for this bounce hour; background context is crowded short positioning and short covering around the Dec 18 Bank of Japan hike to 1.5 pct (Coinjuice, updated about 14 hours before the search), so the reaction is read as a bounce at the lows, not a structure flip, and no headline is traded.",
   "xrp_reentry": {
-    "state": "invalidated and stood down by flip: price 0.7508, 09:00 close 0.7482 below 0.7585 invalidation and below 0.7628 deep reclaim; no zone is live, no reclaim, gate, or short retest is in play at the lows"
+    "state": "invalidated and stood down by flip: price 0.7525, 09:15 close 0.7519 below 0.7585 invalidation and below 0.7628 deep reclaim; no zone is live, no reclaim, gate, or short retest is in play at the lows"
   },
   "open_candidates": [
     {
@@ -911,10 +1287,6 @@
   },
   "thought_log": [
     {
-      "ts_et": "2026-12-18 06:38 EST",
-      "summary": "no-alert: no new clean candidate and no never-alerted confirmed trigger. BTC short and ETH long are already-alerted open_unfilled episodes (re-confirmations logged, no second alert per v2.4). SOL, BNB and HYPE near misses stay unconfirmed review records. XRP deep long remains stood down by flip and invalidated, no revival (close 0.7591"
-    },
-    {
       "ts_et": "2026-12-18 06:53 EST",
       "summary": "no-alert: no new clean candidate and no never-alerted confirmed trigger. BTC short and ETH long are already-alerted open_unfilled episodes (re-confirmations logged, no second alert per v2.4). SOL, BNB and HYPE near misses stay unconfirmed review records. XRP deep long remains stood down by flip and invalidated, no revival (close 0.7590"
     },
@@ -957,6 +1329,10 @@
     {
       "ts_et": "2026-12-18 09:23 EST",
       "summary": "no-alert: no clean candidate and no entry owed. BTC short stays open_unfilled after passing TP1 and TP2 intrabar with no fill record (no R, no second alert under v2.4). ETH long stays open_unfilled just below its zone, gates weakening. HYPE short is a third close below 63.53 in the same near-miss episode, price just below its retest zone"
+    },
+    {
+      "ts_et": "2026-12-18 09:38 EST",
+      "summary": "no-alert: no clean candidate and no never-alerted confirmed trigger owed. BTC short stays open_unfilled after passing TP1 and TP2 intrabar with no fill record (no R, no second alert under v2.4). ETH long stays open_unfilled: the 09:15 close at 1438.54 landed inside its entry zone, logged as a recheck on the same episode, no fill record"
     }
   ]
 }
