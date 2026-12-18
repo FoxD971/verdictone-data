@@ -140,7 +140,10 @@
         "quality": "rejected",
         "note": "No closed 15m under 0.7585 invalidation (close 0.7589 held). Short trigger: closed 15m under 0.7585, failed retest entry only, never chasing the loss candle."
       },
-      "candidate_or_rejection": "rejected, see long and short"
+      "candidate_or_rejection": {
+        "quality": "rejected_not_confirmed",
+        "note": "Deep arrival is not a knife catch: no closed 15m reclaim above 0.7628 yet (last close 0.7589). Long trigger: closed 15m above 0.7628 with BTC stabilising, stop 0.7585, TP1 0.7697, TP2 0.7800, no chase above 0.7665."
+      }
     },
     {
       "symbol": "DOGE",
@@ -324,6 +327,20 @@
       "tp2": 0.04914,
       "state": "open_unfilled",
       "ts_et": "2026-12-18 10:23 EST"
+    },
+    {
+      "candidate_id": "xrp-long-2026-12-18-1045-deep-reclaim-revival",
+      "symbol": "XRP",
+      "direction": "long",
+      "entry": [
+        0.7628,
+        0.7665
+      ],
+      "stop": 0.7509,
+      "tp1": 0.7697,
+      "tp2": 0.78,
+      "state": "open_unfilled",
+      "ts_et": "2026-12-18 11:00 EST"
     }
   ],
   "results": {
