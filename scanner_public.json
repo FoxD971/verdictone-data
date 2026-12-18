@@ -1,23 +1,23 @@
 {
-  "generated_et": "2026-12-18 15:08 EST",
+  "generated_et": "2026-12-18 15:23 EST",
   "source": "OKX public perpetual swaps (proxy; not Bitunix)",
-  "freshness": "valid: last closed 15m 19:45Z for all 7 symbols, fetched 20:08Z, contiguous validated by scan.py",
+  "freshness": "valid: last closed 15m 20:00Z for all 7 symbols, fetched 20:23Z, contiguous validated by scan.py",
   "regime": {
-    "btc": "up, ADX 45.2, +DI 26.6 leading, close 45763.9 on 19:45Z bar",
-    "eth": "up, ADX 47.9, +DI 29.9 leading, close 1498.94",
+    "btc": "up, ADX 44.2, +DI 25.4 leading, close 45613.3 on 20:00Z bar",
+    "eth": "up, ADX 47.1, +DI 28.9 leading, close 1496.79",
     "read": "BTC and ETH up on closed 15m with strong ADX and +DI leading; longs favoured, shorts blocked into support."
   },
   "symbols": [
     {
       "symbol": "BTC",
-      "price": 45686.8,
-      "state": "up (ADX 45.2)",
+      "price": 45637.8,
+      "state": "up (ADX 44.2)",
       "levels": {
         "last_closed_15m": null
       },
       "long": {
         "state": "rejection",
-        "note": "14:45 close 45763.9, holding above 45560.1 and 45193.4, still under 45988/46000 swing high on 0.98x volume; no fresh closed break of a real level, no chase."
+        "note": "14:45 close was 45763.9; 15:00 close 45613.3, holding above 45193.4 swing low, still under 46000 swing high on 0.37x volume; no fresh closed break of a real level, no chase."
       },
       "short": {
         "state": "rejection",
@@ -27,14 +27,14 @@
     },
     {
       "symbol": "ETH",
-      "price": 1499.71,
-      "state": "up (ADX 47.9)",
+      "price": 1497.65,
+      "state": "up (ADX 47.1)",
       "levels": {
         "last_closed_15m": null
       },
       "long": {
         "state": "rejection",
-        "note": "14:45 close 1498.94, holding above 1494.6, still under 1508.8 swing high on 0.56x volume; no fresh level break, no chase. Clean long needs a closed 15m above 1508.8 or a held retest of 1494.6."
+        "note": "15:00 close 1496.79, holding above 1494.6, still under 1508.8 swing high on 0.32x volume; no fresh level break, no chase. Clean long needs a closed 15m above 1508.8 or a held retest of 1494.6."
       },
       "short": {
         "state": "rejection",
@@ -44,14 +44,14 @@
     },
     {
       "symbol": "SOL",
-      "price": 57.55,
-      "state": "up (ADX 54.6)",
+      "price": 57.43,
+      "state": "up (ADX 53.4)",
       "levels": {
         "last_closed_15m": null
       },
       "long": {
         "state": "rejection",
-        "note": "14:45 close 57.63 under the 58.06 swing high on 1.20x volume but pulling back from the high; no closed break and no buyable zone within 0.35R, no chase into resistance. 4h gain 2.26 percent is explained by the broad uptrend structure, no news search."
+        "note": "15:00 close 57.52 under the 58.06 swing high on 0.61x volume, pulling back from the high; no closed break and no buyable zone within 0.35R, no chase into resistance."
       },
       "short": {
         "state": "rejection",
@@ -61,34 +61,34 @@
     },
     {
       "symbol": "XRP",
-      "price": 0.7707,
-      "state": "up (ADX 34.0)",
+      "price": 0.7699,
+      "state": "up (ADX 33.7)",
       "levels": {
         "last_closed_15m": null
       },
       "long": {
         "state": "rejection",
-        "note": "14:45 close 0.7718 above 0.7697 was already evaluated in the prior run as a re-confirmation of the already-alerted reclaim episode with a material stop change; no new closed bar since, no second alert owed under the one-alert rule. Gate acceptance still needs a closed 15m above 0.7800 with a held retest."
+        "note": "15:00 close 0.7695 fractionally below 0.7697, low 0.7692 above episode stops; already-alerted reclaim episode remains open_unfilled, no new candidate and no second alert under the one-alert rule. Gate acceptance still needs a closed 15m above 0.7800 with a held retest."
       },
       "short": {
         "state": "rejection",
-        "note": "Up structure blocks shorts; short trigger would be a closed 15m loss of 0.7697 with BTC and ETH agreeing down, entry only on a failed retest 0.7697 to 0.7720."
+        "note": "Short not confirmed: a closed loss of 0.7697 alone is not enough, BTC closed 45613.3 and ETH closed 1496.79 both stay up with +DI leading, so BTC and ETH do not agree down. Short trigger needs that agreement, entry only on a failed retest 0.7697 to 0.7720."
       },
       "candidate_or_rejection": {
         "state": "rejection",
-        "note": "14:45 close 0.7718 above 0.7697 was already evaluated in the prior run as a re-confirmation of the already-alerted reclaim episode with a material stop change; no new closed bar since, no second alert owed under the one-alert rule. Gate acceptance still needs a closed 15m above 0.7800 with a held retest."
+        "note": "15:00 close 0.7695 fractionally below 0.7697, low 0.7692 above episode stops; already-alerted reclaim episode remains open_unfilled, no new candidate and no second alert under the one-alert rule. Gate acceptance still needs a closed 15m above 0.7800 with a held retest."
       }
     },
     {
       "symbol": "DOGE",
-      "price": 0.04746,
-      "state": "up (ADX 51.8)",
+      "price": 0.04743,
+      "state": "up (ADX 51.9)",
       "levels": {
         "last_closed_15m": null
       },
       "long": {
         "state": "rejection",
-        "note": "Open episode doge-long-2026-12-18-1000: 14:45 close 0.04754, high 0.04762 below TP1 0.04799, low 0.04737 above the stop; episode remains open_unfilled, no new candidate and no add."
+        "note": "Open episode doge-long-2026-12-18-1000: 15:00 close 0.04740, high 0.04757 below TP1 0.04799, low 0.04739 above the stop; episode remains open_unfilled, no new candidate and no add."
       },
       "short": {
         "state": "rejection",
@@ -96,19 +96,19 @@
       },
       "candidate_or_rejection": {
         "state": "rejection",
-        "note": "Open episode doge-long-2026-12-18-1000: 14:45 close 0.04754, high 0.04762 below TP1 0.04799, low 0.04737 above the stop; episode remains open_unfilled, no new candidate and no add."
+        "note": "Open episode doge-long-2026-12-18-1000: 15:00 close 0.04740, high 0.04757 below TP1 0.04799, low 0.04739 above the stop; episode remains open_unfilled, no new candidate and no add."
       }
     },
     {
       "symbol": "HYPE",
-      "price": 65.334,
-      "state": "up (ADX 30.3)",
+      "price": 65.449,
+      "state": "up (ADX 29.6)",
       "levels": {
         "last_closed_15m": null
       },
       "long": {
         "state": "rejection",
-        "note": "14:45 close 65.366, mid-range under 65.741 on 0.38x volume; no closed break of a real level, no chase."
+        "note": "15:00 close 65.246, mid-range under 65.741 on 0.40x volume; no closed break of a real level, no chase."
       },
       "short": {
         "state": "rejection",
@@ -118,14 +118,14 @@
     },
     {
       "symbol": "BNB",
-      "price": 444.07,
-      "state": "up (ADX 46.1)",
+      "price": 443.92,
+      "state": "up (ADX 45.9)",
       "levels": {
         "last_closed_15m": null
       },
       "long": {
         "state": "rejection",
-        "note": "14:45 close 444.21 under 445.26 swing high on 0.70x volume; no fresh closed break, no chase."
+        "note": "15:00 close 443.23 under 445.26 swing high on 0.70x volume; no fresh closed break, no chase."
       },
       "short": {
         "state": "rejection",
@@ -135,10 +135,10 @@
     }
   ],
   "best_candidate": null,
-  "decision": "No alert: no clean candidate and no new never-alerted confirmed trigger owed. The latest closed 15m bar (14:45 EST) was already evaluated in the prior run; this 15:08 EST scan revalidates all 7 symbols with no material change. All three open episodes remain open, and the open DOGE position has no material danger on validated proxy prices.",
+  "decision": "No alert: no clean candidate and no never-alerted confirmed trigger owed. XRP 15:00 EST close 0.7695 sits fractionally below 0.7697 but BTC and ETH do not agree down on closed 15m, so the structure-flip short does not confirm. All other symbols hold up structure with no fresh closed break of a real level. Open episodes remain open_unfilled with no TP2 or stop pass. No news search: no material unexplained move.",
   "xrp_reentry": {
-    "state": "reclaim episode live; 14:45 EST close 0.7718 above 0.7697 already evaluated last run; gate acceptance still needs a close above 0.7800",
-    "zones": "reclaim 0.7697-0.7730, gate 0.7800-0.7820 retest, deep 0.7628 reclaim, invalid under 0.7585"
+    "state": "reclaim episode open_unfilled; 15:00 close 0.7695 fractionally below 0.7697, low 0.7692 above all episode stops, no flip confirmed because BTC and ETH stay up; gate acceptance still needs a closed 15m above 0.7800 with a held retest",
+    "zones": "reclaim 0.7697-0.7730, gate retest 0.7800-0.7820, deep reclaim 0.7628-0.7665, short flip retest 0.7697-0.7720"
   },
   "open_candidates": [
     {
@@ -420,10 +420,6 @@
   },
   "thought_log": [
     {
-      "ts_et": "2026-12-18 12:38 EST",
-      "summary": "No alert: no clean candidate and no new never-alerted confirmed trigger. The 12:15 closes gave no new closed confirmation: BTC and ETH are only back above their floors intrabar, XRP closed under its deep reclaim level, and the BTC short retest setup fails its gates in code. The open DOGE position has no material danger on validated proxy"
-    },
-    {
       "ts_et": "2026-12-18 12:53 EST",
       "summary": "No alert: no clean candidate and no new never-alerted confirmed trigger owed. BTC and ETH reclaimed their floors on the 12:30 closes, but the BTC long fails the TP1 reward gate in code (0.371R after costs into the 46000 high) and was logged as a near miss, and XRP only re-confirmed its already alerted deep-reclaim episode. The open DOGE"
     },
@@ -466,6 +462,10 @@
     {
       "ts_et": "2026-12-18 15:08 EST",
       "summary": "No alert: no clean candidate and no new never-alerted confirmed trigger owed. The latest closed 15m bar (14:45 EST) was already evaluated in the prior run; this 15:08 EST scan revalidates all 7 symbols with no material change. All three open episodes remain open, and the open DOGE position has no material danger on validated proxy prices."
+    },
+    {
+      "ts_et": "2026-12-18 15:23 EST",
+      "summary": "No alert: no clean candidate and no never-alerted confirmed trigger owed. XRP 15:00 EST close 0.7695 sits fractionally below 0.7697 but BTC and ETH do not agree down on closed 15m, so the structure-flip short does not confirm. All other symbols hold up structure with no fresh closed break of a real level. Open episodes remain"
     }
   ]
 }
