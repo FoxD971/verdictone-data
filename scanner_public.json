@@ -1,16 +1,16 @@
 {
-  "generated_et": "2026-12-17 22:38 EST",
+  "generated_et": "2026-12-17 22:53 EST",
   "source": "OKX public perpetual swaps proxy, not a Bitunix fill",
-  "freshness": "valid: last closed 15m 22:15 EST (03:15Z), all 7 symbols validated on OKX proxy at 03:38Z",
+  "freshness": "valid: last closed 15m 22:30 EST (03:30Z), all 7 symbols validated at 22:53 EST",
   "regime": {
-    "btc": "Closed 22:15 EST 15m at 44477.4, third close above the broken 44467.6 level but inside the BTC short retest zone, high 44606.9 under stop 44760, volume 0.58x, ADX 29.5 with minus DI 33.6 still leading, funding 0.0031%",
-    "eth": "Closed 22:15 EST 15m at 1422.3, still under 1428.63, volume 0.88x, ADX 30.6 minus DI 35.6, funding 0.0007%",
-    "read": "Down regime, bounce still holding above broken BTC support but not flipping: minus DI leads on BTC and ETH, volume faded to 0.58x on BTC, and ETH still has no closed reclaim of 1428.63. No long confirmation and no chase short at the lows."
+    "btc": "Closed 22:30 EST 15m at 44643.4, fourth close above 44467.6 on 0.44x volume, ADX 29.5 minus DI 32.0 leading, funding 0.0027%",
+    "eth": "Closed 22:30 EST 15m at 1425.75, still under 1428.63, ADX 30.7 minus DI 34.1, funding -0.0004%",
+    "read": "Down regime, bounce extending but not flipping: minus DI still leads on BTC and ETH, ETH has no closed reclaim of 1428.63, and the bounce presses the unfilled BTC short stop 44760. No long confirmation, no chase short."
   },
   "symbols": [
     {
       "symbol": "BTC",
-      "price": 44608.0,
+      "price": 44741.4,
       "state": "down, bounce holding above broken support, in short retest zone",
       "levels": {
         "last_closed_15m": "12-18 03:15Z"
@@ -21,7 +21,7 @@
     },
     {
       "symbol": "ETH",
-      "price": 1424.9,
+      "price": 1428.49,
       "state": "down, failed wick reclaim",
       "levels": {
         "last_closed_15m": "12-18 03:15Z"
@@ -32,7 +32,7 @@
     },
     {
       "symbol": "SOL",
-      "price": 55.46,
+      "price": 55.6,
       "state": "down, holding above recent low",
       "levels": {
         "last_closed_15m": "12-18 03:15Z"
@@ -43,7 +43,7 @@
     },
     {
       "symbol": "XRP",
-      "price": 0.7653,
+      "price": 0.7677,
       "state": "down, only live side is the filled reclaim long",
       "levels": {
         "last_closed_15m": "12-18 03:15Z"
@@ -54,7 +54,7 @@
     },
     {
       "symbol": "DOGE",
-      "price": 0.04579,
+      "price": 0.04585,
       "state": "down, holding above recent low",
       "levels": {
         "last_closed_15m": "12-18 03:15Z"
@@ -65,7 +65,7 @@
     },
     {
       "symbol": "HYPE",
-      "price": 62.752,
+      "price": 62.882,
       "state": "down, holding above recent low",
       "levels": {
         "last_closed_15m": "12-18 03:15Z"
@@ -76,7 +76,7 @@
     },
     {
       "symbol": "BNB",
-      "price": 432.53,
+      "price": 433.75,
       "state": "down, third close under 433.22, near support",
       "levels": {
         "last_closed_15m": "12-18 03:15Z"
@@ -87,9 +87,9 @@
     }
   ],
   "best_candidate": null,
-  "decision": "no-alert: no new clean candidate, no never-alerted confirmed trigger; already alerted BTC short episode remains unfilled in its retest zone, stop untouched, log only under the single alert rule",
+  "decision": "no-alert: no clean candidate, no new confirmed trigger. Alerted BTC short unfilled and pressing its stop; XRP filled long stays live.",
   "xrp_reentry": {
-    "state": "One live side under v2.6: filled reclaim long (19:00, entry 0.7707, stop 0.7586) stays live, low 0.7607 above stop, TP1 0.7795 untouched. 18:15 flip short stood_down_by_fill. Deep long plan stood down by the 21:00 flip under v2.5, no revival (22:15 close 0.7632 above 0.7628 but BTC 44477.4 under 45560.1 floor). 21:00 flip short unfilled, retest only.",
+    "state": "Filled reclaim long is the only live XRP side under v2.6 (low 0.7630 above stop 0.7586, TP1 0.7795 untouched). Flip short still unfilled, no retest of 0.7697 to 0.7720. Deep long stood down by flip, no revival without BTC agreement.",
     "zones": "Reclaim 0.7697 to 0.7730 on a closed 15m above 0.7697 with BTC above 45560.1; gate 0.7800 retest 0.7800 to 0.7820; deep reclaim above 0.7628 (stood down by the 21:00 flip until revival); invalid under 0.7585; flip short retest 0.7697 to 0.7720"
   },
   "open_candidates": [
@@ -311,10 +311,6 @@
   },
   "thought_log": [
     {
-      "ts_et": "2026-12-17 20:08 EST",
-      "summary": "Bounce base-building, no flip reclaimed (BTC 45253.2 under 45560.1, ETH under 1494.6, minus DI leading both). XRP fourth close above 0.7697 is the same already-alerted reclaim episode, re_confirmed only. No clean entry either side, no alert."
-    },
-    {
       "ts_et": "2026-12-17 20:23 EST",
       "summary": "No alert. XRP fifth straight close above 0.7697 (0.7723), same already-alerted reclaim episode, log only under v2.4. BTC 45215.5 and ETH 1448.82 still under their flips, minus DI leading on both. All other symbols rejected both sides, short near misses unfilled."
     },
@@ -354,6 +350,10 @@
     {
       "ts_et": "2026-12-17 22:38 EST",
       "summary": "22:15 EST closed bar: BTC held above 44467.6 a third bar (close 44477.4, high 44606.9 under the short stop 44760, volume faded to 0.58x, minus DI still leading) and ETH closed 1422.3 under 1428.63, so no long flip. Already alerted BTC short stays unfilled in its retest zone with no rejection close. XRP filled reclaim long stays live (low 0.7607 above stop 0.7586); deep long still stood down, no revival without BTC agreement. No new candidate, no alert."
+    },
+    {
+      "ts_et": "2026-12-17 22:53 EST",
+      "summary": "22:30 EST closed bar: BTC held above 44467.6 a fourth bar (close 44643.4, volume 0.44x, minus DI leading) and price 44741.4 now presses the unfilled alerted BTC short stop 44760 with no fill claimed; ETH closed 1425.75 under 1428.63, so no long flip. XRP filled reclaim long stays live (low 0.7630 above stop 0.7586); flip short unfilled, deep long still stood down. No new candidate, no alert."
     }
   ]
 }
