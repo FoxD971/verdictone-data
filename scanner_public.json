@@ -230,29 +230,14 @@
       "state": "open_unfilled",
       "ts_et": "2026-12-18 11:00 EST",
       "alerted": true
-    },
-    {
-      "candidate_id": "xrp-long-2026-12-18-1115-reclaim-confirmed",
-      "symbol": "XRP",
-      "direction": "long",
-      "entry": [
-        0.7697,
-        0.773
-      ],
-      "stop": 0.7573,
-      "tp1": 0.7795,
-      "tp2": 0.7876,
-      "state": "open_unfilled",
-      "ts_et": "2026-12-18 11:33 EST",
-      "alerted": true
     }
   ],
   "results": {
-    "closed": 9,
+    "closed": 10,
     "wins": 2,
-    "losses": 5,
+    "losses": 6,
     "expired": 2,
-    "total_R": -3.543,
+    "total_R": -4.718,
     "records": [
       {
         "candidate_id": "xrp-long-2026-12-17-1415-gate-accepted",
@@ -415,6 +400,24 @@
         "ts_et": "2026-12-18 13:02 EST",
         "alerted": true,
         "note": "Retired spent unfilled per the Dec 18 retirement rule (D order 12:55 EST): episode was alerted as NO ENTRY, never filled, no fill record exists. Validated OKX proxy 15m bar 2026-12-18 15:45Z (10:45 EST) traded high 1497.01 and closed 1496.56, at and above TP2 1494.6, after price ran through TP1 1450.4 without ever retesting the 1435.57 to 1440.22 entry zone. Later validated bars traded higher still (16:30Z high 1512.68). Retires as expired_unfilled: counts under results.expired only, never a win, never a loss, no R."
+      },
+      {
+        "candidate_id": "xrp-long-2026-12-18-1115-reclaim-confirmed",
+        "symbol": "XRP",
+        "direction": "long",
+        "entry": [
+          0.7697,
+          0.773
+        ],
+        "stop": 0.7573,
+        "tp1": 0.7795,
+        "tp2": 0.7876,
+        "outcome": "stop",
+        "exit": 0.7665,
+        "R_gross": -1.0,
+        "R_after_costs": -1.175,
+        "ts_et": "2026-12-18 16:07 EST",
+        "alerted": true
       }
     ]
   },
