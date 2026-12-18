@@ -1,332 +1,156 @@
 {
-  "generated_et": "2026-12-18 06:08 EST",
+  "generated_et": "2026-12-18 06:23 EST",
   "source": "OKX public perpetual proxy, not a Bitunix fill",
   "freshness": {
-    "now_utc": "2026-12-18T11:08:28+00:00",
-    "last_closed_15m": "2026-12-18 05:45 EST (10:45Z)",
+    "now_utc": "2026-12-18T11:23:14+00:00",
+    "last_closed_15m": "2026-12-18 06:00 EST (11:00Z)",
     "all_symbols_validated": true,
     "data_errors": []
   },
   "regime": {
-    "btc": "BTC closed the 05:45 EST 15m up at 44592.2 on 2.32x volume, high 44680.0 into its short retest zone, still below 15m EMA20 44604.9 and the 44749.0 swing high, ADX 15.5 weak with plus DI 24.0 now edging minus DI 23.3",
-    "eth": "ETH closed the 05:45 EST 15m up at 1440.22 on 4.89x volume, breaking the 1435.57 and 1436.91 range highs, above 15m EMA20 1431.0, ADX 14.4 weak with plus DI 29.0 leading minus DI 16.6",
-    "read": "Bounce broadening into an ETH breakout on heavy volume while BTC only retests its short zone from below: one confirmed long trigger (ETH, marginal on reward), no clean entry anywhere."
+    "read": "Mixed bounce inside a down day: BTC closed 15m up at 44583.7 but stays below 15m EMA50 and 1H EMAs, ETH closed at 1440.24 holding its breakout area, no clean regime flip either way",
+    "btc": "close 44583.7, below 15m EMA50 44834 and 1H EMAs, bounce inside down day",
+    "eth": "close 1440.24, holding breakout area, +DI leading 15m"
   },
   "symbols": [
     {
       "symbol": "BTC",
-      "price": 44639.7,
-      "state": "up (ADX 15.5)",
+      "price": 44568.9,
+      "state": "up (ADX 14.6)",
       "levels": {
-        "last_closed_15m": [
-          "12-18 10:45Z",
-          44473.6,
-          44680.0,
-          44470.0,
-          44592.2,
-          2.32
-        ]
+        "last_closed_15m": "12-18 11:00Z"
       },
       "long": {
-        "quality": "rejection",
-        "reason": "Long needs a closed 15m reclaim above 44749.0 swing high; close 44592.2 is below it and below EMA20 44604.9, no long confirmation.",
-        "would_change": "closed 15m above 44749.0"
+        "state": "rejection",
+        "reason": "Long blocked: price below 15m/1H EMA50, no closed 15m reclaim of 44760 (short stop / swing area); would change on closed 15m above 44760"
       },
       "short": {
-        "quality": "open_episode_unfilled",
+        "state": "candidate_open_unfilled",
         "candidate_id": "btc-short-2026-12-17-2130-support-loss",
-        "entry": [
-          44467.6,
-          44682.5
-        ],
-        "stop": 44760,
-        "tp1": 44100,
-        "tp2": 43843.9,
-        "confirmation": "close 44592.2 inside the retest zone is not a failed-retest rejection close below the zone, so no fill and no new entry",
-        "gates_failed_this_bar": [
-          "confirmation",
-          "btc_agreement",
-          "tp1_reward"
-        ]
+        "note": "Close 44583.7 inside failed-retest zone, no new rejection close this bar; episode already alerted, no second alert per v2.4"
       },
       "candidate_or_rejection": {
-        "quality": "open_episode_unfilled",
+        "state": "candidate_open_unfilled",
         "candidate_id": "btc-short-2026-12-17-2130-support-loss",
-        "entry": [
-          44467.6,
-          44682.5
-        ],
-        "stop": 44760,
-        "tp1": 44100,
-        "tp2": 43843.9,
-        "confirmation": "close 44592.2 inside the retest zone is not a failed-retest rejection close below the zone, so no fill and no new entry",
-        "gates_failed_this_bar": [
-          "confirmation",
-          "btc_agreement",
-          "tp1_reward"
-        ]
+        "note": "Close 44583.7 inside failed-retest zone, no new rejection close this bar; episode already alerted, no second alert per v2.4"
       }
     },
     {
       "symbol": "ETH",
-      "price": 1444.46,
-      "state": "up (ADX 14.4)",
+      "price": 1441.51,
+      "state": "up (ADX 15.7)",
       "levels": {
-        "last_closed_15m": [
-          "12-18 10:45Z",
-          1432.73,
-          1445.09,
-          1432.41,
-          1440.22,
-          4.89
-        ]
+        "last_closed_15m": "12-18 11:00Z"
       },
       "long": {
-        "quality": "alerted_marginal",
+        "state": "candidate_open_unfilled",
         "candidate_id": "eth-long-2026-12-18-0545-breakout",
-        "entry": [
-          1435.57,
-          1440.22
-        ],
-        "stop": 1420.0886315,
-        "tp1": 1450.4,
-        "tp2": 1494.6,
-        "confirmation": "closed 05:45 EST 15m at 1440.22 above 1435.57 on 4.89x volume; price now 1444.46 above the zone, no chase, entry only on a held retest",
-        "gates_failed_this_bar": [
-          "tp1_reward"
-        ]
+        "note": "Close 1440.24 at zone top, episode already alerted at 06:08 as marginal no-chase; re-confirmation only, no second alert"
       },
       "short": {
-        "quality": "rejection",
-        "reason": "Short needs a closed 15m loss of the 1420.52 swing low with BTC agreeing down; the bar closed up through the highs, no short confirmation.",
-        "would_change": "closed 15m below 1420.52"
+        "state": "rejection",
+        "reason": "Short blocked: ETH holding breakout, +DI 29.5 leading on 15m; would change on closed 15m below 1420.5 swing low"
       },
       "candidate_or_rejection": {
-        "quality": "alerted_marginal",
+        "state": "candidate_open_unfilled",
         "candidate_id": "eth-long-2026-12-18-0545-breakout",
-        "entry": [
-          1435.57,
-          1440.22
-        ],
-        "stop": 1420.0886315,
-        "tp1": 1450.4,
-        "tp2": 1494.6,
-        "confirmation": "closed 05:45 EST 15m at 1440.22 above 1435.57 on 4.89x volume; price now 1444.46 above the zone, no chase, entry only on a held retest",
-        "gates_failed_this_bar": [
-          "tp1_reward"
-        ]
+        "note": "Close 1440.24 at zone top, episode already alerted at 06:08 as marginal no-chase; re-confirmation only, no second alert"
       }
     },
     {
       "symbol": "SOL",
-      "price": 55.45,
-      "state": "down (ADX 25.2)",
+      "price": 55.41,
+      "state": "up (ADX 23.6)",
       "levels": {
-        "last_closed_15m": [
-          "12-18 10:45Z",
-          55.19,
-          55.42,
-          55.17,
-          55.39,
-          2.55
-        ]
+        "last_closed_15m": "12-18 11:00Z"
       },
       "long": {
-        "quality": "rejection",
-        "reason": "Long needs a closed 15m reclaim above 55.42 swing high; close 55.39 is just below it, no confirmation.",
-        "would_change": "closed 15m above 55.42"
+        "state": "rejection",
+        "reason": "Long blocked: below EMAs, no closed 15m reclaim of 55.82/55.90 swing highs"
       },
       "short": {
-        "quality": "near_miss_unfilled",
+        "state": "near_miss_review",
         "candidate_id": "sol-short-2026-12-18-0300-swing-low-loss",
-        "entry": [
-          55.58,
-          55.71
-        ],
-        "stop": 55.9166935,
-        "tp1": 55.28,
-        "tp2": 55.09,
-        "confirmation": "no failed retest this bar, high 55.42 below the zone; price already near TP1 area unfilled, no chase",
-        "gates_failed_this_bar": [
-          "confirmation",
-          "btc_agreement",
-          "chase",
-          "tp1_reward"
-        ]
+        "note": "Bounce to 55.41, close 55.41 below entry zone 55.58-55.71 retest area not reached cleanly; review record only, TP1 reward gate already failed"
       },
       "candidate_or_rejection": "rejected, see long and short"
     },
     {
       "symbol": "XRP",
-      "price": 0.7629,
-      "state": "up (ADX 23.5)",
+      "price": 0.7606,
+      "state": "up (ADX 22.6)",
       "levels": {
-        "last_closed_15m": [
-          "12-18 10:45Z",
-          0.7599,
-          0.7633,
-          0.7597,
-          0.7618,
-          2.4
-        ]
+        "last_closed_15m": "12-18 11:00Z"
       },
       "long": {
-        "quality": "rejection",
-        "reason": "Deep long plans are stood down by flip and invalidated; revival needs a fresh closed 15m reclaim above 0.7628 with BTC agreement, close 0.7618 is below 0.7628 (the 0.7633 high was a wick only).",
-        "would_change": "closed 15m above 0.7628 with BTC agreement"
+        "state": "stood_down_by_flip",
+        "note": "Deep long stood down; close 0.7619 below reclaim 0.7628, no revival; price 0.7606 above invalid 0.7585 close basis"
       },
       "short": {
-        "quality": "rejection",
-        "reason": "Short needs a fresh closed 15m loss of a holding level with BTC/ETH agreeing down; this bar closed up on 2.40x volume, no chase down.",
-        "would_change": "closed 15m below 0.7585 after a failed retest"
+        "state": "rejection",
+        "reason": "No new short trigger: no closed 15m loss of 0.7585 and flip-short episodes already stood down by fill; would change on closed 15m below 0.7585 with BTC/ETH agreeing down"
       },
       "candidate_or_rejection": "rejected, see long and short"
     },
     {
       "symbol": "DOGE",
-      "price": 0.04594,
-      "state": "up (ADX 13.1)",
+      "price": 0.0459,
+      "state": "up (ADX 13.6)",
       "levels": {
-        "last_closed_15m": [
-          "12-18 10:45Z",
-          0.04581,
-          0.04605,
-          0.04581,
-          0.04591,
-          1.98
-        ]
+        "last_closed_15m": "12-18 11:00Z"
       },
       "long": {
-        "quality": "rejection",
-        "reason": "Long needs a closed 15m reclaim above 0.04621 swing high; close 0.04591 is below it, no confirmation.",
-        "would_change": "closed 15m above 0.04621"
+        "state": "rejection",
+        "reason": "Long blocked: mid-range, ADX 13.6 weak, no closed 15m above 0.04621 swing high"
       },
       "short": {
-        "quality": "rejection",
-        "reason": "Short needs a closed 15m loss of 0.04559 swing low with BTC agreeing down; low held and BTC closed up, no confirmation.",
-        "would_change": "closed 15m below 0.04559"
+        "state": "rejection",
+        "reason": "Short blocked: no closed 15m below 0.04559/0.04541 swing lows, ADX weak"
       },
       "candidate_or_rejection": "rejected, see long and short"
     },
     {
       "symbol": "HYPE",
-      "price": 63.641,
-      "state": "up (ADX 13.1)",
+      "price": 63.789,
+      "state": "up (ADX 12.7)",
       "levels": {
-        "last_closed_15m": [
-          "12-18 10:45Z",
-          63.393,
-          63.605,
-          63.368,
-          63.374,
-          0.89
-        ]
+        "last_closed_15m": "12-18 11:00Z"
       },
       "long": {
-        "quality": "near_miss_unfilled",
+        "state": "near_miss_review",
         "candidate_id": "hype-long-2026-12-18-0145-breakout",
-        "entry": [
-          63.531,
-          63.819
-        ],
-        "stop": 62.8378975,
-        "tp1": 64.6,
-        "tp2": 66.528,
-        "confirmation": "no fresh breakout close, close 63.374 below the zone",
-        "gates_failed_this_bar": [
-          "confirmation",
-          "volume_or_adx",
-          "tp1_reward"
-        ]
+        "note": "Price 63.789 inside old zone but regime/BTC agreement gate failed at creation; review only, no new closed breakout this bar"
       },
       "short": {
-        "quality": "rejection",
-        "reason": "Short needs a closed 15m loss of the 62.857 swing low with BTC agreeing down; price is well above it and BTC closed up, no confirmation.",
-        "would_change": "closed 15m below 62.857"
+        "state": "rejection",
+        "reason": "Short blocked: price holding above 63.17 swing low, no closed 15m loss of support"
       },
       "candidate_or_rejection": "rejected, see long and short"
     },
     {
       "symbol": "BNB",
-      "price": 434.17,
-      "state": "up (ADX 13.6)",
+      "price": 433.88,
+      "state": "up (ADX 13.7)",
       "levels": {
-        "last_closed_15m": [
-          "12-18 10:45Z",
-          431.97,
-          433.66,
-          431.97,
-          433.66,
-          1.61
-        ]
+        "last_closed_15m": "12-18 11:00Z"
       },
       "long": {
-        "quality": "rejection",
-        "reason": "Long needs a closed 15m reclaim above 434.09 swing high; close 433.66 is below it, no confirmation.",
-        "would_change": "closed 15m above 434.09"
+        "state": "rejection",
+        "reason": "Long blocked: below EMAs, no closed 15m reclaim of 434.09/434.64 swing highs"
       },
       "short": {
-        "quality": "near_miss_unfilled",
+        "state": "near_miss_review",
         "candidate_id": "bnb-short-2026-12-18-0130-support-loss",
-        "entry": [
-          431.02,
-          432.28
-        ],
-        "stop": 434.369495,
-        "tp1": 428.7,
-        "tp2": 425.57,
-        "confirmation": "close 433.66 above the zone top is not a rejection close, no fill; high stayed below the adjusted stop",
-        "gates_failed_this_bar": [
-          "confirmation",
-          "btc_agreement",
-          "chase",
-          "tp1_reward"
-        ]
+        "note": "Bounce close 433.63 inside retest zone 431.02-432.28? No, above it; no failed-retest rejection close; review only, TP1 gate failed at creation"
       },
       "candidate_or_rejection": "rejected, see long and short"
     }
   ],
-  "best_candidate": {
-    "candidate_id": "eth-long-2026-12-18-0545-breakout",
-    "symbol": "ETH",
-    "direction": "long",
-    "quality": "MARGINAL",
-    "entry": [
-      1435.57,
-      1440.22
-    ],
-    "stop": 1420.0886315,
-    "tp1": 1450.4,
-    "tp2": 1494.6,
-    "gates_failed": [
-      "tp1_reward"
-    ]
-  },
-  "decision": "alert: ETH closed-15m breakout trigger confirmed this bar and never alerted before, so its one v2.4 alert is owed as MARGINAL no-chase (price 1444.46 above the zone). BTC short episode stays open_unfilled (close inside zone, no rejection close). SOL and BNB near-miss shorts and the HYPE near-miss long stay unfilled. XRP deep long remains stood down by flip and invalidated, no revival (close 0.7618 under 0.7628). No material move by the stated thresholds for a news search (largest 1h move ETH +1.43 pct, largest 4h move ETH +1.08 pct; BTC +0.84 pct in 1h), so no news search.",
+  "best_candidate": null,
+  "decision": "no-alert: no new clean candidate and no never-alerted confirmed trigger. BTC short and ETH long are already-alerted open_unfilled episodes (re-confirmations logged, no second alert per v2.4). No material move for news search (largest 1h ETH +1.19 pct, largest 4h under 1 pct).",
   "xrp_reentry": {
-    "state": "invalidated_no_revival: 05:45 EST close 0.7618 below deep reclaim 0.7628 (wick high 0.7633 only); deep plans stood down by flip under v2.5 and invalidated; no fresh short trigger this bar (closed up on 2.40x volume)",
-    "zones": {
-      "reclaim": [
-        0.7697,
-        0.773
-      ],
-      "gate_retest": [
-        0.78,
-        0.782
-      ],
-      "deep_reclaim": [
-        0.7628,
-        0.7665
-      ],
-      "short_gate_retest": [
-        0.776,
-        0.778
-      ],
-      "short_flip_retest": [
-        0.7697,
-        0.772
-      ]
-    }
+    "state": "stood_down_by_flip, no revival",
+    "zones": "reclaim 0.7697, gate 0.7800, deep reclaim 0.7628, invalid close under 0.7585; close 0.7619 fails deep reclaim"
   },
   "open_candidates": [
     {
@@ -542,10 +366,6 @@
   },
   "thought_log": [
     {
-      "ts_et": "2026-12-18 03:23 EST",
-      "summary": "alert: SOL short confirmed trigger surfaces once as MARGINAL under v2.1/v2.4, ENTRY READY WAIT FOR PRICE on a failed retest of 55.58 to 55.71 only, no chase at 55.48. It is not CLEAN: gates fail tp1_reward only. No other clean candidate. HYPE long breakout remains failed, BNB short near miss remains unconfirmed, XRP deep long has no"
-    },
-    {
       "ts_et": "2026-12-18 03:38 EST",
       "summary": "no-alert: no clean candidate and no never-alerted confirmed trigger. SOL short is the same already-alerted episode (no second alert under v2.4). XRP closed below 0.7585 invalidation on the 03:15 bar, but that invalidation was already reported to D (first at 00:30 EST) and the plan is stood down under v2.5, so no repeat surface is owed."
     },
@@ -588,6 +408,10 @@
     {
       "ts_et": "2026-12-18 06:08 EST",
       "summary": "alert: ETH closed-15m breakout trigger confirmed this bar and never alerted before, so its one v2.4 alert is owed as MARGINAL no-chase (price 1444.46 above the zone). BTC short episode stays open_unfilled (close inside zone, no rejection close). SOL and BNB near-miss shorts and the HYPE near-miss long stay unfilled. XRP deep long remains"
+    },
+    {
+      "ts_et": "2026-12-18 06:23 EST",
+      "summary": "no-alert: no new clean candidate and no never-alerted confirmed trigger. BTC short and ETH long are already-alerted open_unfilled episodes (re-confirmations logged, no second alert per v2.4). No material move for news search (largest 1h ETH +1.19 pct, largest 4h under 1 pct)."
     }
   ]
 }
