@@ -1,131 +1,131 @@
 {
-  "generated_et": "2026-12-18 18:08 EST",
+  "generated_et": "2026-12-18 18:23 EST",
   "source": "OKX public perpetual swaps (proxy; not Bitunix)",
-  "freshness": "validated: last closed 15m 12-18 22:45Z for all 7 symbols, contiguous and OHLC sane per scan.py",
-  "regime": "BTC and ETH up structure on closed 15m but pulling back this hour: BTC 22:45Z closed 45697.8, ETH closed 1519.25, both still above their recent swing lows; no regime flip.",
+  "freshness": "validated OKX 15m last closed 2026-12-18 23:00Z, 1H 22:00Z, 4H 20:00Z for all 7 symbols; parallel fetch, fresh clock per response at 23:23Z; contiguous, counts present, OHLC sane. Note: an earlier record for this same run was appended in a list-shaped symbols format the public generator does not read; this record is the same scan in the generator shape and supersedes it for the public feed.",
+  "regime": "BTC and ETH up structure on closed 15m but pulling back from the 21:45Z spike: BTC 23:00Z closed 45708.3, ETH closed 1518.29, both above their recent swing lows; no regime flip.",
   "symbols": [
     {
       "symbol": "BTC",
-      "price": 45703.3,
-      "state": "up (ADX 34.5)",
+      "price": 45605.1,
+      "state": "up (ADX 33.0)",
       "levels": {
         "last_closed_15m": null
       },
       "long": {
         "state": "rejection",
-        "note": "No fresh closed 15m breakout: 22:45Z closed 45697.8, still under the 46216.1 swing high, on 0.72x volume; no chase mid-range. Clean long needs a closed 15m above 46216.1 or a held retest."
+        "note": "No closed 15m breakout above 46216.1; last close 45708.3 mid-range on 0.6x volume. Long needs a closed 15m above 46216.1 or a held retest of 45521."
       },
       "short": {
         "state": "rejection",
-        "note": "Up structure blocks shorts; short trigger would be a closed 15m loss of the 45437.5 swing low with -DI leading and ETH agreeing down."
+        "note": "No closed 15m loss of 45521.4 support and +DI still leads. Short trigger: closed 15m below 45521.4 with ETH agreeing down."
       },
       "candidate_or_rejection": "rejected, see long and short"
     },
     {
       "symbol": "ETH",
-      "price": 1517.94,
-      "state": "up (ADX 40.7)",
-      "levels": {
-        "last_closed_15m": null
-      },
-      "long": {
-        "state": "rejection",
-        "note": "Holding above 1494.6, 22:45Z close 1519.25, but still under the 1540.0 swing high on 0.79x volume; no fresh level break, no chase. Clean long needs a closed 15m above 1540.0 or a held retest."
-      },
-      "short": {
-        "state": "rejection",
-        "note": "Up structure blocks shorts; short trigger would be a closed 15m loss of 1488.17 swing low with BTC agreeing down."
-      },
-      "candidate_or_rejection": "rejected, see long and short"
-    },
-    {
-      "symbol": "SOL",
-      "price": 57.64,
-      "state": "up (ADX 39.5)",
-      "levels": {
-        "last_closed_15m": null
-      },
-      "long": {
-        "state": "rejection",
-        "note": "Uptrend intact but 22:45Z closed 57.74 under the 58.49 swing high on 0.95x volume; no buyable zone within 0.35R of a stated entry, no chase."
-      },
-      "short": {
-        "state": "rejection",
-        "note": "Up structure blocks shorts; short trigger would be a closed 15m loss of 57.05 swing low with BTC and ETH agreeing down."
-      },
-      "candidate_or_rejection": "rejected, see long and short"
-    },
-    {
-      "symbol": "XRP",
-      "price": 0.7697,
-      "state": "up (ADX 28.9)",
-      "levels": {
-        "last_closed_15m": null
-      },
-      "long": {
-        "state": "open episode",
-        "note": "xrp-long-2026-12-18-1700-reclaim-past-zone stays open_unfilled: 22:45Z high 0.7733 low 0.77 close 0.7702, no TP2 0.7876 or stop 0.7651 pass."
-      },
-      "short": {
-        "state": "open episode",
-        "note": "xrp-short-2026-12-18-1715-gate-rejection stays open_unfilled: no TP2 0.766 or stop 0.7805 pass on the 22:45Z bar."
-      },
-      "candidate_or_rejection": {
-        "state": "open episode",
-        "note": "xrp-short-2026-12-18-1715-gate-rejection stays open_unfilled: no TP2 0.766 or stop 0.7805 pass on the 22:45Z bar."
-      }
-    },
-    {
-      "symbol": "DOGE",
-      "price": 0.0478,
-      "state": "up (ADX 52.8)",
-      "levels": {
-        "last_closed_15m": null
-      },
-      "long": {
-        "state": "open episode",
-        "note": "doge-long-2026-12-18-1000-swing-high-break stays open_unfilled: 22:45Z high 0.04814 low 0.04788, no TP2 0.04914 or stop pass."
-      },
-      "short": {
-        "state": "rejection",
-        "note": "Up structure blocks shorts; short trigger would be a closed 15m loss of 0.04732 swing low with BTC agreeing down."
-      },
-      "candidate_or_rejection": {
-        "state": "open episode",
-        "note": "doge-long-2026-12-18-1000-swing-high-break stays open_unfilled: 22:45Z high 0.04814 low 0.04788, no TP2 0.04914 or stop pass."
-      }
-    },
-    {
-      "symbol": "HYPE",
-      "price": 66.499,
-      "state": "up (ADX 32.6)",
-      "levels": {
-        "last_closed_15m": null
-      },
-      "long": {
-        "state": "rejection",
-        "note": "Breakout above 65.829 already ran in earlier bars; 22:45Z closed 66.57 on 4.25x volume with price extended above the break level and no retest zone within 0.35R; no chase. Clean long needs a held retest of the break level."
-      },
-      "short": {
-        "state": "rejection",
-        "note": "Up structure blocks shorts; short trigger would be a closed 15m loss of 65.333 swing low with BTC agreeing down."
-      },
-      "candidate_or_rejection": "rejected, see long and short"
-    },
-    {
-      "symbol": "BNB",
-      "price": 442.5,
+      "price": 1515.51,
       "state": "up (ADX 39.7)",
       "levels": {
         "last_closed_15m": null
       },
       "long": {
         "state": "rejection",
-        "note": "22:45Z closed 442.91, no closed break of 448.15 and mid-range on 0.9x volume; no clean long."
+        "note": "No closed 15m above 1540.0; close 1518.29 mid-range on 0.71x volume. Long needs a close above 1540 or a held retest of 1508."
       },
       "short": {
         "state": "rejection",
-        "note": "Up structure blocks shorts; short trigger would be a closed 15m loss of 441.67 swing low with BTC agreeing down."
+        "note": "No closed 15m below 1508.38; countertrend short blocked while +DI leads. Short trigger: closed 15m below 1508.38 with BTC down."
+      },
+      "candidate_or_rejection": "rejected, see long and short"
+    },
+    {
+      "symbol": "SOL",
+      "price": 57.66,
+      "state": "up (ADX 37.8)",
+      "levels": {
+        "last_closed_15m": null
+      },
+      "long": {
+        "state": "rejection",
+        "note": "No closed 15m above 58.49; price 57.66 mid-range on 0.55x volume."
+      },
+      "short": {
+        "state": "rejection",
+        "note": "No closed 15m below 57.05. Short trigger: closed 15m below 57.05 with BTC agreeing down."
+      },
+      "candidate_or_rejection": "rejected, see long and short"
+    },
+    {
+      "symbol": "XRP",
+      "price": 0.7696,
+      "state": "up (ADX 27.6)",
+      "levels": {
+        "last_closed_15m": null
+      },
+      "long": {
+        "state": "rejection",
+        "note": "Long reclaim plan stood down by flip at 18:00 EST under v2.5. Revival needs a fresh closed 15m reclaim above 0.7697 with BTC agreement; the 23:00Z close was 0.7696, below 0.7697, so no revival."
+      },
+      "short": {
+        "state": "rejection",
+        "note": "Structure-flip short episode xrp-short-2026-12-18-1800-structure-flip already alerted once at 18:15 EST as ENTRY READY MARGINAL; price 0.7696 just below its 0.7697 to 0.772 failed-retest zone, the 23:00Z bar traded inside the zone (high 0.771) with no fill record, so it stays open_unfilled and no second alert is owed. Gate-rejection short xrp-short-2026-12-18-1715-gate-rejection also open_unfilled, no retest yet, no TP2 0.7660 or stop 0.7805 pass since creation."
+      },
+      "candidate_or_rejection": {
+        "state": "rejection",
+        "note": "Structure-flip short episode xrp-short-2026-12-18-1800-structure-flip already alerted once at 18:15 EST as ENTRY READY MARGINAL; price 0.7696 just below its 0.7697 to 0.772 failed-retest zone, the 23:00Z bar traded inside the zone (high 0.771) with no fill record, so it stays open_unfilled and no second alert is owed. Gate-rejection short xrp-short-2026-12-18-1715-gate-rejection also open_unfilled, no retest yet, no TP2 0.7660 or stop 0.7805 pass since creation."
+      }
+    },
+    {
+      "symbol": "DOGE",
+      "price": 0.04777,
+      "state": "up (ADX 51.2)",
+      "levels": {
+        "last_closed_15m": null
+      },
+      "long": {
+        "state": "rejection",
+        "note": "Alerted long episode doge-long-2026-12-18-1000-swing-high-break stays open_unfilled: price 0.04777, an earlier high passed TP1 0.04799 unfilled which does not retire it, TP2 0.04914 and the stop 0.045256 not passed, no fill record. No new long at the highs, no chase."
+      },
+      "short": {
+        "state": "rejection",
+        "note": "No closed 15m loss of a holding level; shorting this uptrend is blocked while +DI leads strongly."
+      },
+      "candidate_or_rejection": {
+        "state": "rejection",
+        "note": "Alerted long episode doge-long-2026-12-18-1000-swing-high-break stays open_unfilled: price 0.04777, an earlier high passed TP1 0.04799 unfilled which does not retire it, TP2 0.04914 and the stop 0.045256 not passed, no fill record. No new long at the highs, no chase."
+      }
+    },
+    {
+      "symbol": "HYPE",
+      "price": 66.715,
+      "state": "up (ADX 32.9)",
+      "levels": {
+        "last_closed_15m": null
+      },
+      "long": {
+        "state": "rejection",
+        "note": "Breakout already ran in earlier bars; price 66.715 extended with no retest of 65.829, so a long here is chasing despite 1.99x volume. Long trigger: a held retest of 65.829."
+      },
+      "short": {
+        "state": "rejection",
+        "note": "No closed 15m below 65.333 and +DI leads; no short trigger."
+      },
+      "candidate_or_rejection": "rejected, see long and short"
+    },
+    {
+      "symbol": "BNB",
+      "price": 442.15,
+      "state": "up (ADX 38.3)",
+      "levels": {
+        "last_closed_15m": null
+      },
+      "long": {
+        "state": "rejection",
+        "note": "No closed 15m above 448.15; price 442.15 near 441.67 support but no closed reclaim confirmation. Long trigger: closed 15m reclaim holding 441.67, or a close above 448.15."
+      },
+      "short": {
+        "state": "rejection",
+        "note": "No closed 15m below 441.67. Short trigger: closed 15m below 441.67 with BTC agreeing down."
       },
       "candidate_or_rejection": "rejected, see long and short"
     }
@@ -133,7 +133,7 @@
   "best_candidate": null,
   "decision": "no-alert: no new clean candidate and no never-alerted confirmed trigger. All three open episodes followed and stay open_unfilled with no TP2 or stop pass; HYPE breakout already ran in earlier bars and is extended with no retest, so no chase. No material move, so no news search.",
   "xrp_reentry": {
-    "state": "reclaim long episode open_unfilled, price inside the 0.7697 to 0.773 zone on the 22:45Z close 0.7702; gate-rejection short episode also open_unfilled awaiting a failed retest 0.776 to 0.778; neither filled, so no one-live-side stand-down applies",
+    "state": "short side leads after the 18:00 EST closed 15m below 0.7697; structure-flip short episode open_unfilled awaiting a failed retest of 0.7697 to 0.772; long reclaim plan stood down by flip, revival needs a fresh closed 15m reclaim above 0.7697 with BTC agreement",
     "zones": "reclaim 0.7697-0.7730, gate retest 0.7800-0.7820, deep reclaim above 0.7628, invalid under 0.7585, short gate retest 0.7760-0.7780, short flip retest 0.7697-0.7720 (levels unchanged from xrp_detector_config.json)"
   },
   "open_candidates": [
@@ -223,7 +223,7 @@
       "stop": 0.7651,
       "tp1": 0.7795,
       "tp2": 0.7876,
-      "state": "open_unfilled",
+      "state": "stood_down_by_flip",
       "ts_et": "2026-12-18 17:15 EST",
       "alerted": true
     },
@@ -240,6 +240,21 @@
       "tp2": 0.766,
       "state": "open_unfilled",
       "ts_et": "2026-12-18 17:30 EST",
+      "alerted": true
+    },
+    {
+      "candidate_id": "xrp-short-2026-12-18-1800-structure-flip",
+      "symbol": "XRP",
+      "direction": "short",
+      "entry": [
+        0.7697,
+        0.772
+      ],
+      "stop": 0.7753,
+      "tp1": 0.7618,
+      "tp2": 0.7585,
+      "state": "open_unfilled",
+      "ts_et": "2026-12-18 18:15 EST",
       "alerted": true
     }
   ],
@@ -453,10 +468,6 @@
   },
   "thought_log": [
     {
-      "ts_et": "2026-12-18 15:23 EST",
-      "summary": "No alert: no clean candidate and no never-alerted confirmed trigger owed. XRP 15:00 EST close 0.7695 sits fractionally below 0.7697 but BTC and ETH do not agree down on closed 15m, so the structure-flip short does not confirm. All other symbols hold up structure with no fresh closed break of a real level. Open episodes remain"
-    },
-    {
       "ts_et": "2026-12-18 15:38 EST",
       "summary": "no-alert: no new clean candidate and no never-alerted confirmed trigger; the 15:15 ET XRP close is a re-confirmation of an already-alerted episode, logged only. All symbols up, no closed 15m through a new key level, volumes light. The open DOGE position is not in danger on validated prices."
     },
@@ -498,6 +509,10 @@
     },
     {
       "ts_et": "2026-12-18 18:08 EST",
+      "summary": "no-alert: no new clean candidate and no never-alerted confirmed trigger. All three open episodes followed and stay open_unfilled with no TP2 or stop pass; HYPE breakout already ran in earlier bars and is extended with no retest, so no chase. No material move, so no news search."
+    },
+    {
+      "ts_et": "2026-12-18 18:23 EST",
       "summary": "no-alert: no new clean candidate and no never-alerted confirmed trigger. All three open episodes followed and stay open_unfilled with no TP2 or stop pass; HYPE breakout already ran in earlier bars and is extended with no retest, so no chase. No material move, so no news search."
     }
   ]
