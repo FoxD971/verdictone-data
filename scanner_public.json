@@ -1,138 +1,138 @@
 {
-  "generated_et": "2026-12-18 21:23 EST",
+  "generated_et": "2026-12-18 21:38 EST",
   "source": "OKX public perpetual swaps proxy, not Bitunix fills",
-  "freshness": "validated: scan.py fetched in parallel and validated each series against fresh time at request; last closed 15m is 2026-12-19 02:00Z (21:00 EST) for all 7 symbols, contiguous, counts present; no data errors",
+  "freshness": "validated: scan.py fetched in parallel and validated each series against fresh time at request; last closed 15m is 2026-12-19 02:15Z (21:15 EST) for all 7 symbols, contiguous, counts present; no data errors",
   "regime": {
-    "btc": "BTC 46994.5, last closed 15m 47175.5 holding above 46484.8, volume 1.38x, ADX 42.3 with +DI leading",
-    "eth": "ETH 1561.83, last closed 15m 1565.69 holding above the 1540 breakout, ADX 49.2 with +DI leading",
-    "read": "Up momentum confirmed across all 7 symbols on closed 15m bars, but price is extended past every clean entry zone, so there is nothing clean to chase."
+    "btc": "BTC 46975.1, last closed 15m 46920.1 closed at its low after the run to 47273.2, still holding above the 46484.8 swing level, ADX 44.3 with +DI leading, volume 0.81x",
+    "eth": "ETH 1567.12, last closed 15m 1564.48 holding above the 1540 breakout, ADX 50.8 with +DI leading",
+    "read": "Up momentum still confirmed on closed 15m and 1H across all 7 symbols, but the last closed bar pulled back on most symbols and every price sits extended near its 24h high with no entry zone at hand, so there is nothing clean to chase."
   },
   "symbols": [
     {
       "symbol": "BTC",
-      "price": 46994.5,
-      "state": "up (ADX 42.3)",
+      "price": 46975.1,
+      "state": "up (ADX 44.3)",
       "levels": {
-        "last_closed_15m": "12-19 02:00Z"
+        "last_closed_15m": "12-19 02:15Z"
       },
       "long": {
         "state": "rejected",
-        "note": "Long is extended at 46994.5 after the breakout through 46484.8; no retest entry in zone and chasing fails the distance gate. Fresh long trigger is a held retest of the breakout area, none fired this bar."
+        "note": "Long is extended at 46975.1 after the break through 46484.8; the 21:15 EST bar closed down at its low and there is no held retest entry in zone, so chasing fails the distance gate. Fresh long trigger is a held retest of the 46484.8 breakout area on a closed 15m."
       },
       "short": {
         "state": "rejected",
-        "note": "No short while BTC holds above 46484.8 with +DI leading. Short trigger is a closed 15m loss of 45690 with ETH agreeing down; none fired."
+        "note": "No short while BTC holds above 46484.8 with +DI leading on 15m and 1H. Short trigger is a closed 15m loss of the 45690 swing low with ETH agreeing down; none fired."
       },
       "candidate_or_rejection": "rejected, see long and short"
     },
     {
       "symbol": "ETH",
-      "price": 1561.83,
-      "state": "up (ADX 49.2)",
+      "price": 1567.12,
+      "state": "up (ADX 50.8)",
       "levels": {
-        "last_closed_15m": "12-19 02:00Z"
+        "last_closed_15m": "12-19 02:15Z"
       },
       "long": {
         "state": "rejected",
-        "note": "Long extended to 1561.83 above the 1540 breakout with no retest entry and no distinct target beyond the 1573.74 swing high for 1.2R; no chase."
+        "note": "Long is extended at 1567.12 just under the 1573.74 high after the break through 1540; no retest entry in zone and no TP1 with 1.2R at hand. Fresh long trigger is a held retest of 1540 on a closed 15m."
       },
       "short": {
         "state": "rejected",
-        "note": "No short into a holding breakout with ADX 49.2 and +DI leading. Short trigger is a closed 15m loss of 1513.64 with BTC agreeing down; none fired."
+        "note": "No short while ETH holds above 1540 with +DI leading. Short trigger is a closed 15m loss of 1540 with BTC agreeing down; none fired."
       },
       "candidate_or_rejection": "rejected, see long and short"
     },
     {
       "symbol": "SOL",
-      "price": 59.61,
-      "state": "up (ADX 43.5)",
+      "price": 59.53,
+      "state": "up (ADX 44.7)",
       "levels": {
-        "last_closed_15m": "12-19 02:00Z"
+        "last_closed_15m": "12-19 02:15Z"
       },
       "long": {
         "state": "rejected",
-        "note": "Last closed 15m 59.82 is at the 24h high with no validated target beyond it for 1.2R, so reward fails; no chase. A held breakout retest would be the fresh trigger."
+        "note": "Long is extended at 59.53 above the old 58.49 to 59.2 zone and just under the 59.72 high; chasing fails the distance and reward gates. Fresh long trigger is a held retest of 59.2 on a closed 15m."
       },
       "short": {
         "state": "rejected",
-        "note": "No short while price holds up structure with +DI leading. Short trigger is a closed 15m loss of the holding swing low with BTC agreeing down; none fired."
+        "note": "No short while SOL holds above 57.51 with +DI leading. Short trigger is a closed 15m loss of 57.51 with BTC and ETH agreeing down; none fired."
       },
       "candidate_or_rejection": "rejected, see long and short"
     },
     {
       "symbol": "XRP",
-      "price": 0.791,
-      "state": "up (ADX 38.5)",
+      "price": 0.7918,
+      "state": "up (ADX 40.7)",
       "levels": {
-        "last_closed_15m": "12-19 02:00Z"
+        "last_closed_15m": "12-19 02:15Z"
       },
       "long": {
         "state": "rejected",
-        "note": "Closed 15m 0.7936 holds above 0.78 but price 0.791 is essentially at the old gate target 0.7947, so no 1.2R target remains from any stop under the swing low; reward gate fails, no chase."
+        "note": "Long already ran: closed 15m 0.7906 is above the 0.7800 gate and past the old TP1 0.7876, price 0.7918 near TP2 0.7947. The gate retest entry (0.7800 to 0.7820 held) has not fired and chasing here fails the distance gate."
       },
       "short": {
         "state": "rejected",
-        "note": "No short while XRP holds 0.78 with +DI leading and BTC up. Short trigger is a closed 15m loss of 0.7697 with BTC and ETH agreeing down; none fired."
+        "note": "No short while XRP holds 0.7800 and the highs with BTC strong. Short trigger is a closed 15m loss of 0.7751 with ETH and BTC agreeing down, entry only on a failed retest of 0.7760 to 0.7780; none fired."
       },
       "candidate_or_rejection": "rejected, see long and short"
     },
     {
       "symbol": "DOGE",
-      "price": 0.04972,
-      "state": "up (ADX 56.5)",
+      "price": 0.04984,
+      "state": "up (ADX 57.4)",
       "levels": {
-        "last_closed_15m": "12-19 02:00Z"
+        "last_closed_15m": "12-19 02:15Z"
       },
       "long": {
         "state": "rejected",
-        "note": "Long extended to 0.04972 at the range high after TP2 completion of the earlier episode; no fresh level, entry zone or 1.2R target; no chase."
+        "note": "Long is extended at 0.04984 at the 24h high after the resolved episode already took TP1 and TP2; no fresh level or entry zone at hand, chasing fails the distance gate."
       },
       "short": {
         "state": "rejected",
-        "note": "No short into up momentum with ADX 56.5 and +DI leading. Short trigger is a closed 15m loss of holding support with BTC agreeing down; none fired."
+        "note": "No short into the highs while +DI leads at ADX 57.4. Short trigger is a closed 15m loss of the 0.0477 swing low with BTC and ETH agreeing down; none fired."
       },
       "candidate_or_rejection": "rejected, see long and short"
     },
     {
       "symbol": "HYPE",
-      "price": 66.806,
-      "state": "up (ADX 31.7)",
+      "price": 66.336,
+      "state": "up (ADX 31.8)",
       "levels": {
-        "last_closed_15m": "12-19 02:00Z"
+        "last_closed_15m": "12-19 02:15Z"
       },
       "long": {
         "state": "rejected",
-        "note": "Long near the 67.212 range high at 66.806 with volume 0.97x and no fresh closed confirmation entry in zone; no chase into resistance."
+        "note": "Long has no closed 15m confirmation at a level: price 66.336 sits under the 67.212 high with the last bar closing down at 66.59, mid range with no entry zone and no 1.2R TP1 at hand."
       },
       "short": {
         "state": "rejected",
-        "note": "No short while price holds near highs with +DI leading. Short trigger is a closed 15m loss of holding support with BTC agreeing down; none fired."
+        "note": "No short while HYPE holds above the 65.855 swing low. Short trigger is a closed 15m loss of 65.855 with BTC and ETH agreeing down; none fired."
       },
       "candidate_or_rejection": "rejected, see long and short"
     },
     {
       "symbol": "BNB",
-      "price": 452.75,
-      "state": "up (ADX 46.2)",
+      "price": 452.65,
+      "state": "up (ADX 47.5)",
       "levels": {
-        "last_closed_15m": "12-19 02:00Z"
+        "last_closed_15m": "12-19 02:15Z"
       },
       "long": {
         "state": "rejected",
-        "note": "Long extended to 452.75 near the 454.79 range high, a re-confirmation of an already surfaced breakout read; no fresh entry in zone and no second surface owed."
+        "note": "Long is extended at 452.65 above the 448.15 breakout and near the 454.79 high; the open near miss plan (entry 448.15 to 449.5, TP 459.85) is behind price, so chasing fails the distance gate. Its TP and stop levels were not passed this bar, so it is not retired."
       },
       "short": {
         "state": "rejected",
-        "note": "No short while BNB holds up structure with +DI leading. Short trigger is a closed 15m loss of holding support with BTC agreeing down; none fired."
+        "note": "No short while BNB holds above 448.15 with +DI leading. Short trigger is a closed 15m loss of 441.91 with BTC and ETH agreeing down; none fired."
       },
       "candidate_or_rejection": "rejected, see long and short"
     }
   ],
   "best_candidate": null,
-  "decision": "no-alert: up momentum confirmed on closed 15m bars across all 7 symbols, but every long is extended past its entry zone or fails the reward gate and every short is blocked by holding up structure. No new confirmed trigger owed. Fill audit: 0 declarations, 0 flags.",
+  "decision": "no-alert: up momentum confirmed on closed 15m bars across all 7 symbols, but the last closed bar pulled back, every long is extended past its entry zone or fails the reward gate, and every short is blocked by holding up structure. No new confirmed trigger owed. Fill audit: 0 declarations, 0 flags.",
   "xrp_reentry": {
     "state": "past_gate_no_chase",
-    "note": "XRP closed 15m 0.7936 above the 0.7800 gate and price sits at the old target area; the gate retest entry (0.7800 to 0.7820 held) has not fired and chasing above it is not clean."
+    "note": "XRP closed 15m 0.7906 above the 0.7800 gate, past the old TP1 0.7876 and near TP2 0.7947; the gate retest entry (0.7800 to 0.7820 held) has not fired and chasing above it is not clean."
   },
   "open_candidates": [
     {
@@ -527,10 +527,6 @@
   },
   "thought_log": [
     {
-      "ts_et": "2026-12-18 18:38 EST",
-      "summary": "no-alert: no new clean candidate and no never-alerted confirmed trigger. The XRP reclaim close on the 18:15 EST bar is the same confirmation the open reclaim episode was already alerted on, so it is logged as a re-confirmation only. All three open episodes were followed and stay open_unfilled with no TP2 or stop pass. No material move,"
-    },
-    {
       "ts_et": "2026-12-18 18:53 EST",
       "summary": "no-alert: no new clean candidate and no never-alerted confirmed trigger. The 18:30 EST XRP close at 0.7693 just below 0.7697 does not confirm a short flip because BTC and ETH do not agree down and DI is not in the short direction, and the same short plan was already alerted and stood down earlier. All three open episodes were followed"
     },
@@ -573,6 +569,10 @@
     {
       "ts_et": "2026-12-18 21:23 EST",
       "summary": "no-alert: up momentum confirmed on closed 15m bars across all 7 symbols, but every long is extended past its entry zone or fails the reward gate and every short is blocked by holding up structure. No new confirmed trigger owed. Fill audit: 0 declarations, 0 flags."
+    },
+    {
+      "ts_et": "2026-12-18 21:38 EST",
+      "summary": "no-alert: up momentum confirmed on closed 15m bars across all 7 symbols, but the last closed bar pulled back, every long is extended past its entry zone or fails the reward gate, and every short is blocked by holding up structure. No new confirmed trigger owed. Fill audit: 0 declarations, 0 flags."
     }
   ]
 }
