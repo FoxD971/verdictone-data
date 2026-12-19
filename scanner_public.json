@@ -1,209 +1,196 @@
 {
-  "generated_et": "2026-12-18 19:23 EST",
+  "generated_et": "2026-12-18 19:38 EST",
   "source": "OKX public perpetual swaps (proxy; not Bitunix)",
   "freshness": {
-    "last_closed_15m": "2026-12-19 00:00Z (19:00 EST)",
-    "note": "Scan at 00:23Z validated all 7 symbols: expected last closed bar present, contiguous, sane OHLC, no data errors."
+    "last_closed_15m": "2026-12-19 00:15Z (19:15 EST)",
+    "note": "Scan at 00:38Z validated all 7 symbols via scan.py: expected last closed bar present, contiguous, sane OHLC, no data errors."
   },
   "regime": {
-    "btc": "BTC 45741.0, last closed 15m 45807.4, holds above 45560.1, ADX 29.5 with +DI leading",
-    "eth": "ETH 1520.04, last closed 15m 1522.94, above 1494.6, ADX 36.8 with +DI leading",
-    "read": "Up-leaning regime on closed candles, no fresh breakout or breakdown on the 19:00 EST bar."
+    "btc": "BTC 46083.3 spot, last closed 15m 45769.1, holds above 45560.1, ADX 29.0 with +DI leading",
+    "eth": "ETH 1545.35 spot intrabar above the 1540.0 swing high but last closed 15m 1520.78 is below it, ADX 36.7 with +DI leading",
+    "read": "Up-leaning regime on closed candles; the late intrabar push has no closed 15m confirmation yet."
   },
   "symbols": [
     {
       "symbol": "BTC",
-      "price": 45741.0,
-      "state": "up (ADX 29.5)",
+      "price": 46083.3,
+      "state": "up (ADX 29.0)",
       "levels": {
         "last_closed_15m": [
-          "12-19 00:00Z",
-          45717.9,
-          45878.4,
-          45693.9,
-          45807.4,
-          1.09
+          "12-19 00:15Z",
+          45807.5,
+          45834.3,
+          45690.0,
+          45769.1,
+          0.42
         ]
       },
       "long": {
         "quality": "rejection",
-        "reason": "Close 45807.4 below swing high 46216.1, volume 1.09x, ADX 29.5 with +DI leading but no closed break of a real level; level that changes it: closed 15m above 46216.1"
+        "reason": "Close 45769.1 below swing high 46216.1, volume 0.42x, no closed break; level that changes it: closed 15m above 46216.1"
       },
       "short": {
         "quality": "rejection",
-        "reason": "No closed 15m loss of 45521.4/45560.1; +DI 22.9 leads -DI 14.3; level that changes it: closed 15m below 45521.4 with ETH agreeing down"
+        "reason": "No closed 15m loss of 45521.4/45560.1; +DI 21.9 leads -DI 13.8; level that changes it: closed 15m below 45521.4 with ETH agreeing down"
       },
       "candidate_or_rejection": "rejected, see long and short"
     },
     {
       "symbol": "ETH",
-      "price": 1520.04,
-      "state": "up (ADX 36.8)",
+      "price": 1545.35,
+      "state": "up (ADX 36.7)",
       "levels": {
         "last_closed_15m": [
-          "12-19 00:00Z",
-          1515.11,
-          1526.77,
-          1513.64,
-          1522.94,
-          2.15
+          "12-19 00:15Z",
+          1522.95,
+          1524.48,
+          1518.01,
+          1520.78,
+          0.68
         ]
       },
       "long": {
         "quality": "rejection",
-        "reason": "Close 1522.94 below swing high 1540.0 despite volume 2.15x and ADX 36.8, no closed break; level that changes it: closed 15m above 1540.0"
+        "reason": "Last closed 15m 1520.78 below swing high 1540.0, volume 0.68x; spot traded above 1540.0 intrabar only, which never confirms; level that changes it: closed 15m above 1540.0"
       },
       "short": {
         "quality": "rejection",
-        "reason": "No closed loss of 1508.38 support; +DI 32.0 leads; level that changes it: closed 15m below 1508.38 with BTC agreeing down"
+        "reason": "No closed loss of 1512.71/1508.38 support; +DI 30.6 leads; level that changes it: closed 15m below 1508.38 with BTC agreeing down"
       },
       "candidate_or_rejection": "rejected, see long and short"
     },
     {
       "symbol": "SOL",
-      "price": 58.04,
+      "price": 59.25,
       "state": "up (ADX 33.6)",
       "levels": {
         "last_closed_15m": [
-          "12-19 00:00Z",
-          57.71,
-          58.14,
-          57.67,
-          58.04,
-          1.6
+          "12-19 00:15Z",
+          58.05,
+          58.28,
+          57.98,
+          58.28,
+          1.05
         ]
       },
       "long": {
         "quality": "rejection",
-        "reason": "Close 58.04 below 58.49 high, volume 1.60x, ADX 33.6, no closed break; level that changes it: closed 15m above 58.49"
+        "reason": "Close 58.28 below swing high 58.49, volume 1.05x, ADX 33.6 passes but no closed break; level that changes it: closed 15m above 58.49"
       },
       "short": {
         "quality": "rejection",
-        "reason": "No closed loss of 57.51 support; +DI 30.2 leads; level that changes it: closed 15m below 57.51 with BTC/ETH agreeing down"
+        "reason": "No closed loss of 57.51 support; +DI 31.2 leads; level that changes it: closed 15m below 57.51 with BTC/ETH agreeing down"
       },
       "candidate_or_rejection": "rejected, see long and short"
     },
     {
       "symbol": "XRP",
-      "price": 0.7729,
-      "state": "up (ADX 24.7)",
+      "price": 0.7798,
+      "state": "up (ADX 24.5)",
       "levels": {
         "last_closed_15m": [
-          "12-19 00:00Z",
-          0.7704,
-          0.7738,
-          0.7698,
-          0.7732,
-          1.76
+          "12-19 00:15Z",
+          0.7733,
+          0.7737,
+          0.7718,
+          0.7729,
+          0.48
         ]
       },
       "long": {
         "quality": "re_confirmed_existing_episode",
-        "reason": "19:00 EST closed 15m 0.7732 above 0.7697 re-confirms the already-alerted reclaim episode; volume 1.76x, ADX 24.7 with +DI 27.6 leading. No new candidate, no second alert under v2.4."
+        "reason": "19:15 EST closed 15m 0.7729 above 0.7697 re-confirms the already-alerted reclaim episode xrp-long-2026-12-18-1815-reclaim-confirmed; a later 1m spike to 0.7843 touched TP1 0.7795 intrabar while unfilled, below TP2 0.7876, so the episode stays open_unfilled. No new candidate, no second alert under v2.4."
       },
       "short": {
         "quality": "rejection",
-        "reason": "No closed 15m loss of 0.7697 on this bar; BTC and ETH +DI leading, so no flip. Level that changes it: closed 15m below 0.7697 with BTC/ETH agreeing down, then a failed retest"
+        "reason": "No closed 15m loss of 0.7697; BTC and ETH +DI leading, no flip. The older gate-rejection short episode was retired this run as spent unfilled after price passed its stop. Level that changes it: closed 15m below 0.7697 with BTC/ETH agreeing down, then a failed retest"
       },
       "candidate_or_rejection": {
         "quality": "re_confirmed_existing_episode",
-        "reason": "19:00 EST closed 15m 0.7732 above 0.7697 re-confirms the already-alerted reclaim episode; volume 1.76x, ADX 24.7 with +DI 27.6 leading. No new candidate, no second alert under v2.4."
+        "reason": "19:15 EST closed 15m 0.7729 above 0.7697 re-confirms the already-alerted reclaim episode xrp-long-2026-12-18-1815-reclaim-confirmed; a later 1m spike to 0.7843 touched TP1 0.7795 intrabar while unfilled, below TP2 0.7876, so the episode stays open_unfilled. No new candidate, no second alert under v2.4."
       }
     },
     {
       "symbol": "DOGE",
-      "price": 0.04802,
-      "state": "up (ADX 47.2)",
+      "price": 0.04867,
+      "state": "up (ADX 46.7)",
       "levels": {
         "last_closed_15m": [
-          "12-19 00:00Z",
-          0.04792,
-          0.04809,
-          0.04789,
+          "12-19 00:15Z",
           0.04804,
-          1.25
+          0.04813,
+          0.04797,
+          0.04813,
+          0.42
         ]
       },
       "long": {
         "quality": "rejection",
-        "reason": "Existing long episode stays open_unfilled; bar traded above TP1 intrabar while unfilled, which does not retire it; no new break of 0.04851; level that changes it: closed 15m above 0.04851"
+        "reason": "Existing long episode stays open_unfilled; 1m spike high 0.0490 stayed below TP2 0.04914 and no new closed break of 0.04851; level that changes it: closed 15m above 0.04851 for a fresh setup after this episode resolves"
       },
       "short": {
         "quality": "rejection",
-        "reason": "No closed loss of 0.0477 support; +DI 30.3 leads; level that changes it: closed 15m below 0.0477 with BTC agreeing down"
+        "reason": "No closed loss of 0.0477 support; +DI 30.0 leads -DI 13.0, ADX 46.7 up; level that changes it: closed 15m below 0.0477 with BTC/ETH agreeing down"
       },
       "candidate_or_rejection": {
         "quality": "rejection",
-        "reason": "Existing long episode stays open_unfilled; bar traded above TP1 intrabar while unfilled, which does not retire it; no new break of 0.04851; level that changes it: closed 15m above 0.04851"
+        "reason": "Existing long episode stays open_unfilled; 1m spike high 0.0490 stayed below TP2 0.04914 and no new closed break of 0.04851; level that changes it: closed 15m above 0.04851 for a fresh setup after this episode resolves"
       }
     },
     {
       "symbol": "HYPE",
-      "price": 66.523,
+      "price": 67.003,
       "state": "up (ADX 33.2)",
       "levels": {
         "last_closed_15m": [
-          "12-19 00:00Z",
-          66.444,
-          66.684,
-          66.43,
-          66.661,
-          0.95
+          "12-19 00:15Z",
+          66.662,
+          66.673,
+          66.454,
+          66.581,
+          0.59
         ]
       },
       "long": {
         "quality": "rejection",
-        "reason": "Close 66.661 below 66.833 high, volume 0.95x, no closed break; level that changes it: closed 15m above 66.833"
+        "reason": "Close 66.581 below swing high 66.833, volume 0.59x, no closed break; level that changes it: closed 15m above 66.833"
       },
       "short": {
         "quality": "rejection",
-        "reason": "No closed loss of 65.804 support; +DI 25.1 leads; level that changes it: closed 15m below 65.804 with BTC agreeing down"
+        "reason": "No closed loss of 66.335 support; +DI 24.1 leads; level that changes it: closed 15m below 66.335 with BTC/ETH agreeing down"
       },
       "candidate_or_rejection": "rejected, see long and short"
     },
     {
       "symbol": "BNB",
-      "price": 443.66,
-      "state": "up (ADX 35.2)",
+      "price": 448.39,
+      "state": "up (ADX 34.9)",
       "levels": {
         "last_closed_15m": [
-          "12-19 00:00Z",
-          442.98,
-          444.32,
-          442.61,
+          "12-19 00:15Z",
           443.84,
-          3.5
+          444.22,
+          443.37,
+          444.22,
+          2.9
         ]
       },
       "long": {
         "quality": "rejection",
-        "reason": "Close 443.84 below 448.15 high, volume 3.50x, ADX 35.2, no closed break; level that changes it: closed 15m above 448.15"
+        "reason": "Close 444.22 below swing high 448.15 despite volume 2.90x and ADX 34.9; spot above that high is intrabar only; level that changes it: closed 15m above 448.15"
       },
       "short": {
         "quality": "rejection",
-        "reason": "No closed loss of 441.91 support; +DI 26.8 leads; level that changes it: closed 15m below 441.91 with BTC agreeing down"
+        "reason": "No closed loss of 441.91 support; +DI 25.9 leads; level that changes it: closed 15m below 441.91 with BTC/ETH agreeing down"
       },
       "candidate_or_rejection": "rejected, see long and short"
     }
   ],
   "best_candidate": null,
-  "decision": "no-alert: no new clean candidate and no never-alerted confirmed trigger. The 19:00 EST XRP close above 0.7697 re-confirms the already-alerted reclaim episode, logged only under the single-alert rule. All other symbols lack a closed 15m break of a real level.",
+  "decision": "no-alert: no new clean candidate and no never-alerted confirmed trigger. The XRP reclaim episode re-confirmed on the 19:15 EST close and stays open, and the older XRP gate-rejection short episode was retired as spent unfilled after price passed its stop intrabar. ETH and BNB traded above their swing highs intrabar only, with no closed 15m confirmation.",
   "xrp_reentry": {
-    "state": "reclaim episode live, re-confirmed on the 19:00 EST bar, price at the top of the entry zone",
-    "zones": {
-      "reclaim": [
-        0.7697,
-        0.773
-      ],
-      "gate_retest": [
-        0.78,
-        0.782
-      ],
-      "deep_reclaim": [
-        0.7628,
-        0.7665
-      ]
-    }
+    "state": "reclaim episode xrp-long-2026-12-18-1815-reclaim-confirmed open_unfilled; price spiked through TP1 intrabar but TP2 and the stop are untouched on a closing basis; gate-rejection short episode retired expired_unfilled this run",
+    "zones": "reclaim 0.7697 to 0.7730, stop 0.7665, TP1 0.7795, TP2 0.7876 unchanged"
   },
   "open_candidates": [
     {
@@ -297,21 +284,6 @@
       "alerted": true
     },
     {
-      "candidate_id": "xrp-short-2026-12-18-1715-gate-rejection",
-      "symbol": "XRP",
-      "direction": "short",
-      "entry": [
-        0.776,
-        0.778
-      ],
-      "stop": 0.7805,
-      "tp1": 0.7697,
-      "tp2": 0.766,
-      "state": "open_unfilled",
-      "ts_et": "2026-12-18 17:30 EST",
-      "alerted": true
-    },
-    {
       "candidate_id": "xrp-short-2026-12-18-1800-structure-flip",
       "symbol": "XRP",
       "direction": "short",
@@ -343,10 +315,10 @@
     }
   ],
   "results": {
-    "closed": 11,
+    "closed": 12,
     "wins": 2,
     "losses": 6,
-    "expired": 3,
+    "expired": 4,
     "total_R": -4.718,
     "records": [
       {
@@ -547,14 +519,29 @@
         "ts_et": "2026-12-18 17:08 EST",
         "alerted": true,
         "note": "Retired spent unfilled per the Dec 18 retirement rule: episode never filled, no fill record exists. Validated OKX proxy 15m bar 2026-12-18 21:45Z (16:45 EST) traded high 0.7803, at or above TP2 0.78, close 0.7768. Counts under results.expired only, never a win, never a loss, no R."
+      },
+      {
+        "candidate_id": "xrp-short-2026-12-18-1715-gate-rejection",
+        "symbol": "XRP",
+        "direction": "short",
+        "entry": [
+          0.776,
+          0.778
+        ],
+        "stop": 0.7805,
+        "tp1": 0.7697,
+        "tp2": 0.766,
+        "outcome": "expired_unfilled",
+        "exit": 0.7798,
+        "R_gross": null,
+        "R_after_costs": null,
+        "ts_et": "2026-12-18 19:38 EST",
+        "alerted": true,
+        "note": "Retired spent unfilled per the Dec 18 retirement rule: episode never filled, no fill record exists. Validated OKX proxy 1m bar 2026-12-19 00:34Z (19:34 EST) traded high 0.7843, at or above its stop 0.7805 (level passed: stop). Counts under results.expired only, never a win, never a loss, no R."
       }
     ]
   },
   "thought_log": [
-    {
-      "ts_et": "2026-12-18 16:38 EST",
-      "summary": "no-alert: no clean candidate and no never-alerted confirmed trigger owed. XRP closed below 0.7697 for a third straight bar, but the short flip fails BTC agreement, volume or ADX, and chase in gates.py, so it is logged as a near miss review record only, entry only on a failed retest with BTC and ETH agreeing down. Open episodes followed:"
-    },
     {
       "ts_et": "2026-12-18 16:53 EST",
       "summary": "no-alert: no clean candidate and no new confirmed trigger owed. XRP short under 0.7697 fails BTC agreement and volume or ADX and has no closed failed retest, logged as a near miss only. Both open episodes remain open_unfilled with no TP2 or stop pass, so no retirement. The open DOGE position shows no material danger on validated proxy"
@@ -598,6 +585,10 @@
     {
       "ts_et": "2026-12-18 19:23 EST",
       "summary": "no-alert: no new clean candidate and no never-alerted confirmed trigger. The 19:00 EST XRP close above 0.7697 re-confirms the already-alerted reclaim episode, logged only under the single-alert rule. All other symbols lack a closed 15m break of a real level."
+    },
+    {
+      "ts_et": "2026-12-18 19:38 EST",
+      "summary": "no-alert: no new clean candidate and no never-alerted confirmed trigger. The XRP reclaim episode re-confirmed on the 19:15 EST close and stays open, and the older XRP gate-rejection short episode was retired as spent unfilled after price passed its stop intrabar. ETH and BNB traded above their swing highs intrabar only, with no closed"
     }
   ]
 }
