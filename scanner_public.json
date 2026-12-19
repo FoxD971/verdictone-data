@@ -1,60 +1,59 @@
 {
-  "generated_et": "2026-12-18 20:38 EST",
+  "generated_et": "2026-12-18 20:53 EST",
   "source": "OKX public perpetual swaps proxy, not Bitunix fills",
-  "freshness": "validated: scan.py fetched in parallel and validated each series against fresh time at request; last closed 15m is 2026-12-19 01:15Z (20:15 EST) for all 7 symbols, contiguous, counts present; no data errors",
+  "freshness": "validated: scan.py fetched in parallel and validated each series against fresh time at request; last closed 15m is 2026-12-19 01:30Z (20:30 EST) for all 7 symbols, contiguous, counts present; no data errors",
   "regime": {
-    "btc": "BTC 47047.7 spot, last closed 15m 46790.5 closed through the 46484.8 1H swing level on 6.17x volume, ADX 35.4 with +DI leading, next validated level 48733.5",
-    "eth": "ETH 1563.24 spot, last closed 15m 1556.46, ADX 43.8 with +DI leading, holding above the 1540 breakout",
-    "read": "Strong up momentum: BTC spiked about 1.8 percent in an hour through its 1H swing level on heavy volume and the alts followed, but every breakout entry zone is now far behind price, so the move is confirmed and not clean to chase anywhere."
+    "btc": "BTC 47006.8 spot, last closed 15m 47109.9 closed above the 46216.1 swing high on 6.43x volume, ADX 37.9 with +DI leading, next validated level 48733.5",
+    "eth": "ETH 1565.76 spot, last closed 15m 1566.45, ADX 45.8 with +DI leading, above the 1540 breakout and at the 1565.42 level",
+    "read": "Strong up momentum across the board on heavy volume, BTC up about 1.8 percent in an hour, but price is far past every breakout entry zone, so the move is confirmed and not clean to chase anywhere. News check attempted for the material BTC move and the search tool failed, so no catalyst is claimed; the reaction alone is judged."
   },
   "symbols": [
     {
       "symbol": "BTC",
-      "price": 47047.7,
-      "state": "up (ADX 35.4)",
+      "price": 47006.8,
+      "state": "up (ADX 37.9)",
       "levels": {
-        "last_closed_15m": "12-19 01:15Z"
+        "last_closed_15m": "12-19 01:30Z"
       },
       "long": {
         "state": "episode_open_unfilled_past_zone",
         "candidate_id": "btc-long-2026-12-18-1945-breakout",
-        "note": "Same 19:45 NO ENTRY episode: 20:15 bar passed TP1 46484.8 while unfilled, which does not retire it; TP2 48733.5 and stop 45507.53 untouched, price far past the entry zone, no chase and no second surface."
+        "note": "Same 19:45 NO ENTRY episode: price far above entry zone 46216.1 to 46238.4, TP2 48733.5 and stop 45507.53 untouched, no chase, no retirement, no second surface."
       },
       "short": {
         "state": "rejected",
-        "note": "No short while BTC holds above 46484.8 with +DI leading. Short trigger is a closed 15m loss of the 45690 swing low with ETH agreeing down; none fired."
+        "note": "No short while BTC holds above 46216.1 with +DI leading. Short trigger is a closed 15m loss of 45690.0 with ETH agreeing down; none fired."
       },
       "candidate_or_rejection": "rejected, see long and short"
     },
     {
       "symbol": "ETH",
-      "price": 1563.24,
-      "state": "up (ADX 43.8)",
+      "price": 1565.76,
+      "state": "up (ADX 45.8)",
       "levels": {
-        "last_closed_15m": "12-19 01:15Z"
+        "last_closed_15m": "12-19 01:30Z"
       },
       "long": {
-        "state": "episode_retired_expired_unfilled",
-        "candidate_id": "eth-long-2026-12-18-1930-breakout-7d-high",
-        "note": "Never-filled NO ENTRY episode retired this run: 20:15 bar high 1568.0 passed its TP2 1565.42, so the plan is spent unfilled, expired only, no R."
+        "state": "past_zone_no_chase",
+        "note": "Price 1565.76 at the 1565.42 level after running from the 1540 breakout; no entry zone in reach, no chase. Long trigger now needs a held retest of a validated level on a closed 15m; none fired this bar."
       },
       "short": {
         "state": "rejected",
-        "note": "No short into a holding breakout with ADX 43.8 and +DI leading. Short trigger is a closed 15m loss of 1513.64 with BTC agreeing down; none fired."
+        "note": "No short into a holding breakout with ADX 45.8 and +DI leading. Short trigger is a closed 15m loss of 1513.64 with BTC agreeing down; none fired."
       },
       "candidate_or_rejection": "rejected, see long and short"
     },
     {
       "symbol": "SOL",
-      "price": 59.65,
-      "state": "up (ADX 39.5)",
+      "price": 59.54,
+      "state": "up (ADX 40.9)",
       "levels": {
-        "last_closed_15m": "12-19 01:15Z"
+        "last_closed_15m": "12-19 01:30Z"
       },
       "long": {
-        "state": "episode_open_unfilled_past_zone",
+        "state": "episode_retired_expired_unfilled",
         "candidate_id": "sol-long-2026-12-18-1930-breakout",
-        "note": "Same 19:30 NO ENTRY episode: 20:15 close 59.48, high 59.67 just under its 59.72 target level, stop 57.03 untouched; price above the entry zone, no chase, no retirement."
+        "note": "Never-filled NO ENTRY episode retired this run: 01:30Z bar high 59.82 passed its TP2 59.72, so the plan is spent unfilled, expired only, no R."
       },
       "short": {
         "state": "rejected",
@@ -64,80 +63,79 @@
     },
     {
       "symbol": "XRP",
-      "price": 0.7897,
-      "state": "up (ADX 31.4)",
+      "price": 0.7911,
+      "state": "up (ADX 33.9)",
       "levels": {
-        "last_closed_15m": "12-19 01:15Z"
+        "last_closed_15m": "12-19 01:30Z"
       },
       "long": {
         "state": "gate_accepted_awaiting_retest_past_zone",
-        "note": "Gate plan unchanged: entry only on a held retest of 0.7800 to 0.7820 with BTC above 45947.7. The 20:15 close 0.7854 ran above the zone without a retest, and price 0.7897 is past it; no chase. The filled 18:15 reclaim episode completed its post-TP1 follow at TP2 on this bar (recorded 20:30 EST)."
+        "note": "Gate plan unchanged: entry only on a held retest of 0.7800 to 0.7820 with BTC above 45947.7. Price 0.7911 is above TP1 0.7876 and near TP2 0.7947 (01:30Z high 0.7945), far past the retest zone, no chase."
       },
       "short": {
         "state": "rejected",
-        "note": "No short while XRP holds above the 0.7800 gate. Short triggers remain a gate rejection with a closed 15m loss of 0.7751, or a closed 15m loss of 0.7697 with BTC and ETH agreeing down; neither fired."
+        "note": "No short while XRP holds 0.7800 and the highs with BTC strong. Short triggers are a gate rejection with a closed 15m loss of 0.7751, or a closed 15m loss of 0.7697 with BTC and ETH agreeing down; neither fired."
       },
       "candidate_or_rejection": "rejected, see long and short"
     },
     {
       "symbol": "DOGE",
-      "price": 0.04965,
-      "state": "up (ADX 51.6)",
+      "price": 0.04982,
+      "state": "up (ADX 53.3)",
       "levels": {
-        "last_closed_15m": "12-19 01:15Z"
+        "last_closed_15m": "12-19 01:30Z"
       },
       "long": {
-        "state": "filled_episode_tp2_follow_complete",
-        "candidate_id": "doge-long-2026-12-18-1000-swing-high-break",
-        "note": "Filled episode (v2.10 declaration, fill 0.04628) reached TP2 on the 20:15 bar, high 0.04955 above TP2 0.04914; post-TP1 follow complete, headline stays the TP1 win."
+        "state": "past_move_no_chase",
+        "note": "Filled episode already resolved as a TP1 win and followed to TP2 earlier; price 0.04982 is above that plan, no fresh validated entry zone with a closed 15m confirmation in reach this bar, no chase."
       },
       "short": {
         "state": "rejected",
-        "note": "No short into an ADX 51.6 uptrend that just took TP2. Short trigger is a closed 15m loss of the 0.04864 swing low with BTC agreeing down; none fired."
+        "note": "No short into an uptrend with ADX 53.3 and +DI leading. Short trigger is a closed 15m loss of 0.0477 with BTC agreeing down; none fired."
       },
       "candidate_or_rejection": "rejected, see long and short"
     },
     {
       "symbol": "HYPE",
-      "price": 66.614,
-      "state": "up (ADX 30.6)",
+      "price": 66.826,
+      "state": "up (ADX 30.9)",
       "levels": {
-        "last_closed_15m": "12-19 01:15Z"
+        "last_closed_15m": "12-19 01:30Z"
       },
       "long": {
-        "state": "rejected",
-        "note": "No long: HYPE lagged the move, no closed 15m reclaim of a real level, mid-range. A closed 15m above 66.641 with volume would change it."
+        "state": "no_clean_entry",
+        "note": "Price 66.826 is mid-range under the 67.079 swing high; no closed 15m breakout or reclaim of a validated level this bar, so no long entry."
       },
       "short": {
         "state": "rejected",
-        "note": "No short: no closed 15m loss of the 66.002 holding low, and BTC is strong up, so a counter-regime short is blocked. That loss with BTC agreeing down would change it."
+        "note": "No short while price holds above 65.855 with +DI leading. Short trigger is a closed 15m loss of 65.855 with BTC agreeing down; none fired."
       },
       "candidate_or_rejection": "rejected, see long and short"
     },
     {
       "symbol": "BNB",
-      "price": 452.6,
-      "state": "up (ADX 40.9)",
+      "price": 453.25,
+      "state": "up (ADX 42.9)",
       "levels": {
-        "last_closed_15m": "12-19 01:15Z"
+        "last_closed_15m": "12-19 01:30Z"
       },
       "long": {
         "state": "episode_open_unfilled_past_zone",
         "candidate_id": "bnb-long-2026-12-18-1930-breakout",
-        "note": "Same 19:30 NO ENTRY episode: 20:15 close 450.91 above the entry zone, target level 459.85 and stop 441.6 untouched; no chase, no retirement."
+        "note": "Same 19:30 NO ENTRY episode: price 453.25 above entry zone 448.15 to 449.5, TP 459.85 and stop 441.6 untouched, no chase, no retirement."
       },
       "short": {
         "state": "rejected",
-        "note": "No short while BNB holds its breakout with +DI leading. Short trigger is a closed 15m loss of 441.6 with BTC agreeing down; none fired."
+        "note": "No short while BNB holds the 448.15 breakout with +DI leading. Short trigger is a closed 15m loss of 441.91 with BTC agreeing down; none fired."
       },
       "candidate_or_rejection": "rejected, see long and short"
     }
   ],
   "best_candidate": null,
-  "decision": "Follow-up only: the filled DOGE episode reached TP2 on the 20:15 EST bar, completing its follow after the TP1 win, and the filled XRP reclaim episode did the same on the same bar. No new entry alert: BTC spiked through its swing level on heavy volume, but every breakout zone is far behind price, the XRP gate retest still has not fired, and chasing here fails the distance gate everywhere. The never-filled ETH breakout episode was retired as spent unfilled after price passed its target level. Quiet on new entries, fully logged.",
+  "decision": "No new entry alert: the broad breakout continued on heavy volume, but every entry zone is far behind price and chasing fails the distance gate on all 7 symbols. The never-filled SOL breakout episode was retired as spent unfilled after price passed its target level. Quiet on new entries, fully logged.",
   "xrp_reentry": {
-    "state": "gate_accepted_awaiting_retest",
-    "note": "Gate acceptance fired earlier; closes since have run above the 0.7800 to 0.7820 retest zone without a held retest, latest 20:15 EST close 0.7854. Gate plan unchanged: entry only on a held retest of 0.7800 to 0.7820 with BTC above 45947.7, stop 0.7759, TP1 0.7876, TP2 0.7947. No chase above the zone."
+    "state": "gate_accepted_past_zone_no_chase",
+    "zones": "Reclaim 0.7697 to 0.7730 and gate retest 0.7800 to 0.7820 both behind price at 0.7911; entry only on a held retest of 0.7800 to 0.7820 with BTC above 45947.7, stop 0.7759, TP1 0.7876 already passed, TP2 0.7947. No chase above the zone."
   },
   "open_candidates": [
     {
@@ -232,11 +230,11 @@
     }
   ],
   "results": {
-    "closed": 15,
-    "wins": 6,
-    "losses": 6,
-    "expired": 3,
-    "total_R": 0.351,
+    "closed": 16,
+    "wins": 7,
+    "losses": 5,
+    "expired": 4,
+    "total_R": 1.993,
     "records": [
       {
         "candidate_id": "xrp-long-2026-12-17-1415-gate-accepted",
@@ -401,24 +399,6 @@
         "note": "Retired spent unfilled per the Dec 18 retirement rule (D order 12:55 EST): episode was alerted as NO ENTRY, never filled, no fill record exists. Validated OKX proxy 15m bar 2026-12-18 15:45Z (10:45 EST) traded high 1497.01 and closed 1496.56, at and above TP2 1494.6, after price ran through TP1 1450.4 without ever retesting the 1435.57 to 1440.22 entry zone. Later validated bars traded higher still (16:30Z high 1512.68). Retires as expired_unfilled: counts under results.expired only, never a win, never a loss, no R."
       },
       {
-        "candidate_id": "xrp-long-2026-12-18-1115-reclaim-confirmed",
-        "symbol": "XRP",
-        "direction": "long",
-        "entry": [
-          0.7697,
-          0.773
-        ],
-        "stop": 0.7573,
-        "tp1": 0.7795,
-        "tp2": 0.7876,
-        "outcome": "stop",
-        "exit": 0.7665,
-        "R_gross": -1.0,
-        "R_after_costs": -1.175,
-        "ts_et": "2026-12-18 16:07 EST",
-        "alerted": true
-      },
-      {
         "candidate_id": "xrp-long-2026-12-18-1815-reclaim-confirmed",
         "symbol": "XRP",
         "direction": "long",
@@ -508,14 +488,47 @@
         "R_after_costs": 1.616,
         "ts_et": "2026-12-18 20:44 EST",
         "alerted": true
+      },
+      {
+        "candidate_id": "sol-long-2026-12-18-1930-breakout",
+        "symbol": "SOL",
+        "direction": "long",
+        "entry": [
+          58.49,
+          59.2
+        ],
+        "stop": 57.0323465,
+        "tp1": 59.72,
+        "tp2": 59.72,
+        "outcome": "expired_unfilled",
+        "exit": 59.54,
+        "R_gross": null,
+        "R_after_costs": null,
+        "ts_et": "2026-12-18 20:53 EST",
+        "alerted": false,
+        "note": "Retired spent unfilled under the Dec 18 retirement rule: episode was alerted as NO ENTRY, never filled, no fill record exists. Validated OKX proxy 15m bar 2026-12-19 01:30Z traded high 59.82, at or above TP2 59.72, passing the level that ends the plan (tp2, 59.72). Counts under results.expired only, never a win, never a loss, no R."
+      },
+      {
+        "candidate_id": "xrp-long-2026-12-18-1115-reclaim-confirmed",
+        "symbol": "XRP",
+        "direction": "long",
+        "entry": [
+          0.7697,
+          0.773
+        ],
+        "stop": 0.7573,
+        "tp1": 0.7795,
+        "tp2": 0.7876,
+        "outcome": "tp1",
+        "exit": 0.7795,
+        "R_gross": 0.531,
+        "R_after_costs": 0.467,
+        "ts_et": "2026-12-18 20:54 EST",
+        "alerted": true
       }
     ]
   },
   "thought_log": [
-    {
-      "ts_et": "2026-12-18 17:53 EST",
-      "summary": "no-alert: no new clean candidate and no never-alerted confirmed trigger. All three open episodes followed and stay open_unfilled with no TP2 or stop pass; the XRP long episode is back inside its zone but its alerts are already done and TP1 reward still fails the clean gate, so nothing new is owed. No material move, so no news search."
-    },
     {
       "ts_et": "2026-12-18 18:08 EST",
       "summary": "no-alert: no new clean candidate and no never-alerted confirmed trigger. All three open episodes followed and stay open_unfilled with no TP2 or stop pass; HYPE breakout already ran in earlier bars and is extended with no retest, so no chase. No material move, so no news search."
@@ -559,6 +572,10 @@
     {
       "ts_et": "2026-12-18 20:38 EST",
       "summary": "Follow-up only: the filled DOGE episode reached TP2 on the 20:15 EST bar, completing its follow after the TP1 win, and the filled XRP reclaim episode did the same on the same bar. No new entry alert: BTC spiked through its swing level on heavy volume, but every breakout zone is far behind price, the XRP gate retest still has not fired,"
+    },
+    {
+      "ts_et": "2026-12-18 20:53 EST",
+      "summary": "No new entry alert: the broad breakout continued on heavy volume, but every entry zone is far behind price and chasing fails the distance gate on all 7 symbols. The never-filled SOL breakout episode was retired as spent unfilled after price passed its target level. Quiet on new entries, fully logged."
     }
   ]
 }
