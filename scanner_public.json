@@ -1,138 +1,146 @@
 {
-  "generated_et": "2026-12-19 03:08 EST",
+  "generated_et": "2026-12-19 03:23 EST",
   "source": "OKX public perpetual swaps proxy, not Bitunix fills",
-  "freshness": "validated: scan.py fetched in parallel and validated each series against fresh time at request; last closed 15m is 2026-12-19 07:45Z (02:45 EST) for all 7 symbols, contiguous, counts present; no data errors",
+  "freshness": "validated: scan.py fetched in parallel and validated each series against fresh time at request; last closed 15m is 2026-12-19 08:00Z (03:00 EST) for all 7 symbols, contiguous, counts present; no data errors",
   "regime": {
-    "btc": "BTC 47275.1, last closed 15m 47226.9 holding above 46484.8, ADX 46.6 with +DI leading, volume 2.57x",
-    "eth": "ETH 1579.78, last closed 15m 1575.33 at the highs, ADX 49.5 with +DI leading, volume 3.47x",
-    "read": "Up momentum holds on closed 15m across BTC and ETH, but prices are extended at the highs with no held retest entry at hand; longs need a retest, shorts are blocked by holding up structure."
+    "btc": "BTC 47301.9, last closed 15m 47300.6 closed above the 47273.2 swing high, ADX 47.5 with +DI leading, volume 2.46x",
+    "eth": "ETH 1581.0, last closed 15m 1582.81 at the highs, ADX 50.6 with +DI leading, volume 3.57x",
+    "read": "Up regime with a fresh BTC breakout close above its swing high; BTC leads on reward, the rest are extended at highs with no clean target structure."
   },
   "symbols": [
     {
       "symbol": "BTC",
-      "price": 47275.1,
-      "state": "up (ADX 46.6)",
+      "price": 47301.9,
+      "state": "up (ADX 47.5)",
       "levels": {
-        "last_closed_15m": "12-19 07:45Z"
+        "last_closed_15m": "12-19 08:00Z"
       },
       "long": {
-        "state": "rejected",
-        "note": "Long rejected: last closed 15m 47226.9 holds above 46484.8 with ADX 46.6 and +DI leading and volume 2.57x, but price 47275.1 is extended at the 24h high area with no held retest entry in a zone and no distinct validated TP1 level above that gives 1.2R without chasing. Fresh long trigger is a held retest of 46484.8 on a closed 15m."
+        "state": "candidate",
+        "note": "CLEAN candidate btc-long-2026-12-19-0300-breakout: closed 15m 47300.6 above 47273.2, volume 2.46x, ADX 47.5 +DI leading, entry 47273.2 to 47300.6, stop auto-adjusted 46621.61, TP1/TP2 48733.5, 2.11R after costs, all gates pass."
       },
       "short": {
         "state": "rejected",
-        "note": "Short rejected: up structure holds, BTC has not lost 46870.4 on a closed 15m; short trigger would be a closed 15m loss of 46870.4 with ETH agreeing down, then a failed retest. Shorting into holding support is blocked."
+        "note": "Short rejected: up structure holds, no closed 15m loss of 46870.4; short trigger would be a closed 15m loss of 46870.4 with ETH agreeing down, then a failed retest."
       },
-      "candidate_or_rejection": "rejected, see long and short"
+      "candidate_or_rejection": {
+        "state": "candidate",
+        "note": "CLEAN candidate btc-long-2026-12-19-0300-breakout: closed 15m 47300.6 above 47273.2, volume 2.46x, ADX 47.5 +DI leading, entry 47273.2 to 47300.6, stop auto-adjusted 46621.61, TP1/TP2 48733.5, 2.11R after costs, all gates pass."
+      }
     },
     {
       "symbol": "ETH",
-      "price": 1579.78,
-      "state": "up (ADX 49.5)",
+      "price": 1581.0,
+      "state": "up (ADX 50.6)",
       "levels": {
-        "last_closed_15m": "12-19 07:45Z"
+        "last_closed_15m": "12-19 08:00Z"
       },
       "long": {
         "state": "rejected",
-        "note": "Long rejected: last closed 15m 1575.33 closed above the 1579.0 swing area intrabar high 1582.21 but price 1579.78 is extended after a vertical run from 1418.55, with no held retest entry in a zone and no distinct validated TP1 above; chasing fails the distance gate. Fresh long trigger is a held retest of the breakout area on a closed 15m."
+        "note": "Long rejected: closed 15m 1582.81 above 1579.0 on 3.57x volume and ADX 50.6, but there is no distinct validated target level above the 1582.21 range high that price has already traded through, so no TP1 at a real level can be stated and the reward gate cannot pass. Fresh long trigger is a held retest of the breakout area on a closed 15m with fresh target structure."
       },
       "short": {
         "state": "rejected",
-        "note": "Short rejected: up structure holds with ADX 49.5 and +DI leading; no closed 15m loss of 1546.3. Short trigger would be a closed 15m loss of 1546.3 with BTC agreeing down, then a failed retest."
+        "note": "Short rejected: up structure holds with ADX 50.6 and +DI leading; no closed 15m loss of 1546.3. Short trigger would be a closed 15m loss of 1546.3 with BTC agreeing down, then a failed retest."
       },
       "candidate_or_rejection": "rejected, see long and short"
     },
     {
       "symbol": "SOL",
-      "price": 60.27,
-      "state": "up (ADX 53.9)",
+      "price": 60.2,
+      "state": "up (ADX 54.6)",
       "levels": {
-        "last_closed_15m": "12-19 07:45Z"
+        "last_closed_15m": "12-19 08:00Z"
       },
       "long": {
         "state": "rejected",
-        "note": "Long rejected: price 60.27 consolidates under the 60.38 to 60.54 high area, last closed 15m 60.15 did not break out on a closed bar, and there is no distinct validated TP1 above the highs giving 1.2R. Fresh long trigger is a closed 15m above 60.54 with volume or a held retest."
+        "note": "Long rejected: price 60.2 holds up structure but last closed 15m 60.27 did not close above the 60.38 swing high and volume was 0.76x; no closed 15m confirmation and no entry zone at hand. Long trigger is a closed 15m above 60.38 with a target structure that pays 1.2R, or a held retest."
       },
       "short": {
         "state": "rejected",
-        "note": "Short rejected: price holds 60.0 support on closed 15m and BTC and ETH are up; short trigger would be a closed 15m loss of 60.0 with BTC and ETH agreeing down, then a failed retest."
+        "note": "Short rejected: up structure holds with ADX 54.6 and +DI leading; no closed 15m loss of 60.0. Short trigger would be a closed 15m loss of 60.0 with BTC agreeing down, then a failed retest."
       },
       "candidate_or_rejection": "rejected, see long and short"
     },
     {
       "symbol": "XRP",
-      "price": 0.7987,
-      "state": "up (ADX 48.0)",
+      "price": 0.8009,
+      "state": "up (ADX 49.2)",
       "levels": {
-        "last_closed_15m": "12-19 07:45Z"
+        "last_closed_15m": "12-19 08:00Z"
       },
       "long": {
         "state": "rejected",
-        "note": "Long rejected: last closed 15m 0.7983 closed above the old gate, but price 0.7987 is already above the old TP1 0.7876 and TP2 0.7947, so the old plan is spent; the 03:00 EST hook already surfaced this as NO ENTRY, DO NOT CHASE. Any long here is a chase with no TP1 left. Fresh structure is required before a new zone is armed."
+        "note": "Long rejected: closed 15m 0.7996 above the 0.7958 swing high on 1.48x volume and ADX 49.2, but price 0.8009 is already at the 0.8003 range high with no distinct validated target level above, so TP1 reward fails and any entry here chases into the range high. The old reentry zones and their targets are spent."
       },
       "short": {
         "state": "rejected",
-        "note": "Short rejected: price holds 0.7903 support and the highs, BTC and ETH are up; never short while XRP holds the highs. Short trigger would be a closed 15m loss of 0.7903 with BTC and ETH agreeing down, then a failed retest."
+        "note": "Short rejected: up structure holds; no closed 15m loss of 0.7919. Short trigger would be a closed 15m loss of 0.7919 with BTC and ETH agreeing down, then a failed retest. Never short while price holds the highs."
       },
       "candidate_or_rejection": "rejected, see long and short"
     },
     {
       "symbol": "DOGE",
-      "price": 0.0501,
-      "state": "up (ADX 49.0)",
+      "price": 0.05016,
+      "state": "up (ADX 49.8)",
       "levels": {
-        "last_closed_15m": "12-19 07:45Z"
+        "last_closed_15m": "12-19 08:00Z"
       },
       "long": {
         "state": "rejected",
-        "note": "Long rejected: price 0.0501 sits at the 0.05024 range high, last closed 15m 0.04998 with volume 0.94x did not break out on a closed bar, and no distinct validated TP1 above gives 1.2R. Fresh long trigger is a closed 15m above 0.05024 with volume support or a held retest."
+        "note": "Long rejected: last closed 15m 0.05016 did not close above the 0.05024 swing high and volume was 0.89x; no closed 15m confirmation. Long trigger is a closed 15m above 0.05024 with a target that pays 1.2R after costs."
       },
       "short": {
         "state": "rejected",
-        "note": "Short rejected: price holds 0.04974 support on closed 15m and BTC is strong; short trigger would be a closed 15m loss of 0.04974 with BTC and ETH agreeing down, then a failed retest."
+        "note": "Short rejected: up structure holds with ADX 49.8 and +DI leading; no closed 15m loss of 0.04974. Short trigger would be a closed 15m loss of 0.04974 with BTC agreeing down, then a failed retest."
       },
       "candidate_or_rejection": "rejected, see long and short"
     },
     {
       "symbol": "HYPE",
-      "price": 66.299,
-      "state": "up (ADX 11.7)",
+      "price": 66.349,
+      "state": "up (ADX 12.4)",
       "levels": {
-        "last_closed_15m": "12-19 07:45Z"
+        "last_closed_15m": "12-19 08:00Z"
       },
       "long": {
         "state": "rejected",
-        "note": "Long rejected: ADX 11.7 is weak with no trend support, price 66.299 is mid range under 66.454 and 67.212 resistance, and the last closed 15m 66.061 did not confirm a breakout. Long trigger would be a closed 15m above 66.454 with ADX or volume support and a real TP1 above."
+        "note": "Long rejected: price 66.349 is mid-range, ADX 12.4 shows no trend, and last closed 15m 66.27 did not close above 66.611. Long trigger is a closed 15m above 66.611 with ADX or volume support."
       },
       "short": {
         "state": "rejected",
-        "note": "Short rejected: price holds 65.83 support, no closed 15m loss of that level; short trigger would be a closed 15m loss of 65.83 with BTC and ETH agreeing down, then a failed retest."
+        "note": "Short rejected: no closed 15m loss of 65.83 and ADX 12.4 shows no trend. Short trigger would be a closed 15m loss of 65.83 with BTC agreeing down, then a failed retest."
       },
       "candidate_or_rejection": "rejected, see long and short"
     },
     {
       "symbol": "BNB",
-      "price": 456.71,
-      "state": "up (ADX 44.3)",
+      "price": 456.49,
+      "state": "up (ADX 45.4)",
       "levels": {
-        "last_closed_15m": "12-19 07:45Z"
+        "last_closed_15m": "12-19 08:00Z"
       },
       "long": {
         "state": "rejected",
-        "note": "Long rejected as a new entry: the existing near miss plan (bnb-long-2026-12-18-1930-breakout) holds above 448.15, price 456.71 is well past its 448.15 to 449.5 entry zone and approaching TP1 459.85 untouched, so a new long here is a chase and the plan still has no distinct validated TP2. No second surface for that episode."
+        "note": "Long rejected as a clean candidate: closed 15m 456.8 above the 454.79 swing high with ADX 45.4 and +DI leading, but TP1 reward fails against the next validated levels (457.34 range high and 459.85 7d high) once the stop auto-adjusts below the local lows; it ranks below the BTC lead and is logged here only, not surfaced."
       },
       "short": {
         "state": "rejected",
-        "note": "Short rejected: up structure holds above 448.15 with ADX 44.3 and +DI leading; short trigger would be a closed 15m loss of 448.15 with BTC and ETH agreeing down, then a failed retest."
+        "note": "Short rejected: up structure holds; no closed 15m loss of 452.2. Short trigger would be a closed 15m loss of 452.2 with BTC agreeing down, then a failed retest."
       },
       "candidate_or_rejection": "rejected, see long and short"
     }
   ],
-  "best_candidate": null,
-  "decision": "no-alert: no clean candidate and no confirmed trigger owed. All seven symbols are extended near highs in an up regime with no held retest entry in a zone, and every short is blocked by holding up structure. XRP is above all of its old reentry zones and their targets, so that plan is spent and any long there would be a chase; the hook already surfaced that no-chase read at 03:00 EST. The six open ledger episodes are all stood down; fill audit found no declarations and no flags.",
+  "best_candidate": {
+    "candidate_id": "btc-long-2026-12-19-0300-breakout",
+    "symbol": "BTC",
+    "direction": "long",
+    "quality": "CLEAN"
+  },
+  "decision": "alert: ENTER LONG NOW BTC clean candidate btc-long-2026-12-19-0300-breakout, closed 15m above 47273.2 with all gates passing and price inside the entry zone. Other symbols are extended at highs with no clean target structure, and every short is blocked by holding up structure.",
   "xrp_reentry": {
-    "state": "past_zones_no_chase: price 0.7987 is above the gate zone and above the old TP1 and TP2, so the Dec 17 plan is spent at these prices and fresh validated structure is required before any new zone is armed",
-    "zones": "Dec 17 zones retained in the prompt for reference only; none is live at current prices"
+    "state": "spent: XRP 0.8009 is above all old reentry zones and their targets and at the 0.8003 range high; no chase, any fresh plan needs new validated structure",
+    "zones": "reclaim, gate acceptance, deep and both short plans from Dec 17 are all spent at current prices"
   },
   "open_candidates": [
     {
@@ -223,6 +231,21 @@
       "tp2": 0.7585,
       "state": "stood_down_by_flip",
       "ts_et": "2026-12-18 18:15 EST",
+      "alerted": true
+    },
+    {
+      "candidate_id": "btc-long-2026-12-19-0300-breakout",
+      "symbol": "BTC",
+      "direction": "long",
+      "entry": [
+        47273.2,
+        47300.6
+      ],
+      "stop": 46621.61393,
+      "tp1": 48733.5,
+      "tp2": 48733.5,
+      "state": "open_unfilled",
+      "ts_et": "2026-12-19 03:23 EST",
       "alerted": true
     }
   ],
@@ -527,10 +550,6 @@
   },
   "thought_log": [
     {
-      "ts_et": "2026-12-19 00:23 EST",
-      "summary": "No alert: no clean candidate and no closed 15m confirmed trigger on any symbol. All longs are extended past their zones and all shorts lack a closed 15m loss of their trigger level with BTC and ETH agreeing down. The open stated XRP position is past the old TP1 and near TP2 on the proxy read, with no new entry owed. BNB near miss stays"
-    },
-    {
       "ts_et": "2026-12-19 00:38 EST",
       "summary": "No alert: no clean candidate and no new closed 15m confirmed trigger owed. The XRP gate acceptance was already surfaced once by the hook at 00:30 EST as no entry, past the zone. All other longs are extended past their zones and all shorts lack a closed 15m loss of their trigger level with BTC and ETH agreeing down. The open stated XRP"
     },
@@ -573,6 +592,10 @@
     {
       "ts_et": "2026-12-19 03:08 EST",
       "summary": "no-alert: no clean candidate and no confirmed trigger owed. All seven symbols are extended near highs in an up regime with no held retest entry in a zone, and every short is blocked by holding up structure. XRP is above all of its old reentry zones and their targets, so that plan is spent and any long there would be a chase; the hook"
+    },
+    {
+      "ts_et": "2026-12-19 03:23 EST",
+      "summary": "alert: ENTER LONG NOW BTC clean candidate btc-long-2026-12-19-0300-breakout, closed 15m above 47273.2 with all gates passing and price inside the entry zone. Other symbols are extended at highs with no clean target structure, and every short is blocked by holding up structure."
     }
   ]
 }
