@@ -1,56 +1,56 @@
 {
-  "generated_et": "2026-12-19 19:38 EST",
+  "generated_et": "2026-12-19 19:53 EST",
   "source": "OKX public perpetual proxy, not a Bitunix fill",
   "freshness": {
-    "now_utc": "2026-12-20T00:38:23+00:00",
-    "last_closed_15m": "12-20 00:15Z",
+    "now_utc": "2026-12-20T00:53:19+00:00",
+    "last_closed_15m": "12-20 00:30Z",
     "valid": true,
     "data_errors": []
   },
   "regime": {
-    "btc": "BTC 46935.3, last closed 15m 46889.1, held above 46555 swing low, below 47448.9 resistance, ADX 14.8 on 15m",
-    "eth": "ETH 1562.95, last closed 15m 1559.99, above its swing low, below resistance, ADX 16.9 on 15m",
+    "btc": "BTC 46961.4, last closed 15m 46979.7, held above 46555 swing low, below 47448.9 resistance, ADX 15.0 on 15m",
+    "eth": "ETH 1562.62, last closed 15m 1564.18, above its swing low, below resistance, ADX 15.9 on 15m",
     "read": "Up regime holding in range, no closed 15m break of resistance on any symbol; supports hold, so no regime flip and shorts stay blocked by holding supports."
   },
   "symbols": [
     {
       "symbol": "BTC",
-      "price": 46935.3,
-      "state": "down (ADX 14.8)",
+      "price": 46961.4,
+      "state": "down (ADX 15.0)",
       "levels": {
         "last_closed_15m": null
       },
       "long": {
-        "candidate_or_rejection": "rejection: no closed 15m break; close 46889.1 below swing resistance 47448.9, so no long trigger; volume 0.77x, ADX 14.8 with -DI leading",
+        "candidate_or_rejection": "rejection: no closed 15m break; close 46979.7 below swing resistance 47448.9, so no long trigger; volume 1.24x, ADX 15.0 with -DI leading",
         "confirmation": "none"
       },
       "short": {
-        "candidate_or_rejection": "rejection: close 46889.1 held above swing low 46555.0, so no structure flip; short trigger would need a closed 15m below 46555.0 with BTC/ETH agreeing down",
+        "candidate_or_rejection": "rejection: close 46979.7 held above swing low 46555.0, so no structure flip; short trigger would need a closed 15m below 46555.0 with ETH agreeing down",
         "confirmation": "none"
       },
       "candidate_or_rejection": "rejected, see long and short"
     },
     {
       "symbol": "ETH",
-      "price": 1562.95,
-      "state": "down (ADX 16.9)",
+      "price": 1562.62,
+      "state": "down (ADX 15.9)",
       "levels": {
         "last_closed_15m": null
       },
       "long": {
-        "candidate_or_rejection": "rejection: no closed 15m break; close 1559.99 below swing resistance 1566.96, so no long trigger; volume 0.54x, ADX 16.9 with -DI leading",
+        "candidate_or_rejection": "rejection: no closed 15m break; close 1564.18 below swing resistance 1566.96, so no long trigger; volume 0.94x, ADX 15.9 with -DI leading",
         "confirmation": "none"
       },
       "short": {
-        "candidate_or_rejection": "rejection: close 1559.99 held above swing low 1530.07, so no structure flip; short trigger would need a closed 15m below 1530.07 with BTC/ETH agreeing down",
+        "candidate_or_rejection": "rejection: close 1564.18 held above swing low 1530.07, so no structure flip; short trigger would need a closed 15m below 1530.07 with BTC agreeing down",
         "confirmation": "none"
       },
       "candidate_or_rejection": "rejected, see long and short"
     },
     {
       "symbol": "SOL",
-      "price": 60.16,
-      "state": "down (ADX 17.3)",
+      "price": 60.17,
+      "state": "up (ADX 16.6)",
       "levels": {
         "last_closed_15m": null
       },
@@ -66,8 +66,8 @@
     },
     {
       "symbol": "XRP",
-      "price": 0.7911,
-      "state": "down (ADX 16.4)",
+      "price": 0.791,
+      "state": "down (ADX 16.7)",
       "levels": {
         "last_closed_15m": null
       },
@@ -83,8 +83,8 @@
     },
     {
       "symbol": "DOGE",
-      "price": 0.05001,
-      "state": "down (ADX 18.6)",
+      "price": 0.04999,
+      "state": "up (ADX 17.3)",
       "levels": {
         "last_closed_15m": null
       },
@@ -100,8 +100,8 @@
     },
     {
       "symbol": "HYPE",
-      "price": 66.826,
-      "state": "up (ADX 25.9)",
+      "price": 67.038,
+      "state": "up (ADX 25.7)",
       "levels": {
         "last_closed_15m": null
       },
@@ -117,8 +117,8 @@
     },
     {
       "symbol": "BNB",
-      "price": 453.29,
-      "state": "down (ADX 16.4)",
+      "price": 453.31,
+      "state": "up (ADX 15.3)",
       "levels": {
         "last_closed_15m": null
       },
@@ -136,7 +136,7 @@
   "best_candidate": null,
   "decision": "no-alert: no clean candidate and no closed 15m confirmed trigger on any symbol; all 7 scanned, both sides logged, no material move requiring a news check",
   "xrp_reentry": {
-    "state": "no trigger: XRP 0.7911, last closed 15m 0.7908, above the old gate zone and TP1 area with no held retest, so no chase; the 19:15 EST gate wake was already logged as no_entry in this log",
+    "state": "no trigger: XRP 0.791, last closed 15m 0.7914, above the old gate zone and TP1 area with no held retest, so no chase; earlier gate wakes already logged as no_entry in this log",
     "zones": "unchanged from prompt: reclaim 0.7697 to 0.7730, gate 0.7800 to 0.7820 held retest, deep reclaim above 0.7628, short gate rejection and structure flip as stated"
   },
   "open_candidates": [
@@ -550,10 +550,6 @@
   },
   "thought_log": [
     {
-      "ts_et": "2026-12-19 16:53 EST",
-      "summary": "no-alert: no clean candidate and no closed 15m confirmed trigger owed this run; all symbols closed below resistance, XRP remains above its missed gate zone and TP1 with the same plan already surfaced as no chase, so no new surface is owed"
-    },
-    {
       "ts_et": "2026-12-19 17:08 EST",
       "summary": "no-alert: no clean candidate and no closed 15m confirmed trigger owed this run; all symbols closed below resistance, XRP remains above its missed gate zone and TP1 with the same plan already surfaced as no chase, so no new surface is owed"
     },
@@ -595,6 +591,10 @@
     },
     {
       "ts_et": "2026-12-19 19:38 EST",
+      "summary": "no-alert: no clean candidate and no closed 15m confirmed trigger on any symbol; all 7 scanned, both sides logged, no material move requiring a news check"
+    },
+    {
+      "ts_et": "2026-12-19 19:53 EST",
       "summary": "no-alert: no clean candidate and no closed 15m confirmed trigger on any symbol; all 7 scanned, both sides logged, no material move requiring a news check"
     }
   ]
