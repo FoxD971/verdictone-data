@@ -1,143 +1,143 @@
 {
-  "generated_et": "2026-12-19 19:08 EST",
+  "generated_et": "2026-12-19 19:23 EST",
   "source": "OKX public perpetual proxy, not a Bitunix fill",
   "freshness": {
-    "now_utc": "2026-12-20T00:08:23+00:00",
-    "last_closed_15m": "12-19 23:45Z",
+    "now_utc": "2026-12-20T00:23:37+00:00",
+    "last_closed_15m": "12-20 00:00Z",
     "valid": true,
     "data_errors": []
   },
   "regime": {
-    "btc": "BTC 46918.0, last closed 15m 47059.1, held above 46555 swing low, below 47448.9 resistance, ADX 12.5 on 15m",
-    "eth": "ETH 1559.09, last closed 15m 1563.39, above 1530.07 swing low, below 1567.82 resistance, ADX 17.3 on 15m",
+    "btc": "BTC 46883.9, last closed 15m 46904.8, held above 46555 swing low, below 47448.9 resistance, ADX 13.7 on 15m",
+    "eth": "ETH 1559.87, last closed 15m 1559.31, above 1530.07 swing low, below 1566.96 resistance, ADX 17.1 on 15m",
     "read": "Up regime holding in range, no closed 15m break of resistance on any symbol; supports hold, so no regime flip and shorts stay blocked by holding supports."
   },
   "symbols": [
     {
       "symbol": "BTC",
-      "price": 46918.0,
-      "state": "down (ADX 12.5)",
+      "price": 46883.9,
+      "state": "down (ADX 13.7)",
       "levels": {
         "last_closed_15m": null
       },
       "long": {
-        "candidate_or_rejection": "rejection: no closed 15m break; close 47059.1 below 47448.9 resistance, volume 0.52x, ADX 12.5, so no fresh long trigger",
+        "candidate_or_rejection": "rejection: no closed 15m break; close 46904.8 below 47448.9 resistance and the 47240.6 swing high, so no fresh long trigger despite volume 3.8x; ADX 13.7 with -DI leading does not support a long",
         "confirmation": "none"
       },
       "short": {
-        "candidate_or_rejection": "rejection: close 47059.1 held above 46555.0 swing low, so no structure flip; short trigger would need a closed 15m below 46555.0 with BTC/ETH agreeing down",
+        "candidate_or_rejection": "rejection: close 46904.8 held above the 46555 swing low, so no structure flip; short trigger would need a closed 15m below 46555 with ETH agreeing down",
         "confirmation": "none"
       },
       "candidate_or_rejection": "rejected, see long and short"
     },
     {
       "symbol": "ETH",
-      "price": 1559.09,
-      "state": "up (ADX 17.3)",
+      "price": 1559.87,
+      "state": "down (ADX 17.1)",
       "levels": {
         "last_closed_15m": null
       },
       "long": {
-        "candidate_or_rejection": "rejection: no closed 15m break; close 1563.39 below 1567.82 resistance, volume 0.74x, ADX 17.3, so no fresh long trigger",
+        "candidate_or_rejection": "rejection: no closed 15m break; close 1559.31 below 1566.96 and 1567.82 resistance, so no fresh long trigger despite volume 2.24x; ADX 17.1 with -DI leading",
         "confirmation": "none"
       },
       "short": {
-        "candidate_or_rejection": "rejection: close 1563.39 held above 1530.07 swing low, so no structure flip; short trigger would need a closed 15m below 1530.07 with BTC/ETH agreeing down",
+        "candidate_or_rejection": "rejection: close 1559.31 held above the 1530.07 swing low, so no structure flip; short trigger would need a closed 15m below 1530.07 with BTC agreeing down",
         "confirmation": "none"
       },
       "candidate_or_rejection": "rejected, see long and short"
     },
     {
       "symbol": "SOL",
-      "price": 60.11,
-      "state": "up (ADX 19.5)",
+      "price": 60.04,
+      "state": "down (ADX 18.4)",
       "levels": {
         "last_closed_15m": null
       },
       "long": {
-        "candidate_or_rejection": "rejection: no closed 15m break; close 60.27 below 60.67 resistance, volume 0.36x, ADX 19.5, so no fresh long trigger",
+        "candidate_or_rejection": "rejection: no closed 15m break; close 60.0 below 60.47 and the 60.67 high, so no fresh long trigger; volume 2.39x but ADX 18.4 with -DI slightly leading and no level break",
         "confirmation": "none"
       },
       "short": {
-        "candidate_or_rejection": "rejection: close 60.27 held above 59.11 swing low, so no structure flip; short trigger would need a closed 15m below 59.11 with BTC/ETH agreeing down",
+        "candidate_or_rejection": "rejection: close 60.0 held above the 59.11 swing low, so no structure flip; short trigger would need a closed 15m below 59.11 with BTC and ETH agreeing down",
         "confirmation": "none"
       },
       "candidate_or_rejection": "rejected, see long and short"
     },
     {
       "symbol": "XRP",
-      "price": 0.7913,
-      "state": "down (ADX 14.3)",
+      "price": 0.7899,
+      "state": "down (ADX 15.4)",
       "levels": {
         "last_closed_15m": null
       },
       "long": {
-        "candidate_or_rejection": "rejection: no closed 15m break; close 0.7931 below 0.8001 resistance, volume 0.94x, ADX 14.3, so no fresh long trigger",
+        "candidate_or_rejection": "rejection: no fresh long trigger; close 0.7905 remains above the missed gate zone 0.7800 to 0.7820 and above TP1 0.7876, and below the 0.7948 swing high, so no chase and no new episode",
         "confirmation": "none"
       },
       "short": {
-        "candidate_or_rejection": "rejection: close 0.7931 held above 0.7833 swing low, so no structure flip; short trigger would need a closed 15m below 0.7833 with BTC/ETH agreeing down",
+        "candidate_or_rejection": "rejection: close 0.7905 held above 0.7833 and the 0.7885 bar low, so no structure flip; short trigger would need a closed 15m below 0.7697 with BTC and ETH agreeing down",
         "confirmation": "none"
       },
       "candidate_or_rejection": "rejected, see long and short"
     },
     {
       "symbol": "DOGE",
-      "price": 0.05005,
-      "state": "up (ADX 20.7)",
+      "price": 0.05,
+      "state": "down (ADX 19.6)",
       "levels": {
         "last_closed_15m": null
       },
       "long": {
-        "candidate_or_rejection": "rejection: no closed 15m break; close 0.05014 below 0.05049 resistance, volume 0.62x, ADX 20.7, so no fresh long trigger",
+        "candidate_or_rejection": "rejection: no closed 15m break; close 0.04999 below 0.05028 and the 0.05059 high, so no fresh long trigger despite volume 1.87x; ADX 19.6 with -DI leading",
         "confirmation": "none"
       },
       "short": {
-        "candidate_or_rejection": "rejection: close 0.05014 held above 0.04923 swing low, so no structure flip; short trigger would need a closed 15m below 0.04923 with BTC/ETH agreeing down",
+        "candidate_or_rejection": "rejection: close 0.04999 held above the 0.04923 swing low, so no structure flip; short trigger would need a closed 15m below 0.04923 with BTC and ETH agreeing down",
         "confirmation": "none"
       },
       "candidate_or_rejection": "rejected, see long and short"
     },
     {
       "symbol": "HYPE",
-      "price": 66.532,
-      "state": "up (ADX 29.1)",
+      "price": 66.472,
+      "state": "up (ADX 27.1)",
       "levels": {
         "last_closed_15m": null
       },
       "long": {
-        "candidate_or_rejection": "rejection: no closed 15m break; close 66.536 below 67.063 resistance, volume 0.47x, ADX 29.1, so no fresh long trigger",
+        "candidate_or_rejection": "rejection: no closed 15m break; close 66.467 below 67.063 resistance, so no fresh long trigger despite volume 2.23x and ADX 27.1",
         "confirmation": "none"
       },
       "short": {
-        "candidate_or_rejection": "rejection: close 66.536 held above 65.2 swing low, so no structure flip; short trigger would need a closed 15m below 65.2 with BTC/ETH agreeing down",
+        "candidate_or_rejection": "rejection: close 66.467 held above the 65.2 swing low, so no structure flip; short trigger would need a closed 15m below 65.2 with BTC and ETH agreeing down",
         "confirmation": "none"
       },
       "candidate_or_rejection": "rejected, see long and short"
     },
     {
       "symbol": "BNB",
-      "price": 453.09,
-      "state": "up (ADX 16.2)",
+      "price": 452.72,
+      "state": "down (ADX 16.3)",
       "levels": {
         "last_closed_15m": null
       },
       "long": {
-        "candidate_or_rejection": "rejection: no closed 15m break; close 454.21 below 457.43 resistance, volume 0.69x, ADX 16.2, so no fresh long trigger",
+        "candidate_or_rejection": "rejection: no closed 15m break; close 452.88 below 455.45 and 457.43 resistance, so no fresh long trigger despite volume 2.4x; ADX 16.3 with -DI leading",
         "confirmation": "none"
       },
       "short": {
-        "candidate_or_rejection": "rejection: close 454.21 held above 448.73 swing low, so no structure flip; short trigger would need a closed 15m below 448.73 with BTC/ETH agreeing down",
+        "candidate_or_rejection": "rejection: close 452.88 held above the 448.73 swing low, so no structure flip; short trigger would need a closed 15m below 448.73 with BTC and ETH agreeing down",
         "confirmation": "none"
       },
       "candidate_or_rejection": "rejected, see long and short"
     }
   ],
-  "best_candidate": null,
+  "best_candidate": "None",
   "decision": "no-alert: no clean candidate and no closed 15m confirmed trigger on any symbol; all 7 scanned, both sides logged, no material move requiring a news check",
   "xrp_reentry": {
-    "state": "no trigger: XRP 0.7913, last closed 15m 0.7931, above the old gate area and below 0.8001 swing high; no reclaim, gate, deep or short trigger on a closed 15m bar",
-    "zones": "unchanged from prompt"
+    "state": "no trigger: XRP 0.7899, last closed 15m 0.7905, above the old gate area and below 0.7948 swing high; no reclaim, gate, deep or short trigger on a closed 15m bar",
+    "zones": "unchanged from prompt: reclaim 0.7697 to 0.7730, gate 0.7800 to 0.7820 held retest, deep reclaim above 0.7628, short gate rejection and structure flip as stated"
   },
   "open_candidates": [
     {
@@ -550,10 +550,6 @@
   },
   "thought_log": [
     {
-      "ts_et": "2026-12-19 16:23 EST",
-      "summary": "no-alert: no clean candidate and no closed 15m confirmed trigger owed this run; recovery bars closed below resistance on all symbols, XRP remains above its missed gate zone and TP1 with the same plan already logged as NO ENTRY, BNB unfilled near miss followed and remains open"
-    },
-    {
       "ts_et": "2026-12-19 16:38 EST",
       "summary": "no-alert: no clean candidate and no closed 15m confirmed trigger owed this run; follow-through bars closed below resistance on all symbols, XRP remains above its missed gate zone and TP1 with the same plan already surfaced, and no symbol closed through support, so no entry, no chase, and no news check (no material move)."
     },
@@ -595,6 +591,10 @@
     },
     {
       "ts_et": "2026-12-19 19:08 EST",
+      "summary": "no-alert: no clean candidate and no closed 15m confirmed trigger on any symbol; all 7 scanned, both sides logged, no material move requiring a news check"
+    },
+    {
+      "ts_et": "2026-12-19 19:23 EST",
       "summary": "no-alert: no clean candidate and no closed 15m confirmed trigger on any symbol; all 7 scanned, both sides logged, no material move requiring a news check"
     }
   ]
