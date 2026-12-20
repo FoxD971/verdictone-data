@@ -1,59 +1,60 @@
 {
-  "generated_et": "2026-12-20 03:08 EST",
+  "generated_et": "2026-12-20 03:23 EST",
   "source": "OKX public perpetual swaps (proxy; not Bitunix)",
-  "freshness": "validated: scan.py fetched in parallel, last closed 15m is 12-20 07:45Z for all 7 symbols at 08:08Z fetch, contiguous and sane per scan.py validation; no data errors",
+  "freshness": "validated: scan.py fetched in parallel, last closed 15m is 12-20 08:00Z for all 7 symbols at 08:23Z fetch, contiguous and sane per scan.py validation; no data errors",
   "regime": {
-    "btc": "BTC 07:45Z 15m closed 46528.5 under the lost 46555 support, ADX 28.5 with -DI 23.9 leading, volume 1.12x, price now 46550.",
-    "eth": "ETH 07:45Z closed 1550.33 mid-range, ADX 19.6 balanced, holding above 1530.07.",
-    "read": "Regime leans short on BTC structure under 46555, but the only live setup is the already alerted BTC short episode; everything else is mid-range with no fresh closed confirmation, so no new clean entry."
+    "btc": "BTC 08:00Z 15m closed 46648.6, a reclaim close above the lost 46555 level, ADX 26.6 with -DI 22.0 still narrowly leading +DI 21.0, volume 0.84x, price now 46468.7 back under 46555 on 1m.",
+    "eth": "ETH 08:00Z closed 1552.9 mid-range, ADX 18.4 balanced, holding above 1530.07.",
+    "read": "Regime is mixed at the BTC flip level: one reclaim close above 46555 that price has already slipped back under, with the already alerted BTC short episode still open unfilled and its stop untouched, and everything else mid-range, so no new clean entry."
   },
   "symbols": [
     {
       "symbol": "BTC",
-      "price": 46550.0,
+      "price": 46468.7,
       "state": "flat",
       "levels": {
         "last_closed_15m": [
-          "12-20 07:45Z",
-          46544.4,
-          46608.1,
-          46519.1,
-          46528.5,
-          1.12
+          "12-20 08:00Z",
+          46528.4,
+          46648.8,
+          46496.0,
+          46648.6,
+          0.84
         ]
       },
       "long": {
-        "quality": "rejected",
-        "reason": "No long: closes remain under 46555 and -DI leads on 15m (23.9 vs +DI 20.5, ADX 28.5); a long needs a fresh closed 15m reclaim above 46555."
+        "quality": "near_miss_reconfirmation",
+        "candidate_id": "btc-long-2026-12-20-0100-reclaim",
+        "reason": "Closed 15m reclaim above 46555 confirmed on the 08:00Z bar, but gates fail volume_or_adx (0.84x, ADX 26.6 with -DI 22.0 still leading +DI 21.0) and tp1_reward (0.6125R after costs at worst edge with auto-adjusted stop 46068.12). Same plan already logged as a no_entry near miss at 01:23 EST with identical levels and reward, so this re-confirmation is logged as an outcome_update, not a new candidate or second surface."
       },
       "short": {
         "quality": "candidate_open_episode",
         "candidate_id": "btc-short-2026-12-19-2215-support-loss",
-        "reason": "Alerted ENTRY READY episode stays open unfilled: 07:45Z closed 46528.5 under 46555 with the zone 46555 to 46647.3 just overhead, no fill declared (alert_action entry_ready, fill_audit not_enter_now, 0 flags). Stop 46774.1 and TP1 45437.5 untouched on validated bars since creation, so no retirement and no second alert under the single-alert rule."
+        "reason": "Alerted ENTRY READY episode stays open unfilled: the 08:00Z bar traded to 46648.8, into the top of its 46555 to 46647.3 failed-retest zone, and closed 46648.6, but stop 46774.1 and TP1 45437.5 remain untouched on validated bars, no fill record exists (alert_action entry_ready, fill_audit not_enter_now, 0 flags), so no retirement, no fill and no second alert under the single-alert rule. A held close well above the zone with a stop touch would end it; neither happened."
       },
       "candidate_or_rejection": {
         "quality": "candidate_open_episode",
         "candidate_id": "btc-short-2026-12-19-2215-support-loss",
-        "reason": "Alerted ENTRY READY episode stays open unfilled: 07:45Z closed 46528.5 under 46555 with the zone 46555 to 46647.3 just overhead, no fill declared (alert_action entry_ready, fill_audit not_enter_now, 0 flags). Stop 46774.1 and TP1 45437.5 untouched on validated bars since creation, so no retirement and no second alert under the single-alert rule."
+        "reason": "Alerted ENTRY READY episode stays open unfilled: the 08:00Z bar traded to 46648.8, into the top of its 46555 to 46647.3 failed-retest zone, and closed 46648.6, but stop 46774.1 and TP1 45437.5 remain untouched on validated bars, no fill record exists (alert_action entry_ready, fill_audit not_enter_now, 0 flags), so no retirement, no fill and no second alert under the single-alert rule. A held close well above the zone with a stop touch would end it; neither happened."
       }
     },
     {
       "symbol": "ETH",
-      "price": 1551.79,
+      "price": 1546.64,
       "state": "flat",
       "levels": {
         "last_closed_15m": [
-          "12-20 07:45Z",
-          1549.39,
-          1552.95,
-          1549.22,
+          "12-20 08:00Z",
           1550.33,
-          0.87
+          1553.31,
+          1549.31,
+          1552.9,
+          0.58
         ]
       },
       "long": {
         "quality": "rejected",
-        "reason": "No long: no closed 15m break or held reclaim of a key level; ADX 19.6 with volume 0.87x, mid-range."
+        "reason": "No long: no closed 15m break or held reclaim above 1554.44 or 1569.73; volume 0.58x and ADX 18.4 give no support."
       },
       "short": {
         "quality": "rejected",
@@ -63,69 +64,69 @@
     },
     {
       "symbol": "SOL",
-      "price": 59.71,
+      "price": 59.53,
       "state": "flat",
       "levels": {
         "last_closed_15m": [
-          "12-20 07:45Z",
-          59.66,
-          59.81,
-          59.65,
+          "12-20 08:00Z",
           59.67,
-          1.3
+          59.8,
+          59.63,
+          59.79,
+          0.76
         ]
       },
       "long": {
         "quality": "rejected",
-        "reason": "No long: no closed 15m break above 60.67; ADX 23.0, +DI 23.4 leading but no level confirmation."
+        "reason": "No long: no closed 15m break above 60.67; ADX 21.9 with +DI leading but volume 0.76x and no level confirmation."
       },
       "short": {
         "quality": "rejected",
-        "reason": "No short: no closed 15m loss of 58.82; price mid-range and BTC short regime alone is not a SOL trigger."
+        "reason": "No short: no closed 15m loss of 58.82; price mid-range and the BTC read alone is not a SOL trigger."
       },
       "candidate_or_rejection": "rejected, see long and short"
     },
     {
       "symbol": "XRP",
-      "price": 0.7834,
+      "price": 0.7813,
       "state": "flat",
       "levels": {
         "last_closed_15m": [
-          "12-20 07:45Z",
-          0.7827,
-          0.7849,
-          0.7826,
+          "12-20 08:00Z",
           0.7833,
-          1.29
+          0.7839,
+          0.783,
+          0.7838,
+          0.48
         ]
       },
       "long": {
         "quality": "rejected",
-        "reason": "No new long: gate-accepted plan is stood down by flip and the revival condition has not fired (BTC closed under 46555, not above 45947.7 with a fresh held retest at the key level from the stood-down plan); price 0.7834 sits above the retest zone, so no chase."
+        "reason": "No new long: the gate-accepted plan remains stood down by flip and no revival has fired; revival needs a held retest close inside 0.7800 to 0.7820 with BTC agreement, and price 0.7813 sits at the zone low edge after closing above it, with TP1 reward at the zone failing in the last gates run (0.764R after costs). No chase above the zone."
       },
       "short": {
         "quality": "rejected",
-        "reason": "No short: XRP holds 0.7800 and the highs; a short needs a closed 15m loss of 0.7751 or 0.7697 with BTC and ETH agreeing down, then a failed retest, none of which fired."
+        "reason": "No short: XRP holds 0.7800 and its highs; a short needs a closed 15m loss of 0.7751 or 0.7697 with BTC and ETH agreeing down, then a failed retest, none of which fired."
       },
       "candidate_or_rejection": "rejected, see long and short"
     },
     {
       "symbol": "DOGE",
-      "price": 0.04991,
+      "price": 0.04986,
       "state": "flat",
       "levels": {
         "last_closed_15m": [
-          "12-20 07:45Z",
-          0.0498,
-          0.04987,
-          0.04975,
+          "12-20 08:00Z",
           0.04982,
-          0.92
+          0.05004,
+          0.0498,
+          0.05002,
+          1.33
         ]
       },
       "long": {
         "quality": "rejected",
-        "reason": "No long: no closed 15m break above 0.05059; ADX 19.1, volume 0.92x."
+        "reason": "No long: no closed 15m break above 0.05059; volume 1.33x and +DI 30.6 leading help, but there is no level confirmation."
       },
       "short": {
         "quality": "rejected",
@@ -135,45 +136,45 @@
     },
     {
       "symbol": "HYPE",
-      "price": 66.23,
+      "price": 66.325,
       "state": "flat",
       "levels": {
         "last_closed_15m": [
-          "12-20 07:45Z",
-          66.014,
-          66.092,
-          65.93,
-          66.021,
-          0.5
+          "12-20 08:00Z",
+          66.02,
+          66.422,
+          66.0,
+          66.417,
+          1.06
         ]
       },
       "long": {
         "quality": "rejected",
-        "reason": "No long: no closed 15m break above 67.504; ADX 14.1, no momentum support."
+        "reason": "No long: no closed 15m break above 67.504; ADX 13.4, no momentum support."
       },
       "short": {
         "quality": "rejected",
-        "reason": "No short: no closed 15m loss of 65.131; -DI leads but no level confirmation and volume 0.5x."
+        "reason": "No short: no closed 15m loss of 65.131; DI is balanced and there is no level confirmation."
       },
       "candidate_or_rejection": "rejected, see long and short"
     },
     {
       "symbol": "BNB",
-      "price": 451.14,
+      "price": 450.26,
       "state": "flat",
       "levels": {
         "last_closed_15m": [
-          "12-20 07:45Z",
-          451.01,
-          451.85,
-          451.01,
+          "12-20 08:00Z",
           451.11,
-          0.92
+          451.67,
+          450.59,
+          451.67,
+          1.02
         ]
       },
       "long": {
         "quality": "rejected",
-        "reason": "No long: no closed 15m break above 457.51; ADX 19.1, volume 0.92x."
+        "reason": "No long: no closed 15m break above 457.51; ADX 17.9, volume 1.02x."
       },
       "short": {
         "quality": "rejected",
@@ -183,10 +184,10 @@
     }
   ],
   "best_candidate": null,
-  "decision": "no-alert: no new clean candidate and no never-alerted confirmed trigger. The alerted BTC short episode stays open unfilled under 46555 with no second alert under the single-alert rule and no fill declared. XRP holds above 0.7800 but above its retest zone with the gate plan stood down, so no chase. All other symbols are mid-range rejections. No material move, so no news search.",
+  "decision": "no-alert: no new clean candidate and no never-alerted confirmed trigger. The BTC reclaim close above 46555 is a re-confirmation of the plan already logged as a no_entry near miss at 01:23 EST with the same levels and the same failing TP1 reward, and this run it also fails volume and ADX support, so it is logged as an update on that episode, not a second surface. The alerted BTC short episode stays open unfilled with its stop and targets untouched. Everything else is mid-range with no fresh closed confirmation.",
   "xrp_reentry": {
-    "state": "stood_down_by_flip: the gate-accepted long plan stays stood down; price 0.7834 holds above 0.7800 but sits above the 0.7800 to 0.7820 retest zone and BTC closed under 46555, so no revival and no chase",
-    "zones": "reclaim 0.7697 to 0.7730, gate 0.7800 to 0.7820 held retest, deep reclaim above 0.7628, invalid under 0.7585, short gate rejection and structure flip zones unchanged from the prompt"
+    "state": "stood_down_no_revival: gate-accepted plan remains stood down by flip; price above the held-retest zone, no revival close inside 0.7800 to 0.7820, no chase",
+    "zones": "reclaim 0.7697-0.7730 (BTC above 45560.1); gate acceptance held retest 0.7800-0.7820 (BTC above 45947.7) stop 0.7759 TP1 0.7876 TP2 0.7947; deep reclaim above 0.7628 stop 0.7585; invalid under 0.7585; shorts only on the named gate-rejection or structure-flip triggers, neither fired"
   },
   "open_candidates": [
     {
@@ -629,10 +630,6 @@
   },
   "thought_log": [
     {
-      "ts_et": "2026-12-20 00:23 EST",
-      "summary": "no-alert: no clean candidate and no new closed-15m confirmed trigger. The live alerted BTC short episode stays open and unfilled because price never retested its entry zone; no second alert is owed for it under v2.4. XRP gate long stays stood down by flip with no BTC-agreement revival. No material move, so no news check."
-    },
-    {
       "ts_et": "2026-12-20 00:38 EST",
       "summary": "no-alert: no clean candidate and no new closed-15m confirmed trigger. The live alerted BTC short episode stays open and unfilled because price never retested its entry zone; no second alert is owed for it under v2.4. XRP gate long stays stood down by flip with no BTC-agreement revival. No material move, so no news check."
     },
@@ -675,6 +672,10 @@
     {
       "ts_et": "2026-12-20 03:08 EST",
       "summary": "no-alert: no new clean candidate and no never-alerted confirmed trigger. The alerted BTC short episode stays open unfilled under 46555 with no second alert under the single-alert rule and no fill declared. XRP holds above 0.7800 but above its retest zone with the gate plan stood down, so no chase. All other symbols are mid-range"
+    },
+    {
+      "ts_et": "2026-12-20 03:23 EST",
+      "summary": "no-alert: no new clean candidate and no never-alerted confirmed trigger. The BTC reclaim close above 46555 is a re-confirmation of the plan already logged as a no_entry near miss at 01:23 EST with the same levels and the same failing TP1 reward, and this run it also fails volume and ADX support, so it is logged as an update on that"
     }
   ]
 }
