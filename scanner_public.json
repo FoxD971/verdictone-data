@@ -1,123 +1,123 @@
 {
-  "generated_et": "2026-12-19 23:23 EST",
+  "generated_et": "2026-12-19 23:38 EST",
   "source": "OKX public perpetual swaps proxy (scan.py, parallel fetch, per-request freshness validation)",
   "freshness": {
     "BTC": {
-      "last_closed_15m": "12-20 04:00Z",
-      "price_ts": "12-20 04:23Z",
+      "last_closed_15m": "12-20 04:15Z",
+      "price_ts": "12-20 04:38Z",
       "validated": true
     },
     "ETH": {
-      "last_closed_15m": "12-20 04:00Z",
-      "price_ts": "12-20 04:23Z",
+      "last_closed_15m": "12-20 04:15Z",
+      "price_ts": "12-20 04:38Z",
       "validated": true
     },
     "SOL": {
-      "last_closed_15m": "12-20 04:00Z",
-      "price_ts": "12-20 04:23Z",
+      "last_closed_15m": "12-20 04:15Z",
+      "price_ts": "12-20 04:38Z",
       "validated": true
     },
     "XRP": {
-      "last_closed_15m": "12-20 04:00Z",
-      "price_ts": "12-20 04:23Z",
+      "last_closed_15m": "12-20 04:15Z",
+      "price_ts": "12-20 04:38Z",
       "validated": true
     },
     "DOGE": {
-      "last_closed_15m": "12-20 04:00Z",
-      "price_ts": "12-20 04:23Z",
+      "last_closed_15m": "12-20 04:15Z",
+      "price_ts": "12-20 04:38Z",
       "validated": true
     },
     "HYPE": {
-      "last_closed_15m": "12-20 04:00Z",
-      "price_ts": "12-20 04:23Z",
+      "last_closed_15m": "12-20 04:15Z",
+      "price_ts": "12-20 04:38Z",
       "validated": true
     },
     "BNB": {
-      "last_closed_15m": "12-20 04:00Z",
-      "price_ts": "12-20 04:23Z",
+      "last_closed_15m": "12-20 04:15Z",
+      "price_ts": "12-20 04:38Z",
       "validated": true
     }
   },
   "regime": {
-    "btc": "BTC closed the 04:00Z 15m at 46425.6, still under the lost 46555 support, ADX 31.8 with -DI 35.1 leading, volume 0.82x, a small bounce bar off the 46082.1 flush low that never retested the short entry zone.",
-    "eth": "ETH closed 1545.97, holding above 1530.07 support on a close and still under the lost 1553.04 level, -DI leading on 15m (ADX 22.2).",
+    "btc": "BTC closed the 04:15Z 15m at 46405.7, still under the lost 46555 support, ADX 33.5 with -DI 34.0 leading, volume 1.11x; high 46512.9 still did not retest the short entry zone.",
+    "eth": "ETH closed 1545.35, holding above 1530.07 support and still under the lost 1553.04 level, -DI leading on 15m (ADX 22.5).",
     "read": "Bearish regime on closed bars: BTC under 46555 and most symbols -DI lead on 15m, but prices sit at or near range floors after the flush, so shorts wait for failed retests and nothing is chased."
   },
   "symbols": [
     {
       "symbol": "BTC",
-      "price": 46423.3,
+      "price": 46420.3,
       "state": "flat",
       "levels": {
         "last_closed_15m": [
-          "12-20 04:00Z",
-          46480.2,
-          46489.8,
-          46392.5,
-          46425.6,
-          0.82
+          "12-20 04:15Z",
+          46425.7,
+          46512.9,
+          46365.0,
+          46405.7,
+          1.11
         ]
       },
       "long": {
         "quality": "rejected",
-        "reason": "No closed 15m reclaim; last close 46425.6 is under 46555. Long trigger would be a closed 15m reclaim above 46555 with a held retest, not met."
+        "reason": "No closed 15m reclaim; last close 46405.7 is under 46555. Long trigger would be a closed 15m reclaim above 46555 with a held retest, not met."
       },
       "short": {
         "quality": "candidate_open_episode",
         "candidate_id": "btc-short-2026-12-19-2215-support-loss",
-        "reason": "Episode already alerted ENTRY READY at 22:23 EST. The 04:00Z bar closed 46425.6, high 46489.8, still never retested the 46555 to 46647.3 entry zone, so it stays unfilled; no chase, no second alert under v2.4."
+        "reason": "Episode already alerted ENTRY READY at 22:23 EST. The 04:15Z bar closed 46405.7, high 46512.9, still never retested the 46555 to 46647.3 entry zone, so it stays unfilled; no chase, no second alert under v2.4."
       },
       "candidate_or_rejection": {
         "quality": "candidate_open_episode",
         "candidate_id": "btc-short-2026-12-19-2215-support-loss",
-        "reason": "Episode already alerted ENTRY READY at 22:23 EST. The 04:00Z bar closed 46425.6, high 46489.8, still never retested the 46555 to 46647.3 entry zone, so it stays unfilled; no chase, no second alert under v2.4."
+        "reason": "Episode already alerted ENTRY READY at 22:23 EST. The 04:15Z bar closed 46405.7, high 46512.9, still never retested the 46555 to 46647.3 entry zone, so it stays unfilled; no chase, no second alert under v2.4."
       }
     },
     {
       "symbol": "ETH",
-      "price": 1546.92,
+      "price": 1546.63,
       "state": "flat",
       "levels": {
         "last_closed_15m": [
-          "12-20 04:00Z",
-          1547.21,
-          1548.2,
-          1544.63,
+          "12-20 04:15Z",
           1545.97,
-          0.45
+          1549.99,
+          1543.08,
+          1545.35,
+          0.81
         ]
       },
       "long": {
         "quality": "rejected",
-        "reason": "No closed 15m reclaim above 1553.04; last close 1545.97. Long trigger would be a closed reclaim of 1553.04, not met."
+        "reason": "No closed 15m reclaim above 1553.04; last close 1545.35. Long trigger would be a closed reclaim of 1553.04, not met."
       },
       "short": {
         "quality": "rejected",
-        "reason": "No closed 15m loss of 1530.07 support; the 03:00Z flush low 1534.0 held on a close. Short trigger would be a closed 15m under 1530.07 with BTC agreeing down, not met."
+        "reason": "No closed 15m loss of 1530.07 support. Short trigger would be a closed 15m under 1530.07 with BTC agreeing down, not met."
       },
       "candidate_or_rejection": "rejected, see long and short"
     },
     {
       "symbol": "SOL",
-      "price": 59.37,
+      "price": 59.33,
       "state": "flat",
       "levels": {
         "last_closed_15m": [
-          "12-20 04:00Z",
-          59.44,
-          59.46,
-          59.29,
-          59.33,
+          "12-20 04:15Z",
+          59.34,
+          59.43,
+          59.25,
+          59.26,
           0.8
         ]
       },
       "long": {
         "quality": "rejected",
-        "reason": "No closed 15m reclaim above 59.52; last close 59.33. Long trigger would be a closed reclaim of 59.52, not met."
+        "reason": "No closed 15m reclaim above 59.52; last close 59.26. Long trigger would be a closed reclaim of 59.52, not met."
       },
       "short": {
         "quality": "rejected",
-        "reason": "Near-miss short episode from 22:15 EST already logged; price at 59.37 is below its entry zone and chasing is barred. Fresh short trigger would be a failed retest of 59.11 to 59.52, not seen on the 04:00Z close."
+        "reason": "Near-miss short episode from 22:15 EST already logged; price below its entry zone and chasing is barred. Fresh short trigger would be a failed retest of 59.11 to 59.52, not seen on the 04:15Z close."
       },
       "candidate_or_rejection": "rejected, see long and short"
     },
@@ -127,17 +127,17 @@
       "state": "flat",
       "levels": {
         "last_closed_15m": [
-          "12-20 04:00Z",
-          0.7819,
-          0.7823,
-          0.7808,
+          "12-20 04:15Z",
           0.7811,
-          0.34
+          0.7835,
+          0.7804,
+          0.7816,
+          1.81
         ]
       },
       "long": {
         "quality": "rejected",
-        "reason": "No closed 15m reclaim above 0.7921; last close 0.7811. Long trigger would be a closed reclaim of 0.7921 with BTC agreement, not met. The old gate levels near 0.78 are stale structure and are not reused as a fresh plan."
+        "reason": "No closed 15m reclaim above 0.7921; last close 0.7816. Long trigger would be a closed reclaim of 0.7921 with BTC agreement, not met."
       },
       "short": {
         "quality": "rejected",
@@ -147,21 +147,21 @@
     },
     {
       "symbol": "DOGE",
-      "price": 0.04937,
+      "price": 0.0494,
       "state": "flat",
       "levels": {
         "last_closed_15m": [
-          "12-20 04:00Z",
-          0.04941,
-          0.04944,
-          0.04929,
-          0.04932,
-          1.08
+          "12-20 04:15Z",
+          0.04933,
+          0.04943,
+          0.04925,
+          0.04934,
+          0.78
         ]
       },
       "long": {
         "quality": "rejected",
-        "reason": "No closed 15m reclaim above 0.05008; last close 0.04932. Long trigger would be a closed reclaim of 0.05008, not met."
+        "reason": "No closed 15m reclaim above 0.05008; last close 0.04934. Long trigger would be a closed reclaim of 0.05008, not met."
       },
       "short": {
         "quality": "rejected",
@@ -171,21 +171,21 @@
     },
     {
       "symbol": "HYPE",
-      "price": 66.181,
+      "price": 66.263,
       "state": "flat",
       "levels": {
         "last_closed_15m": [
-          "12-20 04:00Z",
-          66.137,
-          66.25,
-          65.996,
-          66.026,
-          0.86
+          "12-20 04:15Z",
+          66.039,
+          66.254,
+          66.024,
+          66.152,
+          0.66
         ]
       },
       "long": {
         "quality": "rejected",
-        "reason": "No closed 15m break above 67.504; last close 66.026 is mid-range. Long trigger would be a closed break of 67.504, not met."
+        "reason": "No closed 15m break above 67.504; last close 66.152 is mid-range. Long trigger would be a closed break of 67.504, not met."
       },
       "short": {
         "quality": "rejected",
@@ -195,21 +195,21 @@
     },
     {
       "symbol": "BNB",
-      "price": 449.86,
+      "price": 449.81,
       "state": "flat",
       "levels": {
         "last_closed_15m": [
-          "12-20 04:00Z",
-          450.02,
-          450.18,
-          449.36,
+          "12-20 04:15Z",
           449.57,
-          0.48
+          450.39,
+          449.51,
+          449.52,
+          1.21
         ]
       },
       "long": {
         "quality": "rejected",
-        "reason": "No closed 15m reclaim above 453.0; last close 449.57. Long trigger would be a closed reclaim of 453.0, not met."
+        "reason": "No closed 15m reclaim above 453.0; last close 449.52. Long trigger would be a closed reclaim of 453.0, not met."
       },
       "short": {
         "quality": "rejected",
@@ -221,7 +221,7 @@
   "best_candidate": null,
   "decision": "no-alert: no clean candidate and no new closed-15m confirmed trigger. The one live alerted episode, the BTC short, stays open and unfilled because price never retested its entry zone; no second alert under the single-alert rule. All other sides are explicit rejections with named triggers.",
   "xrp_reentry": {
-    "state": "no trigger: XRP closed 0.7811, above the 0.7763 flush low and under 0.7921 resistance; neither a reclaim long nor a support-loss short has confirmed on a closed 15m.",
+    "state": "no trigger: XRP closed 0.7816, above the 0.7763 flush low and under 0.7921 resistance; neither a reclaim long nor a support-loss short has confirmed on a closed 15m.",
     "zones": "Legacy zones superseded by fresh validated structure (support 0.7763, resistance 0.7921); no plan armed from the stale levels."
   },
   "open_candidates": [
@@ -665,10 +665,6 @@
   },
   "thought_log": [
     {
-      "ts_et": "2026-12-19 20:38 EST",
-      "summary": "no-alert: no clean candidate and no closed 15m confirmed trigger on any symbol; all 7 scanned, both sides logged, no material move requiring a news check"
-    },
-    {
       "ts_et": "2026-12-19 20:53 EST",
       "summary": "no-alert: no clean candidate and no closed 15m confirmed trigger on any symbol; all 7 symbols rejected on both sides with levels named. XRP remains above its gate zone with no held retest, so no chase. No material move, so no news search."
     },
@@ -710,6 +706,10 @@
     },
     {
       "ts_et": "2026-12-19 23:23 EST",
+      "summary": "no-alert: no clean candidate and no new closed-15m confirmed trigger. The one live alerted episode, the BTC short, stays open and unfilled because price never retested its entry zone; no second alert under the single-alert rule. All other sides are explicit rejections with named triggers."
+    },
+    {
+      "ts_et": "2026-12-19 23:38 EST",
       "summary": "no-alert: no clean candidate and no new closed-15m confirmed trigger. The one live alerted episode, the BTC short, stays open and unfilled because price never retested its entry zone; no second alert under the single-alert rule. All other sides are explicit rejections with named triggers."
     }
   ]
