@@ -1,125 +1,125 @@
 {
-  "generated_et": "2026-12-20 23:38 EST",
+  "generated_et": "2026-12-20 23:53 EST",
   "source": "OKX public perpetual swaps (proxy)",
-  "freshness": "validated: scan at 2026-12-21T04:38Z, last closed 15m 12-21 04:15Z for all 7 symbols, contiguous closed bars per scan.py validation",
+  "freshness": "validated: scan at 2026-12-21T04:53Z, last closed 15m 12-21 04:30Z for all 7 symbols, contiguous closed bars per scan.py validation",
   "regime": {
-    "btc": "BTC 04:15Z 15m closed 45576.6 on volume 1.26x, ADX 42.5 with +DI 8.4 under -DI 34.3; the bar low 45429.8 dipped below the 45474.0 swing low intrabar but the close held above it; live price 45514.7.",
-    "eth": "ETH 04:15Z 15m closed 1508.1 on volume 0.82x, ADX 44.9 with +DI 12.5 under -DI 35.5; the bar high 1509.2 just touched the bottom edge of the lost-level retest zone and closed below it; live price 1503.63.",
-    "read": "Down structure stays in charge on the closed 15m with -DI leading on BTC and ETH, but BTC still has not closed below its swing low, ETH only touched its retest zone edge intrabar with no validated target below, and BNB still has not reached its retest level, so new shorts would be chases and longs fight the structure. The filled XRP short remains the only live plan."
+    "btc": "BTC 04:30Z 15m closed 45633.0 on volume 0.95x, ADX 43.6 with +DI 9.0 under -DI 32.6; the bar held above the 45300.0 swing low (low 45500.0); live price 45638.0.",
+    "eth": "ETH 04:30Z 15m closed 1507.39 on volume 0.85x, ADX 45.2 with +DI 11.8 under -DI 34.7; the bar held above the 1500.26 swing low (low 1502.0); live price 1507.33.",
+    "read": "Down structure stays in charge on the closed 15m with -DI leading on BTC and ETH, but neither BTC nor ETH has closed below its latest swing low, so no new short confirmation has fired and longs remain counter-regime."
   },
   "symbols": [
     {
       "symbol": "BTC",
-      "price": 45514.7,
+      "price": 45638.0,
       "state": "flat",
       "levels": {
-        "last_closed_15m": "12-21 04:15Z"
+        "last_closed_15m": "12-21 04:30Z"
       },
       "long": {
-        "candidate_or_rejection": "Rejected: 04:15Z closed 45576.6 under the 46213.9 and 46455.9 swing highs, volume 1.26x, ADX 42.5 with +DI 8.4 under -DI 34.3. No closed 15m reclaim above a swing high, so no clean long. Long trigger stays a closed 15m reclaim above 46213.9 then 46455.9."
+        "candidate_or_rejection": "Rejected: 04:30Z closed 45633.0 under the 46213.9 swing high, volume 0.95x, ADX 43.6 with +DI 9.0 under -DI 32.6. A long needs a closed 15m reclaim above 46213.9 with +DI support and ETH not contradicting. None closed."
       },
       "short": {
-        "candidate_or_rejection": "Rejected, no entry yet: after the 04:00Z intrabar dip to 45300.0, the 04:15Z bar held above the 45474.0 swing low (low 45429.8 was intrabar only, close 45576.6 back above the low), so there is still no closed 15m loss of 45474.0 and no failed retest. A short needs a closed 15m loss of 45474.0 then a failed retest from below, with a real target level formed first; shorting here would be chasing into unconfirmed support. Short trigger stays a closed loss of 45474.0 followed by a failed retest."
+        "candidate_or_rejection": "Rejected, no entry yet: 04:30Z held above the 45300.0 swing low (low 45500.0, close 45633.0), so no closed loss of support and no failed retest. A short needs a closed 15m loss of 45300.0 then a failed retest, never a chase."
       },
       "candidate_or_rejection": "rejected, see long and short"
     },
     {
       "symbol": "ETH",
-      "price": 1503.63,
+      "price": 1507.33,
       "state": "flat",
       "levels": {
-        "last_closed_15m": "12-21 04:15Z"
+        "last_closed_15m": "12-21 04:30Z"
       },
       "long": {
-        "candidate_or_rejection": "Rejected: 04:15Z closed 1508.1 under the 1522.0 swing high, volume 0.82x, ADX 44.9 with +DI 12.5 under -DI 35.5. No closed 15m reclaim above 1522.0, so no clean long."
+        "candidate_or_rejection": "Rejected: 04:30Z closed 1507.39 under the 1511.74 swing high, volume 0.85x, ADX 45.2 with +DI 11.8 under -DI 34.7. A long needs a closed 15m reclaim above 1511.74 with +DI support. None closed."
       },
       "short": {
-        "candidate_or_rejection": "Near miss, no entry: the 04:15Z bar high 1509.2 just touched the bottom edge of the 1509.2 to 1513.27 failed-retest zone and closed back below it at 1508.1, but the zone was only touched at its edge intrabar, not entered and rejected on a close, and there is still no validated swing level below 1509.2 in the validated series to state as TP1 apart from the 1492.13 swing low, which is holding support. No clean short, no chase. Short trigger stays a proper failed retest of 1509.2 to 1513.27 with a real target level formed first."
+        "candidate_or_rejection": "Rejected, no entry yet: 04:30Z held above the 1500.26 swing low (low 1502.0, close 1507.39), so no closed loss and no failed retest. A short needs a closed 15m loss of 1500.26 then a failed retest with a real target below. None fired."
       },
       "candidate_or_rejection": "rejected, see long and short"
     },
     {
       "symbol": "SOL",
-      "price": 59.0,
+      "price": 59.14,
       "state": "flat",
       "levels": {
-        "last_closed_15m": "12-21 04:15Z"
+        "last_closed_15m": "12-21 04:30Z"
       },
       "long": {
-        "candidate_or_rejection": "Rejected: 04:15Z closed 59.1 under the 59.51 area swing highs (59.23 and 59.26), volume 0.77x, ADX 27.8 with +DI 19.0 under -DI 27.2. No closed 15m above the swing highs, so no clean long."
+        "candidate_or_rejection": "Rejected: 04:30Z closed 59.08 under the 59.26 swing high, volume 0.68x, ADX 26.9 with +DI 19.1 under -DI 25.9. A long needs a closed 15m reclaim above 59.26 that holds with +DI support. None closed."
       },
       "short": {
-        "candidate_or_rejection": "Rejected, no entry yet: swing support 58.48 was not lost on a closed 15m (bar low 58.93, close 59.1, above the 58.58 and 58.87 recent swing lows as well). A short needs a closed 15m loss of 58.48 then a failed retest, never a chase of the drift."
+        "candidate_or_rejection": "Rejected, no entry yet: 04:30Z held above the 58.87 swing low (low 58.96, close 59.08), so no closed loss of support and no failed retest. A short needs a closed 15m loss of 58.87 then a failed retest. None fired."
       },
       "candidate_or_rejection": "rejected, see long and short"
     },
     {
       "symbol": "XRP",
-      "price": 0.7671,
+      "price": 0.7673,
       "state": "flat",
       "levels": {
-        "last_closed_15m": "12-21 04:15Z"
+        "last_closed_15m": "12-21 04:30Z"
       },
       "long": {
-        "candidate_or_rejection": "Rejected: no new long. The filled short side is live on this symbol, so an opposite long may be logged as a review note only under the one-live-side rule, and in any case the 04:15Z close 0.7686 is not a fresh long reclaim setup with its own gates. A long is evaluated again only after the live short resolves, on a fresh closed 15m reclaim above 0.7697 with BTC agreement."
+        "candidate_or_rejection": "Rejected: no new long. The filled short side is live on this symbol, so an opposite long may be logged as a review note only under the one-live-side rule, and in any case the 04:30Z close 0.7676 is not a fresh long reclaim (high 0.7690 stayed under 0.7697). A long is evaluated again only after the live short resolves, on a fresh closed 15m reclaim above 0.7697 with BTC agreement."
       },
       "short": {
-        "candidate_or_rejection": "Lead side: the structure-flip short xrp-short-2026-12-20-2000-structure-flip, alerted ENTRY READY by the reentry hook at 20:15 EST and declared filled at 0.7704 under v2.13, entry zone 0.7697 to 0.772, candidate stop 0.7753 with the gates effective stop auto-adjusted to 0.780231255, TP1 0.7618, TP2 0.7585, MARGINAL because TP1 reward fails at the adjusted stop. Followed from its fill bar this run: the 04:15Z bar (low 0.7649, high 0.7688) touched neither its stop nor TP1. It stays open and filled. No second alert under the one-alert rule."
+        "candidate_or_rejection": "Lead side: the structure-flip short xrp-short-2026-12-20-2000-structure-flip, alerted ENTRY READY by the reentry hook at 20:15 EST and declared filled at 0.7704 under v2.13, entry zone 0.7697 to 0.772, candidate stop 0.7753 with the gates effective stop auto-adjusted to 0.780231255, TP1 0.7618, TP2 0.7585, MARGINAL because TP1 reward fails at the adjusted stop. Followed from its fill bar this run: the 04:30Z bar (low 0.7669, high 0.7690) touched neither its stop nor TP1. It stays open and filled. No second alert under the one-alert rule."
       },
       "candidate_or_rejection": {
-        "candidate_or_rejection": "Lead side: the structure-flip short xrp-short-2026-12-20-2000-structure-flip, alerted ENTRY READY by the reentry hook at 20:15 EST and declared filled at 0.7704 under v2.13, entry zone 0.7697 to 0.772, candidate stop 0.7753 with the gates effective stop auto-adjusted to 0.780231255, TP1 0.7618, TP2 0.7585, MARGINAL because TP1 reward fails at the adjusted stop. Followed from its fill bar this run: the 04:15Z bar (low 0.7649, high 0.7688) touched neither its stop nor TP1. It stays open and filled. No second alert under the one-alert rule."
+        "candidate_or_rejection": "Lead side: the structure-flip short xrp-short-2026-12-20-2000-structure-flip, alerted ENTRY READY by the reentry hook at 20:15 EST and declared filled at 0.7704 under v2.13, entry zone 0.7697 to 0.772, candidate stop 0.7753 with the gates effective stop auto-adjusted to 0.780231255, TP1 0.7618, TP2 0.7585, MARGINAL because TP1 reward fails at the adjusted stop. Followed from its fill bar this run: the 04:30Z bar (low 0.7669, high 0.7690) touched neither its stop nor TP1. It stays open and filled. No second alert under the one-alert rule."
       }
     },
     {
       "symbol": "DOGE",
-      "price": 0.04811,
+      "price": 0.04816,
       "state": "flat",
       "levels": {
-        "last_closed_15m": "12-21 04:15Z"
+        "last_closed_15m": "12-21 04:30Z"
       },
       "long": {
-        "candidate_or_rejection": "Rejected: 04:15Z closed 0.04821 under the 0.04886 swing high, volume 0.62x, ADX 37.8 with -DI 32.2 ahead of +DI 16.4. A long needs a closed 15m reclaim above 0.04886 that holds with +DI support. None closed."
+        "candidate_or_rejection": "Rejected: 04:30Z closed 0.0482 under the 0.04848 swing high, volume 0.78x, ADX 37.4 with +DI 15.7 under -DI 30.8. A long needs a closed 15m reclaim above 0.04886 that holds with +DI support. None closed."
       },
       "short": {
-        "candidate_or_rejection": "Rejected, no entry yet: the 04:15Z bar held above the 0.04787 swing low (low 0.04806, close 0.04821), so no closed loss of support and no failed retest at a real level. A short needs a closed 15m loss of 0.04787 then a failed retest, never a chase of the drop."
+        "candidate_or_rejection": "Rejected, no entry yet: 04:30Z held above the 0.04786 swing low (low 0.0481, close 0.0482), so no closed loss of support and no failed retest. A short needs a closed 15m loss of 0.04786 then a failed retest, never a chase."
       },
       "candidate_or_rejection": "rejected, see long and short"
     },
     {
       "symbol": "HYPE",
-      "price": 67.609,
+      "price": 67.531,
       "state": "flat",
       "levels": {
-        "last_closed_15m": "12-21 04:15Z"
+        "last_closed_15m": "12-21 04:30Z"
       },
       "long": {
-        "candidate_or_rejection": "Rejected: 04:15Z closed 67.605 under the 68.352 swing high, volume 1.48x, ADX 21.1 with +DI 25.9 ahead of -DI 15.7, but the bar did not close above 68.352 and BTC closed the same window weak, which contradicts a long, so a long here is a chase. A tradeable long needs a closed break and held retest above 68.352 with BTC agreement and a fresh target above."
+        "candidate_or_rejection": "Rejected: 04:30Z closed 67.696 under the 68.352 swing high, volume 1.54x, ADX 21.6 with +DI 26.1 ahead of -DI 14.5, but no close above 68.352 and BTC closed the same window in a down structure, which contradicts a long. A long needs a closed 15m above 68.352 with BTC agreement. None closed."
       },
       "short": {
-        "candidate_or_rejection": "Rejected: no closed 15m loss of the 66.061 swing low; bar low 67.012, close 67.605 above it and above the 67.08 recent swing low. Short trigger is a closed 15m under 66.061 with BTC agreeing down, then a failed retest. None fired."
+        "candidate_or_rejection": "Rejected: no closed 15m loss of the 66.958 swing low; bar low 67.281, close 67.696 above it, with +DI leading. Short trigger is a closed 15m under 66.958 with BTC agreeing down, then a failed retest. None fired."
       },
       "candidate_or_rejection": "rejected, see long and short"
     },
     {
       "symbol": "BNB",
-      "price": 444.61,
+      "price": 445.42,
       "state": "flat",
       "levels": {
-        "last_closed_15m": "12-21 04:15Z"
+        "last_closed_15m": "12-21 04:30Z"
       },
       "long": {
-        "candidate_or_rejection": "Rejected: 04:15Z closed 445.32 under the 451.32 area swing highs, volume 3.42x, ADX 36.5 with +DI 10.6 under -DI 32.0. No closed 15m reclaim above the swing highs, so no clean long."
+        "candidate_or_rejection": "Rejected: 04:30Z closed 445.51 under the 446.11 swing high, volume 1.78x, ADX 37.4 with +DI 10.5 under -DI 30.3. No closed 15m reclaim above 446.11, so no clean long."
       },
       "short": {
-        "candidate_or_rejection": "Near miss, no entry: price stays below the lost 445.89 swing low (04:15Z close 445.32, high 445.49, never reaching the 445.89 retest level), so no failed retest has formed, and no validated target level below can be stated honestly apart from the 442.52 low printed by the loss bar itself. No chase. Short trigger stays a failed retest of 445.89 with a real target level formed first."
+        "candidate_or_rejection": "Near miss, no entry: price stays below the lost 445.89 swing low (04:30Z close 445.51, high 445.6, never reaching the 445.89 retest level), so no failed retest has formed, and no validated target level below can be stated honestly apart from the 442.52 low printed by the loss move itself. No chase. Short trigger stays a failed retest of 445.89 with a real target level formed first."
       },
       "candidate_or_rejection": "rejected, see long and short"
     }
   ],
-  "best_candidate": "The XRP structure-flip short, already alerted and filled under v2.13, is the only live plan: entry zone 0.7697 to 0.772, TP1 0.7618, TP2 0.7585, MARGINAL at the auto-adjusted stop; the 04:15Z bar held between 0.7649 and 0.7688, touching neither level. The BTC, ETH and BNB support losses remain near misses only (no proper failed retest and no validated target below). No new clean candidate this run.",
-  "decision": "No alert: no new clean or confirmed entry trigger this run. BTC dipped below its swing low intrabar again but closed above it, ETH only touched the edge of its retest zone intrabar with no validated target below, and BNB stayed below its lost level without reaching its retest level, so no failed retest formed and nothing is chased. Bookkeeping only: the filled XRP short was followed from its fill bar with neither its stop nor TP1 touched. No symbol met the material-move threshold for a news search this run (largest moves about 0.4 percent in an hour for HYPE and about 1.9 percent in 4 hours for ETH, both explained by the closed structure).",
+  "best_candidate": "The XRP structure-flip short, already alerted and filled under v2.13, is the only live plan: entry zone 0.7697 to 0.772, TP1 0.7618, TP2 0.7585, MARGINAL at the auto-adjusted stop; the 04:30Z bar held between 0.7669 and 0.7690, touching neither level. The BTC, ETH and BNB support losses remain near misses only (no proper failed retest and no validated target below). No new clean candidate this run.",
+  "decision": "No alert: no new clean or confirmed entry trigger this run. BTC and ETH held above their latest swing lows on the closed 15m, and BNB stayed below its lost level without reaching its retest level, so no failed retest formed and nothing is chased. Bookkeeping only: the filled XRP short was followed from its fill bar with neither its stop nor TP1 touched. No symbol met the material-move threshold for a news search this run.",
   "xrp_reentry": {
-    "state": "structure-flip short alerted ENTRY READY at 20:15 EST, declared filled at 0.7704 under v2.13, leads and stays open; 04:15Z bar range 0.7649 to 0.7688 touched neither TP1 0.7618 nor the stop",
+    "state": "structure-flip short alerted ENTRY READY at 20:15 EST, declared filled at 0.7704 under v2.13, leads and stays open; 04:30Z bar range 0.7669 to 0.7690 touched neither TP1 0.7618 nor the stop",
     "zones": "Reclaim 0.7697 to 0.7730 on a closed 15m above 0.7697 with BTC above 45560.1; gate acceptance retest 0.78 to 0.782 with BTC above 45947.7, stop 0.7759, TP1 0.7876, TP2 0.7947; deep reclaim above 0.7628, stop 0.7585; invalid on a closed 15m under 0.7585; shorts only on the named gate rejection or structure flip levels"
   },
   "open_candidates": [
@@ -861,10 +861,6 @@
   },
   "thought_log": [
     {
-      "ts_et": "2026-12-20 20:53 EST",
-      "summary": "no-alert"
-    },
-    {
       "ts_et": "2026-12-20 21:08 EST",
       "summary": "No new alert from this run: no symbol produced a new closed 15m confirmation for a fresh candidate. The XRP structure-flip short was already alerted ENTRY READY by the reentry hook at 20:15 EST and the one-alert rule bars a second alert; its 01:45Z bar closed 0.7704 inside the 0.7697 to 0.772 zone, the first in-zone close, and fill audit"
     },
@@ -907,6 +903,10 @@
     {
       "ts_et": "2026-12-20 23:38 EST",
       "summary": "No alert: no new clean or confirmed entry trigger this run. BTC dipped below its swing low intrabar again but closed above it, ETH only touched the edge of its retest zone intrabar with no validated target below, and BNB stayed below its lost level without reaching its retest level, so no failed retest formed and nothing is chased."
+    },
+    {
+      "ts_et": "2026-12-20 23:53 EST",
+      "summary": "No alert: no new clean or confirmed entry trigger this run. BTC and ETH held above their latest swing lows on the closed 15m, and BNB stayed below its lost level without reaching its retest level, so no failed retest formed and nothing is chased. Bookkeeping only: the filled XRP short was followed from its fill bar with neither its stop"
     }
   ]
 }
