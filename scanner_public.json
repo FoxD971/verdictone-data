@@ -21,9 +21,7 @@
       "short": {
         "candidate_or_rejection": "Rejected: 20:45Z closed 47038.1 up, above every governing support, so no loss close and no failed retest to short. A short needs a decisive closed 15m loss of the 45163.5 swing low followed by a failed retest, with structure flipped. No entry."
       },
-      "candidate_or_rejection": {
-        "candidate_or_rejection": "No new candidate and no second alert: last closed 15m 20:45Z closed 47038.1 (high 47088.9), follow-through of the 20:15Z squeeze breakout already surfaced once as NO ENTRY (btc-long-2026-12-22-2015-breakout, TP1 46648.8 already passed, TP2 47488.0 not touched, no closed 15m at or below its stop, stays open_unfilled). Price is extended above the finished entry zone; a fresh clean long needs a new episode after this one resolves or expires, with at least 1.2R to a real TP1 at a swing-based stop."
-      }
+      "candidate_or_rejection": "rejected, see long and short"
     },
     {
       "symbol": "ETH",
@@ -68,9 +66,7 @@
       "short": {
         "candidate_or_rejection": "Rejected: short plans need failed retests of 0.7697 to 0.7720 or 0.7760 to 0.7780 after a loss close, and price just held a long reclaim. While a filled long episode is live, an opposite short may be logged as a near-miss review record only under v2.7; no short trigger exists in any case. No entry."
       },
-      "candidate_or_rejection": {
-        "candidate_or_rejection": "Filled episode followed, no new candidate and no second alert: episode xrp-long-2026-12-22-1515-deep-reclaim was declared filled this run by fill_audit at 0.7648 on the 20:30Z in-zone close, held by the 20:45Z close 0.7686 (did not close below zone bottom 0.7628). On the hold bar neither TP1 0.7697 (high 0.7688) nor the initial stop 0.7405 was touched, so the filled episode stays open_filled and is followed to TP1, TP2, stop or 48h expiry. Live price 0.7727 is in the unclosed bar and counts for nothing yet. No add and no chase."
-      }
+      "candidate_or_rejection": "rejected, see long and short"
     },
     {
       "symbol": "DOGE",
@@ -261,44 +257,14 @@
       "state": "open_unfilled",
       "ts_et": "2026-12-22 15:08 EST",
       "alerted": true
-    },
-    {
-      "candidate_id": "xrp-long-2026-12-22-1515-deep-reclaim",
-      "symbol": "XRP",
-      "direction": "long",
-      "entry": [
-        0.7628,
-        0.7665
-      ],
-      "stop": 0.7405,
-      "tp1": 0.7697,
-      "tp2": 0.78,
-      "state": "open_filled",
-      "ts_et": "2026-12-22 15:30 EST",
-      "alerted": true
-    },
-    {
-      "candidate_id": "btc-long-2026-12-22-2015-breakout",
-      "symbol": "BTC",
-      "direction": "long",
-      "entry": [
-        45888.8,
-        46582.0
-      ],
-      "stop": 45163.5,
-      "tp1": 46648.8,
-      "tp2": 47488.0,
-      "state": "open_unfilled",
-      "ts_et": "2026-12-22 15:38 EST",
-      "alerted": true
     }
   ],
   "results": {
-    "closed": 39,
-    "wins": 9,
+    "closed": 41,
+    "wins": 10,
     "losses": 7,
-    "expired": 23,
-    "total_R": 2.024,
+    "expired": 24,
+    "total_R": 2.188,
     "records": [
       {
         "candidate_id": "xrp-long-2026-12-17-1415-gate-accepted",
@@ -1019,6 +985,43 @@
         "ts_et": "2026-12-22 15:53 EST",
         "alerted": true,
         "note": "Spent unfilled retirement (TP2 touch-based): the validated 20:30Z 15m bar traded high 59.8, at or above TP2 59.49, while the episode was never filled (creation surface was NO ENTRY). The move finished without us; the episode leaves the open book and counts under results.expired only, never a win, never a loss, never R. Bar evidence: 20:30Z open 59.11, high 59.8, low 58.78, close 59.49."
+      },
+      {
+        "candidate_id": "xrp-long-2026-12-22-1515-deep-reclaim",
+        "symbol": "XRP",
+        "direction": "long",
+        "entry": [
+          0.7628,
+          0.7665
+        ],
+        "stop": 0.7405,
+        "tp1": 0.7697,
+        "tp2": 0.78,
+        "outcome": "tp1",
+        "exit": 0.7697,
+        "R_gross": 0.202,
+        "R_after_costs": 0.164,
+        "ts_et": "2026-12-22 16:23 EST",
+        "alerted": true
+      },
+      {
+        "candidate_id": "btc-long-2026-12-22-2015-breakout",
+        "symbol": "BTC",
+        "direction": "long",
+        "entry": [
+          45888.8,
+          46582.0
+        ],
+        "stop": 45163.5,
+        "tp1": 46648.8,
+        "tp2": 47488.0,
+        "outcome": "expired_unfilled",
+        "exit": 47617.8,
+        "R_gross": null,
+        "R_after_costs": null,
+        "ts_et": "2026-12-22 16:23 EST",
+        "alerted": true,
+        "note": "Spent unfilled retirement (TP2 touch-based): validated 21:00Z closed 15m traded high 47572.0, at or above TP2 47488.0, while the episode was never filled (creation surface was NO ENTRY, fill_audit 16:23 EST: not_enter_now, 0 declarations). Bar evidence: 21:00Z open 47038.1, high 47572.0, low 46850.0, close 47448.7. The move finished without us; counts under results.expired only, never a win, never a loss, never R."
       }
     ]
   },
