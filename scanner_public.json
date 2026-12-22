@@ -1,125 +1,125 @@
 {
-  "generated_et": "2026-12-22 03:38 EST",
+  "generated_et": "2026-12-22 03:53 EST",
   "source": "OKX public perpetual swaps (proxy)",
-  "freshness": "validated: scan.py refreshed latest_scan.json this run; last closed 15m is 08:15Z for all 7 symbols, bars exchange-confirmed closed, contiguous and OHLC-sane in the raw series",
+  "freshness": "validated: scan.py refreshed latest_scan.json this run at 08:53Z; last closed 15m is 08:30Z for all 7 symbols, bars exchange-confirmed closed, contiguous and OHLC-sane in the raw series",
   "regime": {
-    "btc": "BTC 45516.2 live, last closed 15m 08:15Z closed 45246.5 (open 44885.1, high 45319.1, low 44885.1) on volume 2.32x, ADX 27.3 with +DI 26.3 ahead of -DI 23.3, up 1.35% in the last hour and down 0.96% in 24h. BTC broke and closed above the watched 44989.1 swing high, but price is already 0.417R past the confirmation close and TP1 at 45888.8 pays only 0.91R after costs at the 44600.0 stop.",
-    "eth": "ETH 1466.31 live, last closed 15m 08:15Z closed 1461.46 (high 1463.3, low 1449.58) on volume 1.78x, ADX 37.6 with -DI 31.2 still leading +DI 19.0, up 0.86% in the last hour and down 3.77% in 24h. ETH bounced off 1444.0 but stays below the 1467.37 near swing high, so its higher structure still points down.",
-    "read": "A real BTC bounce bar, not yet a clean trade: BTC closed above 44989.1 with volume and +DI support, but the move already ran 0.417R past the entry and TP1 pays only 0.91R after costs, so the confirmed trigger surfaces once as marginal with no chase. ETH and the alts bounced with BTC but kept -DI leading and stayed under their near swing highs. News check was triggered by BTC up 1.35% in an hour: no single catalyst found (CoinDesk, Dec 22 00:21 EST, BTC stalling near 45500 with ETF outflows and PCE ahead), so the bounce reads as range price action, not a headline move."
+    "btc": "BTC 45519.4 live, last closed 15m 08:30Z closed 45482.7 (open 45246.5, high 45599.5, low 45213.6) on volume 3.17x, ADX 26.9 with +DI 32.0 ahead of -DI 20.4, up 1.38% in the last hour and down 0.96% in 24h. BTC holds above the 44989.1 breakout level, but the only confirmed episode was already surfaced as no-chase at 03:38 EST and TP1 45888.8 is now close overhead.",
+    "eth": "ETH 1472.55 live, last closed 15m 08:30Z closed 1467.79 (high 1468.63, low 1458.52) on volume 2.27x, ADX 35.8 with -DI 28.7 still leading +DI 21.8, up 1.46% in the last hour and down 3.36% in 24h. ETH bounced off 1444.0 and edged over the 1467.37 near high, but DI still points down and the governing high is 1514.99.",
+    "read": "BTC holds its bounce above 44989.1 with strong volume, but the trade was already priced and surfaced once as no-chase; nothing new is clean. ETH and the alts bounced with BTC yet kept -DI leading or stayed under governing swing highs. No material unexplained move beyond the BTC bounce already checked last run, so no new news search this run."
   },
   "symbols": [
     {
       "symbol": "BTC",
-      "price": 45516.2,
+      "price": 45519.4,
       "state": "flat",
       "levels": {
-        "last_closed_15m": "12-22 08:15Z"
+        "last_closed_15m": "12-22 08:30Z"
       },
       "long": {
-        "candidate_or_rejection": "Confirmed trigger, marginal, no chase: 08:15Z closed 45246.5 above the watched 44989.1 swing high on volume 2.32x, ADX 27.3 with +DI 26.3 leading. Gates fail tp1_reward (0.91R after costs to TP1 45888.8 at stop 44600.0) and chase (price 45516.2 is 0.417R past the confirmation close). Surfaced once as NO ENTRY, DO NOT CHASE in candidate btc-long-2026-12-22-0315-breakout. A clean long needs a held retest of 44989.1 to 45246.5 that restores at least 1.2R to TP1, or a close above 45888.8 with a nearer invalidation."
+        "candidate_or_rejection": "No new entry: the 08:30Z bar closed 45482.7, holding above the 44989.1 breakout level on volume 3.17x with ADX 26.9 and +DI 32.0 leading, but this is the same breakout episode already surfaced once at 03:38 EST as NO ENTRY (candidate btc-long-2026-12-22-0315-breakout, TP1 only 0.91R after costs, price already past the zone). Under the one-alert rule no second surface is owed, and chasing here toward TP1 45888.8 pays even less. A clean long still needs a held retest of 44989.1 to 45246.5 restoring at least 1.2R, or a close above 45888.8 with a nearer invalidation."
       },
       "short": {
-        "candidate_or_rejection": "Rejected: 08:15Z closed 45246.5, up on the bar and above the 44609.0 and 44786.2 swing lows, so there is no loss close to short and no failed retest of a broken level. The short trigger remains a closed 15m loss of 44609.0 followed by a failed retest."
+        "candidate_or_rejection": "Rejected: 08:30Z closed 45482.7, up on the bar and well above the 44609.0 and 44803.1 swing lows, so there is no loss close to short and no failed retest of a broken level. The short trigger remains a closed 15m loss of 44609.0 followed by a failed retest."
       },
       "candidate_or_rejection": {
-        "candidate_or_rejection": "Confirmed trigger, marginal, no chase: 08:15Z closed 45246.5 above the watched 44989.1 swing high on volume 2.32x, ADX 27.3 with +DI 26.3 leading. Gates fail tp1_reward (0.91R after costs to TP1 45888.8 at stop 44600.0) and chase (price 45516.2 is 0.417R past the confirmation close). Surfaced once as NO ENTRY, DO NOT CHASE in candidate btc-long-2026-12-22-0315-breakout. A clean long needs a held retest of 44989.1 to 45246.5 that restores at least 1.2R to TP1, or a close above 45888.8 with a nearer invalidation."
+        "candidate_or_rejection": "No new entry: the 08:30Z bar closed 45482.7, holding above the 44989.1 breakout level on volume 3.17x with ADX 26.9 and +DI 32.0 leading, but this is the same breakout episode already surfaced once at 03:38 EST as NO ENTRY (candidate btc-long-2026-12-22-0315-breakout, TP1 only 0.91R after costs, price already past the zone). Under the one-alert rule no second surface is owed, and chasing here toward TP1 45888.8 pays even less. A clean long still needs a held retest of 44989.1 to 45246.5 restoring at least 1.2R, or a close above 45888.8 with a nearer invalidation."
       }
     },
     {
       "symbol": "ETH",
-      "price": 1466.31,
+      "price": 1472.55,
       "state": "flat",
       "levels": {
-        "last_closed_15m": "12-22 08:15Z"
+        "last_closed_15m": "12-22 08:30Z"
       },
       "long": {
-        "candidate_or_rejection": "Rejected: 08:15Z closed 1461.46, above the broken 1453.17 level but below the 1467.37 near swing high and the 1514.99 governing swing high, volume 1.78x passes but ADX 37.6 has -DI 31.2 leading +DI 19.0 and 1H ADX also -DI leading. No close above 1467.37, no clean long."
+        "candidate_or_rejection": "Rejected: 08:30Z closed 1467.79, just above the 1467.37 near swing high on volume 2.27x, but ADX 35.8 still has -DI 28.7 leading +DI 21.8 and the 1H ADX also has -DI leading, and the governing swing high is 1514.99. A one-bar close a fraction above a minor high with DI against the trade is not a clean long; a clean long needs a held close above 1467.37 with +DI leading, or a close above 1514.99."
       },
       "short": {
-        "candidate_or_rejection": "Rejected: 08:15Z closed up at 1461.46, so there is no loss close and no failed retest on a closed bar. A short needs a closed 15m loss of 1444.0 followed by a failed retest with room below."
+        "candidate_or_rejection": "Rejected: 08:30Z closed up at 1467.79, so there is no loss close and no failed retest on a closed bar. A short needs a closed 15m loss of 1444.0 followed by a failed retest with room below."
       },
       "candidate_or_rejection": "rejected, see long and short"
     },
     {
       "symbol": "SOL",
-      "price": 57.37,
+      "price": 57.52,
       "state": "flat",
       "levels": {
-        "last_closed_15m": "12-22 08:15Z"
+        "last_closed_15m": "12-22 08:30Z"
       },
       "long": {
-        "candidate_or_rejection": "Rejected: 08:15Z closed 57.16, just above the 57.04 near high but below the 58.23 governing swing high, volume 0.79x fails, ADX 29.1 with -DI 25.4 leading +DI 19.7. No supported reclaim, no clean long."
+        "candidate_or_rejection": "Rejected: 08:30Z closed 57.34, above the 57.04 near high but below the 58.23 to 58.31 governing swing highs, volume 2.17x passes but ADX 27.0 has -DI 23.5 edging +DI 23.3. No supported reclaim of a governing level, no clean long."
       },
       "short": {
-        "candidate_or_rejection": "Rejected: 08:15Z closed 57.16 above the 56.44 swing low, so there is no loss close and no failed retest of a broken level. No entry."
+        "candidate_or_rejection": "Rejected: 08:30Z closed 57.34 above the 56.44 swing low, so there is no loss close and no failed retest of a broken level. No entry."
       },
       "candidate_or_rejection": "rejected, see long and short"
     },
     {
       "symbol": "XRP",
-      "price": 0.7472,
+      "price": 0.7474,
       "state": "flat",
       "levels": {
-        "last_closed_15m": "12-22 08:15Z"
+        "last_closed_15m": "12-22 08:30Z"
       },
       "long": {
-        "candidate_or_rejection": "Rejected: 08:15Z closed 0.7448, below the 0.7585 invalidation level and below the 0.7628 deep reclaim level, volume 1.26x passes but ADX 30.3 has -DI 26.5 leading +DI 22.7. All long reentry zones stay off until a closed 15m reclaim above 0.7628 with BTC stabilising."
+        "candidate_or_rejection": "Rejected: 08:30Z closed 0.7464, below the 0.7585 invalidation level and below the 0.7628 deep reclaim level, volume 1.56x, ADX 28.6 with +DI 27.3 leading on this bounce bar but price still under every reentry level. All long reentry zones stay off until a closed 15m reclaim above 0.7628 with BTC stabilising."
       },
       "short": {
-        "candidate_or_rejection": "Rejected: short plans need failed retests of 0.7697 to 0.7720 or 0.7760 to 0.7780, far above price 0.7472. Shorting here chases a down move at the lows near the 0.7366 swing low. No short."
+        "candidate_or_rejection": "Rejected: short plans need failed retests of 0.7697 to 0.7720 or 0.7760 to 0.7780, far above price 0.7474. Shorting here chases a down move near the 0.7366 swing low. No short."
       },
       "candidate_or_rejection": "rejected, see long and short"
     },
     {
       "symbol": "DOGE",
-      "price": 0.04756,
+      "price": 0.04761,
       "state": "flat",
       "levels": {
-        "last_closed_15m": "12-22 08:15Z"
+        "last_closed_15m": "12-22 08:30Z"
       },
       "long": {
-        "candidate_or_rejection": "Rejected: 08:15Z closed 0.04737, above the 0.04715 level but below the 0.04823 governing swing high, volume 2.32x passes but the close is mid-range under the governing high with 1H ADX -DI 34.3 leading. No close above 0.04823, no clean long."
+        "candidate_or_rejection": "Rejected: 08:30Z closed 0.04750, above the 0.04717 near high but below the 0.04823 governing swing high, volume 1.88x and ADX 27.1 with +DI 28.5 leading pass, but there is no close above the governing 0.04823 level, so this is mid-range, not a clean long."
       },
       "short": {
-        "candidate_or_rejection": "Watch, not clean: 08:15Z closed up at 0.04737 above the 0.04664 swing low, so there is no loss close and no failed retest. No entry."
+        "candidate_or_rejection": "Rejected: 08:30Z closed up at 0.04750 above the 0.04664 swing low, so there is no loss close and no failed retest. No entry."
       },
       "candidate_or_rejection": "rejected, see long and short"
     },
     {
       "symbol": "HYPE",
-      "price": 64.55,
+      "price": 64.535,
       "state": "flat",
       "levels": {
-        "last_closed_15m": "12-22 08:15Z"
+        "last_closed_15m": "12-22 08:30Z"
       },
       "long": {
-        "candidate_or_rejection": "Rejected: 08:15Z closed 64.235, just above the 64.197 broken level but below the 65.552 governing swing high, volume 1.38x passes but ADX 32.1 has -DI 25.4 leading +DI 17.6. A two-cent reclaim of a minor level is not a clean long."
+        "candidate_or_rejection": "Rejected: 08:30Z closed 64.477, above the 64.197 minor level but below the 65.399 to 65.552 governing swing highs, volume 2.30x passes but ADX 29.8 has -DI 23.1 edging +DI 22.7. No clean long without a close above 65.552 with DI support."
       },
       "short": {
-        "candidate_or_rejection": "Watch, not clean: 08:15Z closed up at 64.235 above the 63.38 swing low, so there is no loss close and no failed retest of a broken level. No entry, no chase toward support."
+        "candidate_or_rejection": "Rejected: 08:30Z closed up at 64.477 above the 63.38 swing low, so there is no loss close and no failed retest of a broken level. No entry, no chase toward support."
       },
       "candidate_or_rejection": "rejected, see long and short"
     },
     {
       "symbol": "BNB",
-      "price": 442.9,
+      "price": 443.63,
       "state": "flat",
       "levels": {
-        "last_closed_15m": "12-22 08:15Z"
+        "last_closed_15m": "12-22 08:30Z"
       },
       "long": {
-        "candidate_or_rejection": "Rejected as clean: 08:15Z closed 441.1 back above the 439.21 to 439.41 retest area on volume 0.66x, ADX 26.6 with +DI 24.0 barely leading -DI 23.7, and price 442.9 live is already toward the 446.84 to 447.56 levels with the governing swing high at 447.56, so reward from here is thin and the reclaim is one thin bar. No clean long; a clean long needs a held retest of 439.41 that holds on a second closed bar with volume support."
+        "candidate_or_rejection": "Rejected as clean: 08:30Z closed 442.7, holding above the 439.21 to 439.41 retest area on volume 2.56x with ADX 25.9 and +DI 29.7 leading, but price 443.63 live is already toward the 446.84 to 447.56 resistance with the governing swing high at 447.56, so reward to that level is thin against a stop below 435.86. No clean long; a clean long needs a held retest of 439.41 with room restored, or a close above 447.56."
       },
       "short": {
-        "candidate_or_rejection": "Rejected: the 08:15Z close back above 439.21 kills the pending short retest plan; shorts enter only on a failed retest, and price closed above the level instead. No short."
+        "candidate_or_rejection": "Rejected: price closed and held above 439.21, so the pending short retest plan stays dead; shorts enter only on a failed retest, and price closed above the level instead. No short."
       },
       "candidate_or_rejection": "rejected, see long and short"
     }
   ],
-  "best_candidate": "BTC long breakout btc-long-2026-12-22-0315-breakout, MARGINAL and no chase: confirmed on the 08:15Z close above 44989.1, gates fail tp1_reward (0.91R after costs) and chase (0.417R past entry). Surfaced once this run as NO ENTRY, DO NOT CHASE.",
-  "decision": "Alert, marginal no-chase only: BTC confirmed a closed 15m breakout above 44989.1 on volume 2.32x with +DI leading, and D was never told, so the trigger surfaces once under the missed-trigger rule. It is not clean and not an entry: TP1 pays 0.91R after costs and price already ran 0.417R past the confirmation close, so do not chase. Nothing else confirmed: ETH, SOL, XRP, DOGE, HYPE and BNB all stayed under their near swing highs with -DI leading or thin volume.",
+  "best_candidate": "None clean. The BTC breakout episode (btc-long-2026-12-22-0315-breakout) was already surfaced once as marginal NO ENTRY at 03:38 EST and stays open_unfilled with alert_action no_entry; it cannot fill and no second alert is owed. ETH is the closest watch: a held close above 1467.37 with +DI leading would change it.",
+  "decision": "No alert: no clean candidate and no entry owed. BTC holds above 44989.1 but its confirmed breakout was already surfaced once as marginal no-chase, ETH edged over a minor high with -DI still leading, and SOL, XRP, DOGE, HYPE and BNB all stayed under governing levels or lacked DI support. The open BTC no-entry episode is followed, not resolved: no TP2 touch and no closed 15m through its stop.",
   "xrp_reentry": {
-    "state": "invalid near term: XRP closed 0.7448 at 08:15Z, below the 0.7585 invalidation level. All long reentry zones are off until fresh structure forms; the short plans need failed retests of 0.7697 to 0.7720 or 0.7760 to 0.7780, far above price, so no chase down here."
+    "state": "invalid near term: XRP closed 0.7464 at 08:30Z, below the 0.7585 invalidation level. All long reentry zones are off until fresh structure forms; the short plans need failed retests of 0.7697 to 0.7720 or 0.7760 to 0.7780, far above price, so no chase down here."
   },
   "open_candidates": [
     {
@@ -951,10 +951,6 @@
   },
   "thought_log": [
     {
-      "ts_et": "2026-12-22 00:53 EST",
-      "summary": "No alert: no clean candidate and no entry owed. BTC closed below 44932.1 on the 05:30Z bar, completing the support loss the prior bar had not confirmed, but a short entry needs a failed retest of 44932.1 and live price sits below it, so entering would chase the confirmation candles. The same retest is missing on ETH, SOL, XRP, HYPE and"
-    },
-    {
       "ts_et": "2026-12-22 01:08 EST",
       "summary": "No alert: no clean candidate and no entry owed. BTC closed below 44932.1 on the 05:45Z bar, completing its support loss, but a short entry needs a failed retest of 44932.1 and live price sits well below it, so entering would chase the confirmation candles. The same retest is missing on ETH, SOL, DOGE, HYPE and BNB, XRP shorts need"
     },
@@ -997,6 +993,10 @@
     {
       "ts_et": "2026-12-22 03:38 EST",
       "summary": "Alert, marginal no-chase only: BTC confirmed a closed 15m breakout above 44989.1 on volume 2.32x with +DI leading, and D was never told, so the trigger surfaces once under the missed-trigger rule. It is not clean and not an entry: TP1 pays 0.91R after costs and price already ran 0.417R past the confirmation close, so do not chase."
+    },
+    {
+      "ts_et": "2026-12-22 03:53 EST",
+      "summary": "No alert: no clean candidate and no entry owed. BTC holds above 44989.1 but its confirmed breakout was already surfaced once as marginal no-chase, ETH edged over a minor high with -DI still leading, and SOL, XRP, DOGE, HYPE and BNB all stayed under governing levels or lacked DI support. The open BTC no-entry episode is followed, not"
     }
   ]
 }
