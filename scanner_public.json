@@ -1,124 +1,91 @@
 {
-  "generated_et": "2026-12-22 18:23 EST",
+  "generated_et": "2026-12-22 18:38 EST",
   "source": "OKX public perpetual swaps (proxy)",
-  "freshness": "validated: scan.py refreshed latest_scan.json this run at 23:23Z; last closed 15m is 23:00Z for all 7 symbols, exchange-confirmed closed, contiguous and OHLC-sane in the raw series produced by scan.py",
-  "regime": {
-    "btc": "BTC 48353.7 live, last closed 15m 23:00Z closed 48491.2 on volume 0.95x, ADX 50.1 with +DI 40.7 ahead of -DI 7.0, down 1.78% in the last hour and up 7.21% in 24h.",
-    "eth": "ETH 1557.87 live, last closed 15m 23:00Z closed 1559.61 on volume 1.14x, ADX 49.0 with +DI 37.1 ahead of -DI 8.2, down 1.34% in the last hour and up 4.95% in 24h. ETH agrees with BTC up on structure, both pulling back on the hour.",
-    "read": "The broad squeeze stays extended and is pulling back on the hour without flipping structure: 23:00Z closes soften across all 7 symbols but +DI still leads everywhere, with no held retest at a governing level, no closed 15m support loss for a short, and nothing paying 1.2R to a real TP1 from a swing-based stop, so no candidate is clean and no entry alert is owed. No news search: the hourly pullback is inside the squeeze already checked earlier today and no symbol shows a new unexplained material move this run."
-  },
+  "freshness": "validated: scan.py refreshed latest_scan.json at 23:38Z; last closed 15m 23:15Z for all 7 symbols",
+  "regime": "BTC and ETH structure still up on closed 15m/1H with +DI leading, but price is pulling back on the hour after an extended squeeze (BTC +6.72% 24h, spike 49577.9 at 22:15Z); no flip, no held retest, no clean entry.",
   "symbols": [
     {
       "symbol": "BTC",
-      "price": 48353.7,
+      "price": 48130.1,
       "state": "flat",
       "levels": {
-        "last_closed_15m": "12-22 23:00Z"
+        "last_closed_15m": "12-22 23:15Z"
       },
-      "long": {
-        "candidate_or_rejection": "Long rejected: 23:00Z closed 48491.2, pulling back from the 49577.9 spike high, still up 7.21% in 24h and extended. No held retest at a governing level and no fresh setup paying at least 1.2R to a real TP1 from a swing-based stop. No chase."
-      },
-      "short": {
-        "candidate_or_rejection": "Short rejected: price holds well above support with +DI 40.7 vs -DI 7.0 on closed 15m, no closed 15m support loss and no failed retest. A short needs a closed 15m loss of a real support level with ETH agreeing down, then a failed retest."
-      },
+      "long": "Rejected: extended after the squeeze, last closed 15m is a pullback bar with no held retest at a governing level and no setup paying 1.2R to a real TP1 from a swing stop. No chase.",
+      "short": "Rejected: +DI still leads on closed 15m, no closed 15m support loss and no failed retest, BTC/ETH have not flipped down on a closed 15m. Short needs a support-loss close with BTC/ETH agreeing down, then a failed retest.",
       "candidate_or_rejection": "rejected, see long and short"
     },
     {
       "symbol": "ETH",
-      "price": 1557.87,
+      "price": 1548.72,
       "state": "flat",
       "levels": {
-        "last_closed_15m": "12-22 23:00Z"
+        "last_closed_15m": "12-22 23:15Z"
       },
-      "long": {
-        "candidate_or_rejection": "Long rejected: 23:00Z closed 1559.61, down on the hour but still up 4.95% in 24h near highs. No held retest at a governing level and no setup paying at least 1.2R to a real TP1 from a swing-based stop. No chase."
-      },
-      "short": {
-        "candidate_or_rejection": "Short rejected: +DI 37.1 vs -DI 8.2 on closed 15m, no closed 15m support loss and BTC has not flipped down on a closed 15m. A short needs a support-loss close with BTC agreeing down, then a failed retest."
-      },
+      "long": "Rejected: extended after the squeeze, last closed 15m is a pullback bar with no held retest at a governing level and no setup paying 1.2R to a real TP1 from a swing stop. No chase.",
+      "short": "Rejected: +DI still leads on closed 15m, no closed 15m support loss and no failed retest, BTC/ETH have not flipped down on a closed 15m. Short needs a support-loss close with BTC/ETH agreeing down, then a failed retest.",
       "candidate_or_rejection": "rejected, see long and short"
     },
     {
       "symbol": "SOL",
-      "price": 61.05,
+      "price": 60.68,
       "state": "flat",
       "levels": {
-        "last_closed_15m": "12-22 23:00Z"
+        "last_closed_15m": "12-22 23:15Z"
       },
-      "long": {
-        "candidate_or_rejection": "Long rejected: 23:00Z closed 61.11 after a 62.47 high, up 5.33% in 24h and extended. No held retest at a governing level, no clean 1.2R setup. No chase."
-      },
-      "short": {
-        "candidate_or_rejection": "Short rejected: +DI 36.7 vs -DI 11.3, no closed 15m support loss. A short needs a support-loss close with BTC and ETH agreeing down, then a failed retest."
-      },
+      "long": "Rejected: extended after the squeeze, last closed 15m is a pullback bar with no held retest at a governing level and no setup paying 1.2R to a real TP1 from a swing stop. No chase.",
+      "short": "Rejected: +DI still leads on closed 15m, no closed 15m support loss and no failed retest, BTC/ETH have not flipped down on a closed 15m. Short needs a support-loss close with BTC/ETH agreeing down, then a failed retest.",
       "candidate_or_rejection": "rejected, see long and short"
     },
     {
       "symbol": "XRP",
-      "price": 0.7831,
+      "price": 0.7807,
       "state": "flat",
       "levels": {
-        "last_closed_15m": "12-22 23:00Z"
+        "last_closed_15m": "12-22 23:15Z"
       },
-      "long": {
-        "candidate_or_rejection": "Long rejected: 23:00Z closed 0.7837, above the 0.7800 to 0.7820 gate zone and near TP1 0.7876, up 3.87% in 24h. No held retest of 0.7800 to 0.7820 this bar, and chasing above the zone is banned. No chase."
-      },
-      "short": {
-        "candidate_or_rejection": "Short rejected: price holds above 0.7800 gate support with +DI 38.1 vs -DI 10.6, no closed 15m loss of 0.7751 or 0.7697. A short needs a closed 15m loss of 0.7751 with BTC or ETH agreeing down, then a failed retest at 0.7760 to 0.7780."
-      },
+      "long": "Rejected: extended after the squeeze, last closed 15m is a pullback bar with no held retest at a governing level and no setup paying 1.2R to a real TP1 from a swing stop. No chase.",
+      "short": "Rejected: +DI still leads on closed 15m, no closed 15m support loss and no failed retest, BTC/ETH have not flipped down on a closed 15m. Short needs a support-loss close with BTC/ETH agreeing down, then a failed retest.",
       "candidate_or_rejection": "rejected, see long and short"
     },
     {
       "symbol": "DOGE",
-      "price": 0.05127,
+      "price": 0.05097,
       "state": "flat",
       "levels": {
-        "last_closed_15m": "12-22 23:00Z"
+        "last_closed_15m": "12-22 23:15Z"
       },
-      "long": {
-        "candidate_or_rejection": "Long rejected: 23:00Z closed 0.0514, up 7.44% in 24h and extended after the squeeze. No held retest at a governing level, no clean 1.2R setup. No chase."
-      },
-      "short": {
-        "candidate_or_rejection": "Short rejected: +DI 38.6 vs -DI 10.2, no closed 15m support loss. A short needs a support-loss close with BTC agreeing down, then a failed retest."
-      },
+      "long": "Rejected: extended after the squeeze, last closed 15m is a pullback bar with no held retest at a governing level and no setup paying 1.2R to a real TP1 from a swing stop. No chase.",
+      "short": "Rejected: +DI still leads on closed 15m, no closed 15m support loss and no failed retest, BTC/ETH have not flipped down on a closed 15m. Short needs a support-loss close with BTC/ETH agreeing down, then a failed retest.",
       "candidate_or_rejection": "rejected, see long and short"
     },
     {
       "symbol": "HYPE",
-      "price": 68.991,
+      "price": 68.665,
       "state": "flat",
       "levels": {
-        "last_closed_15m": "12-22 23:00Z"
+        "last_closed_15m": "12-22 23:15Z"
       },
-      "long": {
-        "candidate_or_rejection": "Long rejected: 23:00Z closed 68.781, holding near the 69.852 high, up 5.65% in 24h. No held retest at a governing level, no clean 1.2R setup. No chase."
-      },
-      "short": {
-        "candidate_or_rejection": "Short rejected: +DI 32.2 vs -DI 12.9, no closed 15m support loss. A short needs a support-loss close with BTC agreeing down, then a failed retest."
-      },
+      "long": "Rejected: extended after the squeeze, last closed 15m is a pullback bar with no held retest at a governing level and no setup paying 1.2R to a real TP1 from a swing stop. No chase.",
+      "short": "Rejected: +DI still leads on closed 15m, no closed 15m support loss and no failed retest, BTC/ETH have not flipped down on a closed 15m. Short needs a support-loss close with BTC/ETH agreeing down, then a failed retest.",
       "candidate_or_rejection": "rejected, see long and short"
     },
     {
       "symbol": "BNB",
-      "price": 462.52,
+      "price": 461.36,
       "state": "flat",
       "levels": {
-        "last_closed_15m": "12-22 23:00Z"
+        "last_closed_15m": "12-22 23:15Z"
       },
-      "long": {
-        "candidate_or_rejection": "Long rejected: 23:00Z closed 463.59, pulling back from 472.05, up 4.79% in 24h. No held retest at a governing level, no clean 1.2R setup. No chase."
-      },
-      "short": {
-        "candidate_or_rejection": "Short rejected: +DI 39.3 vs -DI 8.9, no closed 15m support loss. A short needs a support-loss close with BTC agreeing down, then a failed retest."
-      },
+      "long": "Rejected: extended after the squeeze, last closed 15m is a pullback bar with no held retest at a governing level and no setup paying 1.2R to a real TP1 from a swing stop. No chase.",
+      "short": "Rejected: +DI still leads on closed 15m, no closed 15m support loss and no failed retest, BTC/ETH have not flipped down on a closed 15m. Short needs a support-loss close with BTC/ETH agreeing down, then a failed retest.",
       "candidate_or_rejection": "rejected, see long and short"
     }
   ],
   "best_candidate": null,
-  "decision": "No alert: all 7 symbols pull back on the hour inside an extended broad squeeze, still holding highs on the 23:00Z closes. No held retest, no clean candidate, no confirmed entry trigger owed, and no open live episode to resolve. XRP sits just above its gate zone near TP1 area, do not chase. Quiet run, logged in full.",
+  "decision": "no-alert: no confirmed trigger and nothing clean. All 7 symbols extended and pulling back on the last closed 15m (23:15Z closes below prior bar), +DI still leading everywhere so shorts have no support-loss confirmation, and longs have no held retest at a governing level paying 1.2R. XRP closed 0.7805 inside the gate zone area but that bar is a pullback close, not a held retest confirmation, and TP1 0.7876 pays under 1.2R from a swing stop. No news search: hourly pullback is inside the squeeze already checked earlier today, no new unexplained material move.",
   "xrp_reentry": {
-    "state": "above_gate_zone_no_chase",
-    "zones": "Reclaim 0.7697-0.7730, gate acceptance held retest 0.7800-0.7820, deep 0.7628 reclaim, short gate rejection and structure flip levels unchanged from prompt; XRP closed 0.7837 on 23:00Z, above the gate zone and near TP1 0.7876, no held retest this bar, do not chase."
+    "state": "price 0.7807 near gate zone 0.7800-0.7820 after closing 0.7805 on 23:15Z; no held retest confirmation this run, no chase, zones unchanged"
   },
   "open_candidates": [
     {
@@ -1084,10 +1051,6 @@
       "summary": "Alert, NO ENTRY only: BTC closed 15m through 45888.8 on 6.73x volume, a confirmed trigger owed under v2.1, but gates.py fails TP1 reward (0.01R after costs to 46648.8) at the auto-adjusted stop, so it is surfaced once as NO ENTRY, DO NOT CHASE, never as an entry. BNB closed through 447.56 with the best reward of the breakouts (0.36R"
     },
     {
-      "ts_et": "2026-12-22 15:38 EST",
-      "summary": "Alert, NO ENTRY only: BTC closed 15m through 45888.8 on 6.73x volume, a confirmed trigger owed under v2.1, but gates.py fails TP1 reward (0.01R after costs to 46648.8) at the auto-adjusted stop, so it is surfaced once as NO ENTRY, DO NOT CHASE, never as an entry. BNB closed through 447.56 with the best reward of the breakouts (0.36R"
-    },
-    {
       "ts_et": "2026-12-22 15:53 EST",
       "summary": "No alert: no clean candidate and no new confirmed trigger owed. The 20:30Z bar is follow-through of the 20:15Z squeeze episode already surfaced once as NO ENTRY, so the one-alert rule bars a second alert. The SOL no-entry episode retired spent unfilled at its TP2; the BTC and DOGE no-entry episodes passed or held past TP1 unfilled and"
     },
@@ -1126,6 +1089,10 @@
     {
       "ts_et": "2026-12-22 18:23 EST",
       "summary": "No alert: all 7 symbols pull back on the hour inside an extended broad squeeze, still holding highs on the 23:00Z closes. No held retest, no clean candidate, no confirmed entry trigger owed, and no open live episode to resolve. XRP sits just above its gate zone near TP1 area, do not chase. Quiet run, logged in full."
+    },
+    {
+      "ts_et": "2026-12-22 18:38 EST",
+      "summary": "no-alert: no confirmed trigger and nothing clean. All 7 symbols extended and pulling back on the last closed 15m (23:15Z closes below prior bar), +DI still leading everywhere so shorts have no support-loss confirmation, and longs have no held retest at a governing level paying 1.2R. XRP closed 0.7805 inside the gate zone area but that"
     }
   ]
 }
