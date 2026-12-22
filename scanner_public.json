@@ -1,129 +1,129 @@
 {
-  "generated_et": "2026-12-22 15:53 EST",
+  "generated_et": "2026-12-22 16:08 EST",
   "source": "OKX public perpetual swaps (proxy)",
-  "freshness": "validated: scan.py refreshed latest_scan.json this run; last closed 15m is 20:30Z for all 7 symbols, exchange-confirmed closed, contiguous and OHLC-sane in the raw series produced by scan.py",
+  "freshness": "validated: scan.py refreshed latest_scan.json this run; last closed 15m is 20:45Z for all 7 symbols, exchange-confirmed closed, contiguous and OHLC-sane in the raw series produced by scan.py",
   "regime": {
-    "btc": "BTC 46981.1 live, last closed 15m 20:30Z closed 46735.0 (open 46582.0, high 46883.3, low 46282.7) on volume 5.11x, ADX 20.1 with +DI 46.4 ahead of -DI 9.2, up 3.32% in the last hour and up 4.89% in 24h. The squeeze that broke 45888.8 at 20:15Z followed through and passed the 46648.8 overhead level.",
-    "eth": "ETH 1521.88 live, last closed 15m 20:30Z closed 1517.66 (high 1526.14, low 1497.43) on volume 5.72x, ADX 23.2 with +DI 48.4 ahead of -DI 8.8 on 15m, up 2.40% in the last hour and up 2.99% in 24h. ETH agrees with BTC up.",
-    "read": "The 20:15Z squeeze followed through on the 20:30Z bar across all 7 symbols, but it is the same episode already surfaced once as NO ENTRY: every breakout still fails the TP1 reward gate at a swing-based stop, so nothing new is clean and no second alert is owed. SOL's no-entry plan finished unfilled at its TP2 and retires; BTC's no-entry plan passed TP1 unfilled and stays open; the XRP entry-ready plan got its in-zone close and now awaits its hold bar for a v2.14 fill declaration. No fresh news check this run: the material move is the same squeeze already checked at 15:38 EST and read as short covering, not proven fresh demand."
+    "btc": "BTC 47335.6 live, last closed 15m 20:45Z closed 47038.1 (open 46735.0, high 47088.9, low 46520.0) on volume 3.97x, ADX 23.6 with +DI 45.0 ahead of -DI 8.0, up 4.01% in the last hour and up 5.93% in 24h.",
+    "eth": "ETH 1531.2 live, last closed 15m 20:45Z closed 1524.78 (high 1525.36, low 1509.48) on volume 2.84x, ADX 26.5 with +DI 43.3 ahead of -DI 7.9 on 15m, up 3.36% in the last hour and up 4.14% in 24h. ETH agrees with BTC up.",
+    "read": "The squeeze followed through again on the 20:45Z bar across all 7 symbols, still the same episode already surfaced once. The one material bookkeeping change is the XRP entry-ready episode declaring filled on its held in-zone close under v2.14; it now runs as a filled episode to TP1, TP2, stop or expiry. Everything else is extended continuation with no fresh governing-level break paying 1.2R, so nothing new is clean and no alert is owed. No fresh news check: the move is the same squeeze already checked earlier today."
   },
   "symbols": [
     {
       "symbol": "BTC",
-      "price": 46981.1,
+      "price": 47335.6,
       "state": "flat",
       "levels": {
-        "last_closed_15m": "12-22 20:30Z"
+        "last_closed_15m": "12-22 20:45Z"
       },
       "long": {
-        "candidate_or_rejection": "No new candidate and no second alert: last closed 15m 20:30Z closed 46735.0, follow-through of the 20:15Z squeeze breakout already surfaced once as NO ENTRY (btc-long-2026-12-22-2015-breakout, zone 45888.8 to 46582.0, TP1 46648.8, TP2 47488.0). That bar passed TP1 46648.8 (high 46883.3) while unfilled; passing TP1 does not retire an unfilled episode, TP2 47488.0 was not touched and no closed 15m closed at or below its stop, so it stays open_unfilled and is followed only. A fresh clean long needs a new episode after this one resolves or expires, with at least 1.2R to a real TP1 at a swing-based stop."
+        "candidate_or_rejection": "No new candidate and no second alert: last closed 15m 20:45Z closed 47038.1 (high 47088.9), follow-through of the 20:15Z squeeze breakout already surfaced once as NO ENTRY (btc-long-2026-12-22-2015-breakout, TP1 46648.8 already passed, TP2 47488.0 not touched, no closed 15m at or below its stop, stays open_unfilled). Price is extended above the finished entry zone; a fresh clean long needs a new episode after this one resolves or expires, with at least 1.2R to a real TP1 at a swing-based stop."
       },
       "short": {
-        "candidate_or_rejection": "Rejected: 20:30Z closed 46735.0 up, above every governing support, so no loss close and no failed retest to short. A short needs a decisive closed 15m loss of the 45163.5 swing low followed by a failed retest, with structure flipped. No entry."
+        "candidate_or_rejection": "Rejected: 20:45Z closed 47038.1 up, above every governing support, so no loss close and no failed retest to short. A short needs a decisive closed 15m loss of the 45163.5 swing low followed by a failed retest, with structure flipped. No entry."
       },
       "candidate_or_rejection": {
-        "candidate_or_rejection": "No new candidate and no second alert: last closed 15m 20:30Z closed 46735.0, follow-through of the 20:15Z squeeze breakout already surfaced once as NO ENTRY (btc-long-2026-12-22-2015-breakout, zone 45888.8 to 46582.0, TP1 46648.8, TP2 47488.0). That bar passed TP1 46648.8 (high 46883.3) while unfilled; passing TP1 does not retire an unfilled episode, TP2 47488.0 was not touched and no closed 15m closed at or below its stop, so it stays open_unfilled and is followed only. A fresh clean long needs a new episode after this one resolves or expires, with at least 1.2R to a real TP1 at a swing-based stop."
+        "candidate_or_rejection": "No new candidate and no second alert: last closed 15m 20:45Z closed 47038.1 (high 47088.9), follow-through of the 20:15Z squeeze breakout already surfaced once as NO ENTRY (btc-long-2026-12-22-2015-breakout, TP1 46648.8 already passed, TP2 47488.0 not touched, no closed 15m at or below its stop, stays open_unfilled). Price is extended above the finished entry zone; a fresh clean long needs a new episode after this one resolves or expires, with at least 1.2R to a real TP1 at a swing-based stop."
       }
     },
     {
       "symbol": "ETH",
-      "price": 1521.88,
+      "price": 1531.2,
       "state": "flat",
       "levels": {
-        "last_closed_15m": "12-22 20:30Z"
+        "last_closed_15m": "12-22 20:45Z"
       },
       "long": {
-        "candidate_or_rejection": "No new candidate: last closed 15m 20:30Z closed 1517.66, follow-through of the 20:15Z breakout logged as near miss eth-long-2026-12-22-2015-breakout-near-miss. The bar passed that near miss plan's TP1 1514.99 (high 1526.14); near misses are review records, never open candidates, so nothing retires and no new episode is created on a continuation bar of the same squeeze. The next validated overhead levels are 1525.36 and 1589.54, too close to the first to pay 1.2R at a swing-based stop below 1455.53. A clean long needs a held retest that restores at least 1.2R to a real TP1."
+        "candidate_or_rejection": "No new candidate: last closed 15m 20:45Z closed 1524.78, follow-through of the 20:15Z breakout logged as near miss eth-long-2026-12-22-2015-breakout-near-miss. Near misses are review records, never open candidates. Price is extended at the 24h high area; a clean long needs a held retest that restores at least 1.2R to a real TP1 at a swing-based stop."
       },
       "short": {
-        "candidate_or_rejection": "Rejected: 20:30Z closed 1517.66 above the 1444.0 governing support, so no governing loss close and no failed retest. A short needs a closed 15m loss of 1444.0 followed by a failed retest with room below. No entry."
+        "candidate_or_rejection": "Rejected: 20:45Z closed 1524.78 above the 1444.0 governing support, so no governing loss close and no failed retest. A short needs a closed 15m loss of 1444.0 followed by a failed retest with room below. No entry."
       },
       "candidate_or_rejection": "rejected, see long and short"
     },
     {
       "symbol": "SOL",
-      "price": 59.72,
+      "price": 60.09,
       "state": "flat",
       "levels": {
-        "last_closed_15m": "12-22 20:30Z"
+        "last_closed_15m": "12-22 20:45Z"
       },
       "long": {
-        "candidate_or_rejection": "Episode closed this run, not a new candidate: the open no-entry episode sol-long-2026-12-22-1523-breakout (TP1 58.31, TP2 59.49) traded through TP2 on the 20:30Z bar (high 59.8) while never filled, so it retires expired_unfilled this run and counts under results.expired only. Price now 59.72 sits above the finished plan; no chase and no fresh episode on the same squeeze bar."
+        "candidate_or_rejection": "No new candidate: last closed 15m 20:45Z closed 59.88 after the earlier no-entry episode retired expired_unfilled at its TP2 last run. Price now 60.09 is extended on the same squeeze; no chase and no fresh episode on a continuation bar. A clean long needs a held retest with at least 1.2R to a real TP1."
       },
       "short": {
-        "candidate_or_rejection": "Rejected: 20:30Z closed 59.49 above the 56.99 swing low area with no governing loss close and no failed retest. No entry."
+        "candidate_or_rejection": "Rejected: 20:45Z closed 59.88 above the 56.99 swing low area with no governing loss close and no failed retest. No entry."
       },
       "candidate_or_rejection": "rejected, see long and short"
     },
     {
       "symbol": "XRP",
-      "price": 0.767,
+      "price": 0.7727,
       "state": "flat",
       "levels": {
-        "last_closed_15m": "12-22 20:30Z"
+        "last_closed_15m": "12-22 20:45Z"
       },
       "long": {
-        "candidate_or_rejection": "No new candidate and no second alert: the open episode xrp-long-2026-12-22-1515-deep-reclaim (zone 0.7628 to 0.7665, stop 0.7405, TP1 0.7697, TP2 0.7800) got its first post-alert in-zone close on the 20:30Z bar (close 0.7648, inside the zone). fill_audit records it as entry_ready_no_fill awaiting its hold bar: the fill declares only if the next closed 15m does not close below the zone bottom 0.7628 (v2.14 re-arm rule). TP1 0.7697 was not touched (bar high 0.7684) and no closed 15m closed at or below the stop, so the episode stays open_unfilled and armed. Price now 0.7670 is just above the zone top; no chase."
+        "candidate_or_rejection": "Filled episode followed, no new candidate and no second alert: episode xrp-long-2026-12-22-1515-deep-reclaim was declared filled this run by fill_audit at 0.7648 on the 20:30Z in-zone close, held by the 20:45Z close 0.7686 (did not close below zone bottom 0.7628). On the hold bar neither TP1 0.7697 (high 0.7688) nor the initial stop 0.7405 was touched, so the filled episode stays open_filled and is followed to TP1, TP2, stop or 48h expiry. Live price 0.7727 is in the unclosed bar and counts for nothing yet. No add and no chase."
       },
       "short": {
-        "candidate_or_rejection": "Rejected: short plans need failed retests of 0.7697 to 0.7720 or 0.7760 to 0.7780, above price, and price just reclaimed up. No short."
+        "candidate_or_rejection": "Rejected: short plans need failed retests of 0.7697 to 0.7720 or 0.7760 to 0.7780 after a loss close, and price just held a long reclaim. While a filled long episode is live, an opposite short may be logged as a near-miss review record only under v2.7; no short trigger exists in any case. No entry."
       },
       "candidate_or_rejection": {
-        "candidate_or_rejection": "No new candidate and no second alert: the open episode xrp-long-2026-12-22-1515-deep-reclaim (zone 0.7628 to 0.7665, stop 0.7405, TP1 0.7697, TP2 0.7800) got its first post-alert in-zone close on the 20:30Z bar (close 0.7648, inside the zone). fill_audit records it as entry_ready_no_fill awaiting its hold bar: the fill declares only if the next closed 15m does not close below the zone bottom 0.7628 (v2.14 re-arm rule). TP1 0.7697 was not touched (bar high 0.7684) and no closed 15m closed at or below the stop, so the episode stays open_unfilled and armed. Price now 0.7670 is just above the zone top; no chase."
+        "candidate_or_rejection": "Filled episode followed, no new candidate and no second alert: episode xrp-long-2026-12-22-1515-deep-reclaim was declared filled this run by fill_audit at 0.7648 on the 20:30Z in-zone close, held by the 20:45Z close 0.7686 (did not close below zone bottom 0.7628). On the hold bar neither TP1 0.7697 (high 0.7688) nor the initial stop 0.7405 was touched, so the filled episode stays open_filled and is followed to TP1, TP2, stop or 48h expiry. Live price 0.7727 is in the unclosed bar and counts for nothing yet. No add and no chase."
       }
     },
     {
       "symbol": "DOGE",
-      "price": 0.05026,
+      "price": 0.0506,
       "state": "flat",
       "levels": {
-        "last_closed_15m": "12-22 20:30Z"
+        "last_closed_15m": "12-22 20:45Z"
       },
       "long": {
-        "candidate_or_rejection": "No new candidate: last closed 15m 20:30Z closed 0.04986, follow-through inside the open no-entry episode doge-long-2026-12-22-1445-breakout (TP1 0.0487 already passed last bar, TP2 0.05116). TP2 was not touched (bar high 0.05016) and no closed 15m closed at or below its stop, so it stays open_unfilled and is followed, not re-alerted."
+        "candidate_or_rejection": "No new candidate: last closed 15m 20:45Z closed 0.05031, follow-through inside the open no-entry episode doge-long-2026-12-22-1445-breakout (TP1 0.0487 already passed, TP2 0.05116 not touched, high 0.05032, no closed 15m at or below its stop, stays open_unfilled). No re-alert."
       },
       "short": {
-        "candidate_or_rejection": "Rejected: 20:30Z closed 0.04986 above the 0.04761 swing low with no governing loss close and no failed retest. No entry."
+        "candidate_or_rejection": "Rejected: 20:45Z closed 0.05031 above the 0.04761 swing low with no governing loss close and no failed retest. No entry."
       },
       "candidate_or_rejection": {
-        "candidate_or_rejection": "No new candidate: last closed 15m 20:30Z closed 0.04986, follow-through inside the open no-entry episode doge-long-2026-12-22-1445-breakout (TP1 0.0487 already passed last bar, TP2 0.05116). TP2 was not touched (bar high 0.05016) and no closed 15m closed at or below its stop, so it stays open_unfilled and is followed, not re-alerted."
+        "candidate_or_rejection": "No new candidate: last closed 15m 20:45Z closed 0.05031, follow-through inside the open no-entry episode doge-long-2026-12-22-1445-breakout (TP1 0.0487 already passed, TP2 0.05116 not touched, high 0.05032, no closed 15m at or below its stop, stays open_unfilled). No re-alert."
       }
     },
     {
       "symbol": "HYPE",
-      "price": 67.43,
+      "price": 68.286,
       "state": "flat",
       "levels": {
-        "last_closed_15m": "12-22 20:30Z"
+        "last_closed_15m": "12-22 20:45Z"
       },
       "long": {
-        "candidate_or_rejection": "No new candidate: last closed 15m 20:30Z closed 67.233, follow-through of the 20:15Z breakout logged as near miss hype-long-2026-12-22-2015-breakout-near-miss. The bar passed that plan's TP1 67.06 (high 67.635); near misses are review records, never open candidates, so nothing retires and no new episode is created on a continuation bar. The next validated overhead level 68.352 is too close to pay 1.2R at a swing-based stop below 64.504. A clean long needs a held retest that restores at least 1.2R."
+        "candidate_or_rejection": "No new candidate: last closed 15m 20:45Z closed 67.719, follow-through of the 20:15Z breakout logged as near miss hype-long-2026-12-22-2015-breakout-near-miss. Near misses are review records, never open candidates. Price is extended; a clean long needs a held retest that restores at least 1.2R to a real TP1."
       },
       "short": {
-        "candidate_or_rejection": "Rejected: 20:30Z closed 67.233 above the 64.208 swing low, so no decisive governing loss close and no failed retest to short. A short needs a decisive loss of 64.208 followed by a failed retest, with BTC and ETH agreeing down. No entry."
+        "candidate_or_rejection": "Rejected: 20:45Z closed 67.719 above the 64.208 swing low, so no decisive governing loss close and no failed retest to short. A short needs a decisive loss of 64.208 followed by a failed retest, with BTC and ETH agreeing down. No entry."
       },
       "candidate_or_rejection": "rejected, see long and short"
     },
     {
       "symbol": "BNB",
-      "price": 455.75,
+      "price": 456.82,
       "state": "flat",
       "levels": {
-        "last_closed_15m": "12-22 20:30Z"
+        "last_closed_15m": "12-22 20:45Z"
       },
       "long": {
-        "candidate_or_rejection": "No new candidate: last closed 15m 20:30Z closed 454.16, follow-through of the 20:15Z breakout logged as near miss bnb-long-2026-12-22-2015-breakout-near-miss (TP1 457.51). TP1 was not touched (bar high 455.74), so the near miss stands as a review record only. A clean long needs a held retest or a break that opens at least 1.2R to a real TP1 at a swing-based stop."
+        "candidate_or_rejection": "No new candidate: last closed 15m 20:45Z closed 455.59, follow-through of the 20:15Z breakout logged as near miss bnb-long-2026-12-22-2015-breakout-near-miss (TP1 457.51 not touched, high 456.29). The near miss stands as a review record only. A clean long needs a held retest or a break that opens at least 1.2R to a real TP1 at a swing-based stop."
       },
       "short": {
-        "candidate_or_rejection": "Rejected: 20:30Z closed 454.16 above the 438.86 swing low, so no decisive governing loss close and no failed retest. A short needs a failed retest after a decisive loss, with BTC agreement down. No entry."
+        "candidate_or_rejection": "Rejected: 20:45Z closed 455.59 above the 438.86 swing low, so no decisive governing loss close and no failed retest. A short needs a failed retest after a decisive loss, with BTC agreement down. No entry."
       },
       "candidate_or_rejection": "rejected, see long and short"
     }
   ],
   "best_candidate": null,
-  "decision": "No alert: no clean candidate and no new confirmed trigger owed. The 20:30Z bar is follow-through of the 20:15Z squeeze episode already surfaced once as NO ENTRY, so the one-alert rule bars a second alert. The SOL no-entry episode retired spent unfilled at its TP2; the BTC and DOGE no-entry episodes passed or held past TP1 unfilled and stay open; the XRP entry-ready episode stays armed awaiting its hold bar, with no fill declared yet.",
+  "decision": "No alert: no clean candidate and no new confirmed trigger owed. The XRP deep-reclaim episode declared filled this run on its held in-zone close (bookkeeping only, no second alert under the one-alert rule) and stays open filled with neither target nor stop touched on closed bars yet. The BTC and DOGE no-entry episodes stay open unfilled past TP1; all other symbols are extended continuation of the already-surfaced squeeze.",
   "xrp_reentry": {
-    "state": "Entry-ready episode awaiting its hold bar: XRP 0.7670 live, last closed 15m 20:30Z closed 0.7648 inside the 0.7628 to 0.7665 zone (episode xrp-long-2026-12-22-1515-deep-reclaim, stop 0.7405, TP1 0.7697, TP2 0.7800). fill_audit found the in-zone close and no fill yet: the declaration waits on the next closed 15m not closing below 0.7628. No second alert is owed.",
+    "state": "Filled episode now live: XRP 0.7727 live, episode xrp-long-2026-12-22-1515-deep-reclaim declared filled at 0.7648 (20:30Z in-zone close, held by 20:45Z close 0.7686), stop 0.7405, TP1 0.7697, TP2 0.7800. Neither TP1 nor stop was touched on the hold bar. Followed to first touch from the fill bar. No second alert is owed.",
     "zones": "Reclaim 0.7697-0.7730, gate 0.7800-0.7820, deep reclaim above 0.7628, invalid under 0.7585, shorts as stated in the prompt."
   },
   "open_candidates": [
@@ -273,7 +273,7 @@
       "stop": 0.7405,
       "tp1": 0.7697,
       "tp2": 0.78,
-      "state": "open_unfilled",
+      "state": "open_filled",
       "ts_et": "2026-12-22 15:30 EST",
       "alerted": true
     },
@@ -1024,10 +1024,6 @@
   },
   "thought_log": [
     {
-      "ts_et": "2026-12-22 13:23 EST",
-      "summary": "No alert: no clean candidate and no confirmed trigger owed. No symbol made a governing-level confirmed close on the 18:00Z bar: BTC held above its near level without breaking its range high, and BNB stayed under its near low without the volume, ADX, BTC agreement or failed retest a short needs. The open BTC no-entry episode is followed,"
-    },
-    {
       "ts_et": "2026-12-22 13:38 EST",
       "summary": "No alert: no clean candidate and no confirmed trigger owed. No symbol made a governing-level confirmed close on the 18:15Z bar: BTC held above its near level without breaking its range high, and every other symbol stayed inside its range on thin volume. The open BTC no-entry episode is followed, not resolved: no TP2 touch and no closed"
     },
@@ -1070,6 +1066,10 @@
     {
       "ts_et": "2026-12-22 15:53 EST",
       "summary": "No alert: no clean candidate and no new confirmed trigger owed. The 20:30Z bar is follow-through of the 20:15Z squeeze episode already surfaced once as NO ENTRY, so the one-alert rule bars a second alert. The SOL no-entry episode retired spent unfilled at its TP2; the BTC and DOGE no-entry episodes passed or held past TP1 unfilled and"
+    },
+    {
+      "ts_et": "2026-12-22 16:08 EST",
+      "summary": "No alert: no clean candidate and no new confirmed trigger owed. The XRP deep-reclaim episode declared filled this run on its held in-zone close (bookkeeping only, no second alert under the one-alert rule) and stays open filled with neither target nor stop touched on closed bars yet. The BTC and DOGE no-entry episodes stay open unfilled"
     }
   ]
 }
