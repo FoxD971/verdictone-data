@@ -1,123 +1,138 @@
 {
-  "generated_et": "2026-12-21 20:38 EST",
+  "generated_et": "2026-12-21 20:53 EST",
   "source": "OKX public perpetual swaps (proxy)",
-  "freshness": "validated: scan.py refreshed latest_scan.json this run; last closed 15m is 01:15Z for all 7 symbols, bars exchange-confirmed closed, contiguous and OHLC-sane in the raw series",
+  "freshness": "validated: scan.py refreshed latest_scan.json this run; last closed 15m is 01:30Z for all 7 symbols, bars exchange-confirmed closed, contiguous and OHLC-sane in the raw series",
   "regime": {
-    "btc": "BTC 44822.4 live, last closed 15m 01:15Z closed 44880.0 (open 44877.7, high 44976.4, low 44852.0), volume 0.63x, ADX 13.1 with -DI 22.5 ahead of +DI 20.6, down 2.49% in 24h. Price holds below the lost 44932.1 swing low and well below governing resistance 45150.0 to 45458.0.",
-    "eth": "ETH 1478.15 live, last closed 15m 01:15Z closed 1478.67 (high 1482.97, low 1478.06), volume 0.95x, ADX 15.7 with DI level at 21.8 and 21.7, down 2.94% in 24h. ETH holds below the lost 1481.9 swing low and below the 1489.99 swing high; 1H and 4H structure is still down.",
-    "read": "Downtrend still leads on the wider closed structure, but the 01:15Z bar confirmed nothing new: every short still waits for a failed retest of its lost level and none closed one, and every long stays below governing resistance. No news search: no material-move threshold crossed (largest 1h move is ETH down 0.5%, largest 4h move is BTC and ETH up 0.36%)."
+    "btc": "BTC 45123.2 live at 01:53Z, last closed 15m 01:30Z closed 44831.0, volume 0.91x, ADX 13.0 with -DI 24.5 ahead of +DI 19.7, down 1.84% in 24h, chop state. Price sits mid-range between 44423.0 support and 45243.2 resistance.",
+    "eth": "ETH 1490.35 live, last closed 15m 01:30Z closed 1479.06, volume 0.78x, ADX 15.0 with -DI 23.1 ahead of +DI 20.8, down 2.14% in 24h, chop state.",
+    "read": "Regime is choppy and directionless on closed 15m: BTC and ETH both in chop with ADX under 16, no governing level closed through on either side, so no clean long or short this run."
   },
   "symbols": [
     {
       "symbol": "BTC",
-      "price": 44822.4,
+      "price": 45123.2,
       "state": "flat",
       "levels": {
-        "last_closed_15m": "12-22 01:15Z"
+        "last_closed_15m": "12-22 01:30Z"
       },
       "long": {
-        "candidate_or_rejection": "Rejected: 01:15Z closed 44880.0, below governing resistance 45150.0 to 45458.0, ADX 13.1 with +DI 20.6 behind -DI 22.5 and volume 0.63x both fail. Long needs a closed 15m reclaim above 45150.0 with BTC regime agreement."
+        "quality": "rejected",
+        "note": "rejected: no closed 15m above 45150.0 or 45243.2; a close above 45243.2 with volume or ADX support would change it"
       },
       "short": {
-        "candidate_or_rejection": "No entry: the 01:00Z close lost the 44932.1 swing low, and the 01:15Z bar only wicked to 44976.4 and closed 44880.0 on volume 0.63x with ADX 13.1. A wick into the level is not a failed retest close, and both strength measures fail, so this is not a confirmed trigger. Short needs a real failed retest of 44932.1 to 44976.4 that closes back below 44932.1, or a fresh closed loss of 44639.0; entering at 44822.4 now chases the loss candle."
+        "quality": "rejected",
+        "note": "rejected: no closed 15m below governing support 44829.4; close 44831.0 held just above it, volume 0.91x and ADX 13.0 both fail support for a short; a closed 15m below 44829.4 with BTC regime agreement would change it"
       },
       "candidate_or_rejection": "rejected, see long and short"
     },
     {
       "symbol": "ETH",
-      "price": 1478.15,
+      "price": 1490.35,
       "state": "flat",
       "levels": {
-        "last_closed_15m": "12-22 01:15Z"
+        "last_closed_15m": "12-22 01:30Z"
       },
       "long": {
-        "candidate_or_rejection": "Rejected: 01:15Z closed 1478.67, below the 1489.99 swing high and governing resistance, ADX 15.7 and volume 0.95x both fail. Long needs a closed 15m reclaim above 1489.99."
+        "quality": "rejected",
+        "note": "rejected: no closed 15m above 1489.99; a held close above 1489.99 would change it"
       },
       "short": {
-        "candidate_or_rejection": "No entry: ETH stays below the lost 1481.9 swing low (01:15Z high 1482.97 only wicked the level, close 1478.67, volume 0.95x, ADX 15.7 with DI level). No failed retest close, so no trigger; short needs a failed retest of 1481.9 that closes back below it."
+        "quality": "rejected",
+        "note": "rejected: no closed 15m below 1477.66; a closed 15m below 1477.66 with BTC agreeing down would change it"
       },
       "candidate_or_rejection": "rejected, see long and short"
     },
     {
       "symbol": "SOL",
-      "price": 57.39,
+      "price": 57.78,
       "state": "flat",
       "levels": {
-        "last_closed_15m": "12-22 01:15Z"
+        "last_closed_15m": "12-22 01:30Z"
       },
       "long": {
-        "candidate_or_rejection": "Rejected: 01:15Z closed 57.51, below resistance 58.27, and BTC has not reclaimed its level. Long needs a closed 15m above 58.27 with BTC agreement."
+        "quality": "rejected",
+        "note": "rejected: no closed 15m above 58.27; a close above 58.27 would change it"
       },
       "short": {
-        "candidate_or_rejection": "No entry: SOL holds below the lost 57.76 swing low but has not retested it (01:15Z high 57.68, close 57.51, volume 0.8x; ADX 23.8 passes with -DI 24.8 barely ahead of +DI 24.2). Short needs a failed retest of 57.76 closing back below it; chasing at 57.39 is not allowed."
+        "quality": "rejected",
+        "note": "rejected: no closed 15m below 56.55; minor closes below 57.76 are not a governing support loss, ADX 22.7 with -DI leading but no level loss; a closed 15m below 56.55 would change it"
       },
       "candidate_or_rejection": "rejected, see long and short"
     },
     {
       "symbol": "XRP",
-      "price": 0.7494,
+      "price": 0.7534,
       "state": "flat",
       "levels": {
-        "last_closed_15m": "12-22 01:15Z"
+        "last_closed_15m": "12-22 01:30Z"
       },
       "long": {
-        "candidate_or_rejection": "Rejected: 01:15Z closed 0.7505, below the 0.7585 invalidation level for the old zones and below resistance 0.7558. All long reentry zones stay off until fresh structure forms; a long needs a closed 15m reclaim of a real level with BTC agreement."
+        "quality": "rejected",
+        "note": "rejected: no closed 15m reclaim of 0.7558; a held reclaim above 0.7558 with BTC agreement would change it"
       },
       "short": {
-        "candidate_or_rejection": "No entry: XRP is at 0.7494, holding just above the 0.7461 to 0.7507 swing lows. The stated short plans need failed retests of 0.7697 to 0.7720 or 0.7760 to 0.7780, far above price. Never short into holding support down here."
+        "quality": "rejected",
+        "note": "rejected: no closed 15m below 0.7430; a closed 15m below 0.7430 with BTC and ETH agreeing down, entered only on a failed retest, would change it"
       },
       "candidate_or_rejection": "rejected, see long and short"
     },
     {
       "symbol": "DOGE",
-      "price": 0.04716,
+      "price": 0.0475,
       "state": "flat",
       "levels": {
-        "last_closed_15m": "12-22 01:15Z"
+        "last_closed_15m": "12-22 01:30Z"
       },
       "long": {
-        "candidate_or_rejection": "Rejected: 01:15Z closed 0.04732, below resistance 0.04778 to 0.04797, ADX 16.3 with +DI 17.6 behind -DI 28.0. Long needs a closed 15m above 0.04797 with BTC agreement."
+        "quality": "rejected",
+        "note": "rejected: no closed 15m above 0.04797; a close above 0.04797 would change it"
       },
       "short": {
-        "candidate_or_rejection": "No entry: DOGE holds below the lost 0.04753 swing low with no retest (01:15Z high 0.04741, close 0.04732, volume 1.31x passes, ADX 16.3 fails). Short needs a failed retest of 0.04753 closing back below it."
+        "quality": "rejected",
+        "note": "rejected: no closed 15m below 0.0469; ADX 17.5 fails and the governing low holds; a closed 15m below 0.0469 with BTC agreeing down would change it"
       },
       "candidate_or_rejection": "rejected, see long and short"
     },
     {
       "symbol": "HYPE",
-      "price": 64.337,
+      "price": 64.771,
       "state": "flat",
       "levels": {
-        "last_closed_15m": "12-22 01:15Z"
+        "last_closed_15m": "12-22 01:30Z"
       },
       "long": {
-        "candidate_or_rejection": "Rejected: 01:15Z closed 64.409, well below resistance 65.459 to 65.729, ADX 18.1 with +DI 17.2 behind -DI 32.3. Long needs a closed 15m reclaim above 65.729 with BTC agreement."
+        "quality": "rejected",
+        "note": "rejected: no closed 15m above 65.459; a close above 65.459 would change it"
       },
       "short": {
-        "candidate_or_rejection": "No entry: HYPE has multiple closes below 65.024 but still no failed retest (01:15Z high 64.565, close 64.409, volume 2.92x passes, ADX 18.1 fails). Short needs a failed retest of 65.024 closing back below it; entering at 64.337 chases the move toward the 64.102 swing low."
+        "quality": "rejected",
+        "note": "rejected: no closed 15m below 64.102; volume 1.45x passes but there is no governing support loss on a close; a closed 15m below 64.102 with BTC agreeing down would change it"
       },
       "candidate_or_rejection": "rejected, see long and short"
     },
     {
       "symbol": "BNB",
-      "price": 439.68,
+      "price": 442.17,
       "state": "flat",
       "levels": {
-        "last_closed_15m": "12-22 01:15Z"
+        "last_closed_15m": "12-22 01:30Z"
       },
       "long": {
-        "candidate_or_rejection": "Rejected as clean: 01:15Z closed 440.2, back above the minor 439.8 swing low on volume 2.38x, but still below governing resistance 441.7 to 442.37 and ADX 15.2 with +DI 19.4 behind -DI 25.8 fails. A minor-low reclaim under resistance is not a governing close; long needs a closed 15m above 442.37 with BTC agreement."
+        "quality": "rejected",
+        "note": "rejected: no closed 15m above 442.37; a close above 442.37 would change it"
       },
       "short": {
-        "candidate_or_rejection": "No entry: BNB closed back above its minor swing low, so the short trigger level 439.8 has not been lost on a close this bar. Short needs a closed 15m below 439.8 then a failed retest, with BTC agreeing down."
+        "quality": "rejected",
+        "note": "rejected: no closed 15m below 434.8; a closed 15m below 434.8 with BTC agreeing down would change it"
       },
       "candidate_or_rejection": "rejected, see long and short"
     }
   ],
   "best_candidate": null,
-  "decision": "No alert: no clean candidate and no entry owed. The shorts on BTC, ETH, SOL, DOGE and HYPE all still need a failed retest of the level each one lost, and the 01:15Z bar produced none: BTC only wicked into 44932.1 and closed back at 44880.0 on weak volume and ADX, and the others never reached their levels. All longs stay below governing resistance. The open stated position is noted in the private position context only.",
+  "decision": "no-alert: no clean candidate and no closed 15m confirmed trigger on any of the 7 symbols; every symbol is mid-range or in chop with no governing level loss or reclaim, and volume or ADX support is missing where minor levels were tested. No material move met the news check threshold, so no news search was run. Log only.",
   "xrp_reentry": {
-    "state": "invalid near term: XRP closed 0.7505 at 01:15Z, below the 0.7585 invalidation level and holding just above the 0.7461 to 0.7507 swing lows. All long reentry zones are off until fresh structure forms; the short plans need failed retests of 0.7697 to 0.7720 or 0.7760 to 0.7780, far above price, so no chase down here."
+    "state": "invalid near term and stood down: XRP 0.7534 live, last closed 15m 0.7492, well below the 0.7585 invalidation and below every old reentry zone; no reclaim, gate, or deep setup is live. A fresh short would need a closed 15m below 0.7430 with BTC and ETH agreeing down; a long would need a held reclaim above 0.7558 first.",
+    "zones": "unchanged from the prompt snapshot; fresh structure levels are 0.7558 resistance and 0.7430 support from validated swings"
   },
   "open_candidates": [
     {
@@ -937,10 +952,6 @@
   },
   "thought_log": [
     {
-      "ts_et": "2026-12-21 17:53 EST",
-      "summary": "No alert: no clean candidate and no confirmed trigger that passes all gates. SOL closed above its governing swing high on strong volume and DI support, logged as near miss sol-long-2026-12-21-1730-breakout-near-miss, but its TP1 reward is 1.14R after costs at the auto-adjusted stop, below the 1.2R clean minimum. ETH closed above a minor"
-    },
-    {
       "ts_et": "2026-12-21 18:08 EST",
       "summary": "No alert: no clean candidate and no new confirmed trigger owed. SOL re-confirmed its governing-level close but fails the TP1 reward gate at 1.107R after costs, the same plan already logged as a near miss at 17:53 EST. BTC and ETH stayed below governing resistance, and no short had a closed support loss."
     },
@@ -983,6 +994,10 @@
     {
       "ts_et": "2026-12-21 20:38 EST",
       "summary": "No alert: no clean candidate and no entry owed. The shorts on BTC, ETH, SOL, DOGE and HYPE all still need a failed retest of the level each one lost, and the 01:15Z bar produced none: BTC only wicked into 44932.1 and closed back at 44880.0 on weak volume and ADX, and the others never reached their levels. All longs stay below governing"
+    },
+    {
+      "ts_et": "2026-12-21 20:53 EST",
+      "summary": "no-alert: no clean candidate and no closed 15m confirmed trigger on any of the 7 symbols; every symbol is mid-range or in chop with no governing level loss or reclaim, and volume or ADX support is missing where minor levels were tested. No material move met the news check threshold, so no news search was run. Log only."
     }
   ]
 }
