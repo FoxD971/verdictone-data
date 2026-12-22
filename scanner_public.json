@@ -134,7 +134,11 @@
       "tp2": 0.7585,
       "state": "stood_down_by_fill",
       "ts_et": "2026-12-17 18:30 EST",
-      "alerted": true
+      "alerted": true,
+      "quality": null,
+      "executor_eligible": false,
+      "executor_fraction": 0.0,
+      "executor_min_net_R": null
     },
     {
       "candidate_id": "xrp-long-2026-12-17-1830-deep-zone",
@@ -149,7 +153,11 @@
       "tp2": 0.78,
       "state": "stood_down_by_flip",
       "ts_et": "2026-12-17 18:46 EST",
-      "alerted": true
+      "alerted": true,
+      "quality": null,
+      "executor_eligible": false,
+      "executor_fraction": 0.0,
+      "executor_min_net_R": null
     },
     {
       "candidate_id": "xrp-short-2026-12-17-2100-structure-flip",
@@ -164,7 +172,11 @@
       "tp2": 0.7585,
       "state": "stood_down_by_fill",
       "ts_et": "2026-12-17 21:23 EST",
-      "alerted": true
+      "alerted": true,
+      "quality": null,
+      "executor_eligible": false,
+      "executor_fraction": 0.0,
+      "executor_min_net_R": null
     },
     {
       "candidate_id": "xrp-long-2026-12-17-2115-deep-reclaim",
@@ -179,7 +191,11 @@
       "tp2": 0.78,
       "state": "stood_down_by_flip",
       "ts_et": "2026-12-17 21:30 EST",
-      "alerted": true
+      "alerted": true,
+      "quality": null,
+      "executor_eligible": false,
+      "executor_fraction": 0.0,
+      "executor_min_net_R": null
     },
     {
       "candidate_id": "xrp-long-2026-12-18-1700-reclaim-past-zone",
@@ -194,7 +210,11 @@
       "tp2": 0.7876,
       "state": "stood_down_by_flip",
       "ts_et": "2026-12-18 17:15 EST",
-      "alerted": true
+      "alerted": true,
+      "quality": "marginal",
+      "executor_eligible": false,
+      "executor_fraction": 0.0,
+      "executor_min_net_R": null
     },
     {
       "candidate_id": "xrp-short-2026-12-18-1800-structure-flip",
@@ -209,7 +229,11 @@
       "tp2": 0.7585,
       "state": "stood_down_by_flip",
       "ts_et": "2026-12-18 18:15 EST",
-      "alerted": true
+      "alerted": true,
+      "quality": "marginal",
+      "executor_eligible": false,
+      "executor_fraction": 0.0,
+      "executor_min_net_R": null
     },
     {
       "candidate_id": "xrp-long-2026-12-19-2100-gate-accepted",
@@ -224,7 +248,11 @@
       "tp2": 0.7947,
       "state": "stood_down_by_flip",
       "ts_et": "2026-12-19 21:32 EST",
-      "alerted": true
+      "alerted": true,
+      "quality": "marginal",
+      "executor_eligible": false,
+      "executor_fraction": 0.0,
+      "executor_min_net_R": null
     },
     {
       "candidate_id": "xrp-long-2026-12-20-2045-reclaim-confirmed",
@@ -239,7 +267,11 @@
       "tp2": 0.7876,
       "state": "stood_down_by_fill",
       "ts_et": "2026-12-20 21:15 EST",
-      "alerted": true
+      "alerted": true,
+      "quality": "marginal",
+      "executor_eligible": false,
+      "executor_fraction": 0.0,
+      "executor_min_net_R": null
     }
   ],
   "results": {
@@ -1037,12 +1069,12 @@
         "tp1": 0.7876,
         "tp2": 0.7947,
         "outcome": "expired_unfilled",
-        "exit": 0.7858,
+        "exit": 0.7794,
         "R_gross": null,
         "R_after_costs": null,
-        "ts_et": "2026-12-22 18:02 EST",
+        "ts_et": "2026-12-22 18:29 EST",
         "alerted": true,
-        "note": "Duplicate gate re-confirmation logged only, no second alert: detector woke gate_accepted on the 17:45 EST closed 15m (open 0.7842, high 0.7912, low 0.7839, close 0.7893) for the identical plan long zone 0.78 to 0.782, stop 0.7759, TP1 0.7876, TP2 0.7947, TP1 0.06R and TP2 0.33R after 0.12% costs at that close. Same episode already alerted once at 17:00 EST as NO ENTRY and retired expired_unfilled at 17:23 EST after the TP2 touch; the 17:15 EST re-confirmation was likewise logged only at 17:30 EST. No entry, stop or target changed, so v2.4 single-alert and v2.9 plan dedupe apply. Fresh validated OKX check this wake matched the payload bar exactly (contiguous, closed) and fresh ticker was 0.7858 at about 18:02 EST, still above the zone, do not chase. Gates run this wake: failed chase and tp1_reward only (payload stop retained per hook rule; gates auto-adjusted stop noted in check_log). Leverage guide 40x, same alert line as the first surface. Flow: sellers aggressive, 83.9% of recent trades are sells; biggest sell wall 3988.01 XRP at 0.7874, just under TP1 0.7876, largest_near_target true (information only). Position context: a manual XRP long was last verified open at the 16:43 EST read in the earlier surfaces and no verified closure is recorded in this goal's records since; stated_positions.json lists no live positions, so position state is unconfirmed on this read and no reentry advice is given in any case. No order placed, no account accessed."
+        "note": "Duplicate gate re-confirmation logged only, no second alert: detector woke gate_accepted on the 18:00 EST closed 15m (open 0.7894, high 0.7901, low 0.7816, close 0.7837) for the identical plan long zone 0.78 to 0.782, stop 0.7759, TP1 0.7876, TP2 0.7947, TP1 0.38R and TP2 1.29R after 0.12% costs at that close. Same episode already alerted once at 17:00 EST as NO ENTRY and retired expired_unfilled at 17:23 EST; 17:15 and 17:45 re-confirmations were also logged only, so v2.4/v2.9 dedupe applies and no entry, stop or target changed. Payload caveats recorded, not vetoes: 1m proxy 0.7794 slipped back under 0.78 after the closed confirmation, volume 0.95x under 1.2x but ADX 49.4 with +DI leading passes, TP1 only 0.38R at the confirmation close. BTC closed 15m 48491.2, above 45947.7 gate. Gates failed tp1_reward only at the worst zone edge. Leverage guide 30x on the payload ATR computed from payload candles. Flow: sellers aggressive, 84.7% of recent trades are sells (taker buys 15.3%); biggest sell wall 4414.68 XRP at 0.7825 before TP1, largest_near_target false (information only). No reentry advice given, no order placed, no account accessed."
       }
     ]
   },
