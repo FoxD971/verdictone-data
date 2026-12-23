@@ -1,80 +1,84 @@
 {
-  "generated_et": "2026-12-23 01:23 EST",
-  "source": "OKX public perpetual swaps (proxy; not Bitunix)",
-  "freshness": "fresh: last closed 15m 12-23 06:00Z for all 7 symbols, validated contiguous by scan.py",
-  "regime": null,
+  "generated_et": "2026-12-23 01:38 EST",
+  "source": "OKX public perpetual swaps (proxy)",
+  "freshness": "validated: scan.py refreshed latest_scan.json this run at 06:38Z; last closed 15m is 06:15Z for all 7 symbols, exchange-confirmed closed, contiguous and OHLC-sane in the raw series produced by scan.py",
+  "regime": {
+    "btc": "BTC 47097.7 live, last closed 15m 06:15Z closed 47240.1 on volume 0.59x, ADX 13.0 with +DI 23.2 ahead of -DI 20.3, up 0.03% on the hour, up 0.70% in 4h and up 5.18% in 24h.",
+    "eth": "ETH 1519.19 live, last closed 15m 06:15Z closed 1525.17 on volume 0.64x, ADX 13.9 with +DI 20.6 ahead of -DI 19.8, down 0.11% on the hour and up 4.07% in 24h.",
+    "read": "Quiet drift at the 06:15Z close, volumes under 1.2x except XRP at 1.24x with ADX only 13.3, no level break, reclaim or rejection close for a new setup on any symbol. The live XRP long closed 0.7668, still clear of its stop and short of TP1. Nothing new is clean on either side and nothing is chased. No material move this bar, so no news search this run."
+  },
   "symbols": [
     {
       "symbol": "BTC",
-      "price": 47187.0,
+      "price": 47097.7,
       "state": "flat",
       "levels": {
-        "last_closed_15m": "12-23 06:00Z"
+        "last_closed_15m": "12-23 06:15Z"
       },
       "long": {
-        "candidate_or_rejection": "Long rejected: 06:00Z closed 47142.3 on volume 0.35x, ADX 13.4 with +DI 21.3 level with -DI 21.2. No held retest at a governing level and no 1.2R setup. No chase."
+        "candidate_or_rejection": "Long rejected: 06:15Z closed 47240.1 on volume 0.59x, ADX 13.0 with +DI 23.2 ahead of -DI 20.3. No close through a governing level, no held retest and no 1.2R setup. No chase."
       },
       "short": {
-        "candidate_or_rejection": "Short rejected as an entry now: no support-loss close. Short trigger would be a closed 15m loss of 46955.1 swing low followed by a failed retest. No entry."
+        "candidate_or_rejection": "Short rejected as an entry now: no closed 15m loss of the 46955.1 swing low and no failed retest. That loss plus a failed retest is the short trigger. No entry."
       },
       "candidate_or_rejection": "rejected, see long and short"
     },
     {
       "symbol": "ETH",
-      "price": 1523.5,
+      "price": 1519.19,
       "state": "flat",
       "levels": {
-        "last_closed_15m": "12-23 06:00Z"
+        "last_closed_15m": "12-23 06:15Z"
       },
       "long": {
-        "candidate_or_rejection": "Long rejected: 06:00Z closed 1521.39 on volume 0.39x, ADX 14.8 with -DI 20.8 ahead of +DI 18.4. No held retest and no 1.2R setup. No chase."
+        "candidate_or_rejection": "Long rejected: 06:15Z closed 1525.17 on volume 0.64x, ADX 13.9 with +DI 20.6 ahead of -DI 19.8. No reclaim close at a governing level and no 1.2R setup. No chase."
       },
       "short": {
-        "candidate_or_rejection": "Short rejected as an entry now: no failed retest and BTC printed no support-loss confirmation. No entry."
+        "candidate_or_rejection": "Short rejected as an entry now: no closed 15m loss of 1515.27 support and no failed retest, and BTC printed no support-loss confirmation either. No entry."
       },
       "candidate_or_rejection": "rejected, see long and short"
     },
     {
       "symbol": "SOL",
-      "price": 58.46,
+      "price": 58.45,
       "state": "flat",
       "levels": {
-        "last_closed_15m": "12-23 06:00Z"
+        "last_closed_15m": "12-23 06:15Z"
       },
       "long": {
-        "candidate_or_rejection": "Long rejected: 06:00Z closed 58.41 on volume 0.38x, ADX 25.2 with -DI 26.5 ahead of +DI 15.6, direction against a long. No reclaim close. No chase."
+        "candidate_or_rejection": "Long rejected: 06:15Z closed 58.61 on volume 0.49x, ADX 24.4 with -DI 25.0 ahead of +DI 18.4. No held retest and no 1.2R setup. No chase."
       },
       "short": {
-        "candidate_or_rejection": "Short rejected as an entry now: no closed 15m loss of 58.15 support and no failed retest. Short trigger is that loss plus a failed retest. No entry."
+        "candidate_or_rejection": "Short rejected as an entry now: no closed 15m loss of 58.15 support followed by a failed retest. Entry rule is the failed retest, not chasing drift. No entry."
       },
       "candidate_or_rejection": "rejected, see long and short"
     },
     {
       "symbol": "XRP",
-      "price": 0.7668,
+      "price": 0.7654,
       "state": "flat",
       "levels": {
-        "last_closed_15m": "12-23 06:00Z"
+        "last_closed_15m": "12-23 06:15Z"
       },
       "long": {
-        "candidate_or_rejection": "Long: the live deep-reclaim episode remains open_filled; no new separate long candidate this bar. 06:00Z closed 0.7657 on volume 0.46x, ADX 14.0. No new held retest for a separate episode and no add is recommended."
+        "candidate_or_rejection": "Long filled, no new candidate: the deep-reclaim episode filled at 0.7636 is live, 06:15Z closed 0.7668 with high 0.7678 and low 0.7652 on volume 1.24x, ADX 13.3. It runs against its initial stop 0.7585 toward TP1 0.7697 and TP2 0.7800, none touched. No new long while this episode is live, and no add is recommended."
       },
       "short": {
-        "candidate_or_rejection": "Short rejected: price holds above 0.7611 support, no closed 15m structure loss in the short direction and BTC/ETH give no down confirmation. Never short into holding support. No entry."
+        "candidate_or_rejection": "Short rejected and blocked by the one live side rule: a filled long episode is live on XRP, so an opposite setup can only be a near-miss review record, never an open episode or an entry alert. No closed 15m loss of 0.7611 support and no failed retest exists in any case."
       },
       "candidate_or_rejection": {
-        "candidate_or_rejection": "Long: the live deep-reclaim episode remains open_filled; no new separate long candidate this bar. 06:00Z closed 0.7657 on volume 0.46x, ADX 14.0. No new held retest for a separate episode and no add is recommended."
+        "candidate_or_rejection": "Long filled, no new candidate: the deep-reclaim episode filled at 0.7636 is live, 06:15Z closed 0.7668 with high 0.7678 and low 0.7652 on volume 1.24x, ADX 13.3. It runs against its initial stop 0.7585 toward TP1 0.7697 and TP2 0.7800, none touched. No new long while this episode is live, and no add is recommended."
       }
     },
     {
       "symbol": "DOGE",
-      "price": 0.04939,
+      "price": 0.04928,
       "state": "flat",
       "levels": {
-        "last_closed_15m": "12-23 06:00Z"
+        "last_closed_15m": "12-23 06:15Z"
       },
       "long": {
-        "candidate_or_rejection": "Long rejected: 06:00Z closed 0.04937 on volume 0.51x, ADX 18.5 with -DI 23.3 ahead of +DI 17.0. No held retest and no 1.2R setup. No chase."
+        "candidate_or_rejection": "Long rejected: 06:15Z closed 0.04946 on volume 0.53x, ADX 18.1 with -DI 22.1 ahead of +DI 17.5. No held retest and no 1.2R setup. No chase."
       },
       "short": {
         "candidate_or_rejection": "Short rejected as an entry now: no closed 15m loss of 0.04916 support and no failed retest. No entry."
@@ -83,13 +87,13 @@
     },
     {
       "symbol": "HYPE",
-      "price": 66.161,
+      "price": 66.26,
       "state": "flat",
       "levels": {
-        "last_closed_15m": "12-23 06:00Z"
+        "last_closed_15m": "12-23 06:15Z"
       },
       "long": {
-        "candidate_or_rejection": "Long rejected: 06:00Z closed 66.066 on volume 0.51x, ADX 23.0 with -DI 23.0 ahead of +DI 15.4. No reclaim close at a governing level. No chase."
+        "candidate_or_rejection": "Long rejected: 06:15Z closed 66.333 on volume 0.68x, ADX 22.1 with -DI 21.4 ahead of +DI 17.4. No reclaim close at a governing level and no 1.2R setup. No chase."
       },
       "short": {
         "candidate_or_rejection": "Short rejected as an entry now: no closed 15m loss of 65.394 support and no failed retest. No entry."
@@ -98,13 +102,13 @@
     },
     {
       "symbol": "BNB",
-      "price": 449.85,
+      "price": 449.12,
       "state": "flat",
       "levels": {
-        "last_closed_15m": "12-23 06:00Z"
+        "last_closed_15m": "12-23 06:15Z"
       },
       "long": {
-        "candidate_or_rejection": "Long rejected: 06:00Z closed 449.4 on volume 0.66x, ADX 19.2 with -DI 24.5 ahead of +DI 20.0. No held retest and no 1.2R setup. No chase."
+        "candidate_or_rejection": "Long rejected: 06:15Z closed 450.36 on volume 0.75x, ADX 18.1 with -DI 23.4 ahead of +DI 21.4. No held retest and no 1.2R setup. No chase."
       },
       "short": {
         "candidate_or_rejection": "Short rejected as an entry now: no closed 15m loss of 448.23 support and no failed retest. No entry."
@@ -113,9 +117,10 @@
     }
   ],
   "best_candidate": null,
-  "decision": "No alert. Regime: BTC and ETH are in 15m chop after the Dec 22 spike, BTC 47187 holding above the 46955 swing low with ADX 13.4 and volume 0.35x on the 06:00Z close, ETH 1523.5 with ADX 14.8. No symbol gave a closed 15m confirmation with volume or ADX support at a real level: volumes ran 0.35x to 0.66x and ADX mostly under 25, with no held retest for a new long and no failed retest for a short on any symbol. The live XRP long trades at 0.7668, still clear of its stop and short of TP1. Nothing new is clean on either side and nothing is chased. No material move this bar, so no news search this run.",
+  "decision": "No alert: no new closed 15m confirmed trigger and nothing new clean on either side. The 06:15Z bar was quiet drift with no level break or reclaim for a new setup on any symbol. The filled XRP deep reclaim episode has not touched its first target, its second target, or its initial stop, so no resolution surface is owed. No chase.",
   "xrp_reentry": {
-    "state": "live long episode open_filled; deep reclaim filled, following to TP1/stop; other zones unchanged"
+    "state": "one live XRP episode: xrp-long-2026-12-22-2100-deep-reclaim, filled at 0.7636, open_filled against the initial stop 0.7585, TP1 0.7697 and TP2 0.7800 untouched since the fill; 06:15Z high 0.7678, low 0.7652, close 0.7668",
+    "zones": "reclaim 0.7697 to 0.7730, gate 0.7800 to 0.7820, deep 0.7628 reclaim, invalid below 0.7585 on a close, unchanged"
   },
   "open_candidates": [
     {
@@ -1114,10 +1119,6 @@
   },
   "thought_log": [
     {
-      "ts_et": "2026-12-22 22:38 EST",
-      "summary": "no-alert: no clean or marginal confirmed trigger on a closed 15m through a real level on any symbol; every symbol's last closed 15m was a light-volume pullback with no level break or reclaim. The XRP deep-reclaim episode's first in-zone close failed its hold bar, so no fill was declared and the fill path stays armed; its single alert was"
-    },
-    {
       "ts_et": "2026-12-22 22:53 EST",
       "summary": "No alert: no closed 15m confirmed trigger and nothing clean on either side. The 03:30Z bar was a light-volume stabilisation with no level break or reclaim. The open XRP deep reclaim episode had a failed hold earlier this hour and closed below its zone again this bar, but held above its stop on a close, so it stays open and armed with no"
     },
@@ -1160,6 +1161,10 @@
     {
       "ts_et": "2026-12-23 01:23 EST",
       "summary": "No alert. Regime: BTC and ETH are in 15m chop after the Dec 22 spike, BTC 47187 holding above the 46955 swing low with ADX 13.4 and volume 0.35x on the 06:00Z close, ETH 1523.5 with ADX 14.8. No symbol gave a closed 15m confirmation with volume or ADX support at a real level: volumes ran 0.35x to 0.66x and ADX mostly under 25, with no"
+    },
+    {
+      "ts_et": "2026-12-23 01:38 EST",
+      "summary": "No alert: no new closed 15m confirmed trigger and nothing new clean on either side. The 06:15Z bar was quiet drift with no level break or reclaim for a new setup on any symbol. The filled XRP deep reclaim episode has not touched its first target, its second target, or its initial stop, so no resolution surface is owed. No chase."
     }
   ]
 }
