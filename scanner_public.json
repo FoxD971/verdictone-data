@@ -1,127 +1,127 @@
 {
-  "generated_et": "2026-12-23 05:23 EST",
+  "generated_et": "2026-12-23 05:38 EST",
   "source": "OKX public perpetual swaps (proxy)",
-  "freshness": "validated: scan.py refreshed latest_scan.json this run at 10:23Z; last closed 15m is 10:00Z for all 7 symbols, exchange-confirmed closed, contiguous and OHLC-sane in the raw series produced by scan.py",
+  "freshness": "validated: scan.py refreshed latest_scan.json this run at 10:38Z; last closed 15m is 10:15Z for all 7 symbols, exchange-confirmed closed, contiguous and OHLC-sane in the raw series produced by scan.py",
   "regime": {
-    "btc": "BTC 47269.9 live, last closed 15m 10:00Z closed 47326.8 on volume 1.78x, ADX 8.6 with +DI 21.8 ahead of -DI 17.6, down 0.06% on the hour and up 4.22% in 24h.",
-    "eth": "ETH 1518.61 live, last closed 15m 10:00Z closed 1520.31 on volume 3.11x, ADX 11.9 with -DI 26.8 ahead of +DI 14.3, down 0.17% on the hour and up 3.57% in 24h.",
-    "read": "BTC reclaimed its lost 47193.6 support on the 10:00Z close, which ends the short near miss, but it stayed under the 47413.0 to 47480.0 highs with ADX 8.6, so there is no long break either. ETH wicked under support and closed back above it. Everything else stayed mid-range with weak 15m ADX. The live SOL and XRP long episodes continue with no resolution this run. No material move this bar (BTC down 0.06% on the hour, no symbol near 3% in 4 hours), so no news search this run."
+    "btc": "BTC 47227.5 live, last closed 15m 10:15Z closed 47251.5 on volume 0.54x, ADX 8.7 with +DI 20.6 ahead of -DI 16.6, up 0.08% on the hour and up 4.13% in 24h.",
+    "eth": "ETH 1517.23 live, last closed 15m 10:15Z closed 1518.53 on volume 0.60x, ADX 13.2 with -DI 25.5 ahead of +DI 13.6, down 0.12% on the hour and up 3.48% in 24h.",
+    "read": "BTC held above its reclaimed 47193.6 support on the 10:15Z close but stayed under the 47413.0 to 47480.0 highs with ADX 8.7, so neither side triggers. ETH held above support with -DI leading but no closed loss. Everything else stayed mid-range with weak 15m ADX. The live SOL and XRP long episodes continue with no resolution this run. No material move this bar (BTC up 0.08% on the hour, no symbol near 3% in 4 hours), so no news search this run."
   },
   "symbols": [
     {
       "symbol": "BTC",
-      "price": 47269.9,
+      "price": 47227.5,
       "state": "flat",
       "levels": {
-        "last_closed_15m": "12-23 10:00Z"
+        "last_closed_15m": "12-23 10:15Z"
       },
       "long": {
-        "candidate_or_rejection": "Long rejected: 10:00Z closed 47326.8 back above the 47193.6 swing low on volume 1.78x, but ADX 8.6 is weak and the close stayed under the 47413.0 to 47480.0 swing highs, so no governing break and no 1.2R setup. No chase."
+        "candidate_or_rejection": "Long rejected: 10:15Z closed 47251.5, still under the 47413.0 swing high, volume 0.54x and ADX 8.7 both fail. A closed 15m above 47480.0 with volume or ADX support would change it."
       },
       "short": {
-        "candidate_or_rejection": "Short rejected and the earlier support-loss near miss is done: 10:00Z closed 47326.8 back above the 47193.6 support it had lost, so the short premise is invalidated on a closing basis. A fresh short needs a new closed 15m loss of support plus a failed retest with the volume or ADX gate passing. No entry, and the btc-short-2026-12-23-0415-support-loss-near-miss plan is not carried forward."
+        "candidate_or_rejection": "Short rejected: 10:15Z closed 47251.5 above the 47193.6 support, so no support loss. A closed 15m under 47193.6 with ETH agreeing down would fire the short trigger."
       },
       "candidate_or_rejection": "rejected, see long and short"
     },
     {
       "symbol": "ETH",
-      "price": 1518.61,
+      "price": 1517.23,
       "state": "flat",
       "levels": {
-        "last_closed_15m": "12-23 10:00Z"
+        "last_closed_15m": "12-23 10:15Z"
       },
       "long": {
-        "candidate_or_rejection": "Long rejected: 10:00Z closed 1520.31 on volume 3.11x but ADX 11.9 with -DI 26.8 ahead of +DI 14.3. Close stayed under the 1524.79 to 1530.68 swing highs, so no governing break and no 1.2R setup. No chase."
+        "candidate_or_rejection": "Long rejected: 10:15Z closed 1518.53 under the 1524.79 swing high, volume 0.60x and ADX 13.2 fail. A closed 15m above 1524.79 with support would change it."
       },
       "short": {
-        "candidate_or_rejection": "Short rejected as an entry now: the 10:00Z low 1511.52 wicked under the 1517.51 swing low but the bar closed 1520.31 back above it, so no closed 15m loss of support and no failed retest. That loss plus a failed retest is the short trigger. No entry."
+        "candidate_or_rejection": "Short rejected: 10:15Z closed 1518.53 above the 1515.27 support, no closed loss. A closed 15m under 1515.27 with BTC agreeing down would fire it."
       },
       "candidate_or_rejection": "rejected, see long and short"
     },
     {
       "symbol": "SOL",
-      "price": 59.12,
+      "price": 59.03,
       "state": "flat",
       "levels": {
-        "last_closed_15m": "12-23 10:00Z"
+        "last_closed_15m": "12-23 10:15Z"
       },
       "long": {
-        "candidate_or_rejection": "Long live, no new candidate and no add: the 02:30 breakout episode is filled at 59.11 and followed against its initial stop 58.60, TP1 59.70 and TP2 60.32; the 10:00Z bar closed 59.15 with no stop or target touch, live price 59.12, so no add is chased and no second alert is owed under the one-alert rule."
+        "candidate_or_rejection": "Long: live filled episode sol-long-2026-12-23-0230-breakout continues, entry 59.03 to 59.11, initial stop 58.6, TP1 59.7, TP2 60.32. No new long: 10:15Z closed 59.13 under the 59.34 swing high, volume 0.44x, ADX 17.8 fails."
       },
       "short": {
-        "candidate_or_rejection": "Short rejected and blocked while a filled long episode is live on SOL under the one live side rule. No closed 15m loss of 58.15 support and no failed retest exists in any case."
+        "candidate_or_rejection": "Short rejected and blocked by the live filled long side (one live side rule): no closed 15m under the 58.79 swing low, and no opposite episode may open while the long is live."
       },
       "candidate_or_rejection": {
-        "candidate_or_rejection": "Long live, no new candidate and no add: the 02:30 breakout episode is filled at 59.11 and followed against its initial stop 58.60, TP1 59.70 and TP2 60.32; the 10:00Z bar closed 59.15 with no stop or target touch, live price 59.12, so no add is chased and no second alert is owed under the one-alert rule."
+        "candidate_or_rejection": "Long: live filled episode sol-long-2026-12-23-0230-breakout continues, entry 59.03 to 59.11, initial stop 58.6, TP1 59.7, TP2 60.32. No new long: 10:15Z closed 59.13 under the 59.34 swing high, volume 0.44x, ADX 17.8 fails."
       }
     },
     {
       "symbol": "XRP",
-      "price": 0.7711,
+      "price": 0.7698,
       "state": "flat",
       "levels": {
-        "last_closed_15m": "12-23 10:00Z"
+        "last_closed_15m": "12-23 10:15Z"
       },
       "long": {
-        "candidate_or_rejection": "Long live, no new candidate and no add: the 02:15 reclaim episode is filled at 0.7701 and followed against its initial stop 0.7637, TP1 0.7795 and TP2 0.7876; the 10:00Z bar closed 0.7717 with no target or stop touch. The older deep reclaim episode stays in post-TP1 follow to TP2 0.7800. No second alert for either episode under the one-alert rule."
+        "candidate_or_rejection": "Long: live filled episode xrp-long-2026-12-23-0215-reclaim-confirmed continues, entry 0.7697 to 0.7730, initial stop 0.7637, TP1 0.7795, TP2 0.7876. The 10:15Z close 0.7719 is a re-confirmation of the same episode, not a new candidate; volume 0.54x and ADX 14.4 fail for any fresh setup."
       },
       "short": {
-        "candidate_or_rejection": "Short rejected and blocked while filled long episodes are live on XRP under the one live side rule. No closed 15m loss of 0.7695 support on a closing basis that flips structure and no failed retest exists in any case."
+        "candidate_or_rejection": "Short rejected and blocked by the live filled long side: 10:15Z closed 0.7719 above 0.7697, no structure flip. A closed 15m under 0.7697 with BTC and ETH agreeing down would be the flip trigger, but no opposite episode opens while the long is live."
       },
       "candidate_or_rejection": {
-        "candidate_or_rejection": "Long live, no new candidate and no add: the 02:15 reclaim episode is filled at 0.7701 and followed against its initial stop 0.7637, TP1 0.7795 and TP2 0.7876; the 10:00Z bar closed 0.7717 with no target or stop touch. The older deep reclaim episode stays in post-TP1 follow to TP2 0.7800. No second alert for either episode under the one-alert rule."
+        "candidate_or_rejection": "Long: live filled episode xrp-long-2026-12-23-0215-reclaim-confirmed continues, entry 0.7697 to 0.7730, initial stop 0.7637, TP1 0.7795, TP2 0.7876. The 10:15Z close 0.7719 is a re-confirmation of the same episode, not a new candidate; volume 0.54x and ADX 14.4 fail for any fresh setup."
       }
     },
     {
       "symbol": "DOGE",
-      "price": 0.04974,
+      "price": 0.04959,
       "state": "flat",
       "levels": {
-        "last_closed_15m": "12-23 10:00Z"
+        "last_closed_15m": "12-23 10:15Z"
       },
       "long": {
-        "candidate_or_rejection": "Long rejected: 10:00Z closed 0.04979, just under the 0.04981 to 0.04993 swing highs, on volume 1.14x and ADX 15.0, both under their pass marks. No closed 15m break through the highs, so no fresh confirmation and no 1.2R setup. No chase."
+        "candidate_or_rejection": "Long rejected: 10:15Z closed 0.04973 under the 0.04993 swing high, volume 0.43x and ADX 14.1 fail. A closed 15m above 0.04993 with support would change it."
       },
       "short": {
-        "candidate_or_rejection": "Short rejected as an entry now: no closed 15m loss of 0.04944 or 0.04911 support (10:00Z closed 0.04979 above both) and no failed retest. No entry."
+        "candidate_or_rejection": "Short rejected: 10:15Z closed 0.04973 above the 0.04944 swing low, no closed loss. A closed 15m under 0.04944 with BTC agreeing down would fire it."
       },
       "candidate_or_rejection": "rejected, see long and short"
     },
     {
       "symbol": "HYPE",
-      "price": 66.689,
+      "price": 66.676,
       "state": "flat",
       "levels": {
-        "last_closed_15m": "12-23 10:00Z"
+        "last_closed_15m": "12-23 10:15Z"
       },
       "long": {
-        "candidate_or_rejection": "Long rejected: 10:00Z closed 66.666 on volume 0.76x, ADX 13.5 with +DI 20.7 just ahead of -DI 19.2. No close through the 66.956 to 66.989 swing highs and no 1.2R setup. No chase."
+        "candidate_or_rejection": "Long rejected: 10:15Z closed 66.892 under the 66.989 swing high, volume 0.60x and ADX 13.4 fail. A closed 15m above 66.989 with support would change it."
       },
       "short": {
-        "candidate_or_rejection": "Short rejected as an entry now: no closed 15m loss of 65.394 support (10:00Z closed 66.666 above it) and no failed retest. No entry."
+        "candidate_or_rejection": "Short rejected: 10:15Z closed 66.892 well above the 66.203 swing low, no loss. A closed 15m under 66.203 with BTC agreeing down would fire it."
       },
       "candidate_or_rejection": "rejected, see long and short"
     },
     {
       "symbol": "BNB",
-      "price": 450.46,
+      "price": 449.83,
       "state": "flat",
       "levels": {
-        "last_closed_15m": "12-23 10:00Z"
+        "last_closed_15m": "12-23 10:15Z"
       },
       "long": {
-        "candidate_or_rejection": "Long rejected: 10:00Z closed 451.38 on volume 1.10x, ADX 11.3 with +DI 21.5 ahead of -DI 16.6. The close stayed under the 452.32 to 452.79 swing highs, so no closed 15m break and no 1.2R setup. No chase."
+        "candidate_or_rejection": "Long rejected: 10:15Z closed 450.38 under the 452.79 swing high, volume 0.43x and ADX 11.4 fail. A closed 15m above 452.79 with support would change it."
       },
       "short": {
-        "candidate_or_rejection": "Short rejected as an entry now: no closed 15m loss of 449.63 support (10:00Z closed 451.38 above it) and no failed retest. No entry."
+        "candidate_or_rejection": "Short rejected: 10:15Z closed 450.38 above the 449.63 swing low, no closed loss. A closed 15m under 449.63 with BTC agreeing down would fire it."
       },
       "candidate_or_rejection": "rejected, see long and short"
     }
   ],
   "best_candidate": null,
-  "decision": "No alert: no clean candidate and no new actionable confirmed trigger this run. BTC closed back above its 47193.6 support, ending the short near miss, and stayed under its swing highs with weak ADX, so neither side triggers. The three live filled episodes (SOL breakout and two XRP longs, one in post-TP1 follow) were followed on validated bars and none resolved this run.",
+  "decision": "No alert: no clean candidate and no new actionable confirmed trigger this run. BTC held above its 47193.6 support and stayed under its swing highs with weak ADX, so neither side triggers. The live filled SOL and XRP long episodes were followed on validated bars and none resolved this run; the XRP deep reclaim episode stays in post-TP1 follow with no TP2 or stop touch.",
   "xrp_reentry": {
-    "state": "XRP reclaim episode xrp-long-2026-12-23-0215-reclaim-confirmed filled at 0.7701, live at 0.7711, followed to TP1 0.7795, TP2 0.7876 or its initial stop 0.7637, no touch of either this run; the deep reclaim episode stays in post-TP1 follow to TP2 0.7800",
+    "state": "XRP reclaim episode xrp-long-2026-12-23-0215-reclaim-confirmed filled, live, followed to TP1 0.7795, TP2 0.7876 or its initial stop 0.7637, no touch of either this run; the deep reclaim episode stays in post-TP1 follow to TP2 0.7800",
     "zones": "reclaim 0.7697 to 0.7730, gate 0.7800 to 0.7820, deep 0.7628 reclaim, invalid below 0.7585 on a close, unchanged"
   },
   "open_candidates": [
@@ -1158,10 +1158,6 @@
   },
   "thought_log": [
     {
-      "ts_et": "2026-12-23 02:38 EST",
-      "summary": "No new alert: the XRP reclaim episode was already alerted once by the reentry hook and is now declared filled and followed live, and no other symbol produced a new closed 15m confirmed trigger or a clean setup on either side this run. SOL closed into its range highs rather than through them. No chase."
-    },
-    {
       "ts_et": "2026-12-23 02:53 EST",
       "summary": "Alert: SOL long marginal confirmed trigger on the 07:30Z closed 15m (close 59.11 above the 59.03 range high, volume 1.28x, ADX 20.5, BTC closed up). Entry zone 59.03 to 59.11 with price now inside it, stop 58.60, TP1 59.70, TP2 60.32, marginal only because TP1 is 1.018R after costs under the 1.2R clean gate. The two live XRP long"
     },
@@ -1204,6 +1200,10 @@
     {
       "ts_et": "2026-12-23 05:23 EST",
       "summary": "No alert: no clean candidate and no new actionable confirmed trigger this run. BTC closed back above its 47193.6 support, ending the short near miss, and stayed under its swing highs with weak ADX, so neither side triggers. The three live filled episodes (SOL breakout and two XRP longs, one in post-TP1 follow) were followed on validated"
+    },
+    {
+      "ts_et": "2026-12-23 05:38 EST",
+      "summary": "No alert: no clean candidate and no new actionable confirmed trigger this run. BTC held above its 47193.6 support and stayed under its swing highs with weak ADX, so neither side triggers. The live filled SOL and XRP long episodes were followed on validated bars and none resolved this run; the XRP deep reclaim episode stays in post-TP1"
     }
   ]
 }
