@@ -1,32 +1,32 @@
 {
-  "generated_at": "2026-12-25T14:13:49Z",
-  "generated_et": "2026-12-25 14:13 UTC",
+  "generated_at": "2026-12-25T14:53:47Z",
+  "generated_et": "2026-12-25 14:53 UTC",
   "source": "verdictone-news-tracker",
   "version": 1,
   "cadence_min": 20,
   "stats": {
     "items_total": 600,
     "by_coin": {
-      "BTC": 511,
-      "ETH": 409,
-      "SOL": 402,
-      "XRP": 368,
-      "DOGE": 364,
-      "HYPE": 363,
+      "BTC": 512,
+      "ETH": 410,
+      "SOL": 403,
+      "XRP": 369,
+      "DOGE": 365,
+      "HYPE": 364,
       "BNB": 360
     },
     "by_category": {
-      "other": 376,
+      "exchange": 84,
+      "etf": 29,
+      "other": 373,
       "regulation": 49,
-      "exchange": 83,
+      "macro": 24,
       "protocol": 39,
-      "etf": 28,
-      "market_structure": 2,
-      "macro": 23
+      "market_structure": 2
     },
     "by_kind": {
-      "article": 251,
-      "post": 349
+      "article": 253,
+      "post": 347
     }
   },
   "sources": [
@@ -39,7 +39,7 @@
       "group": null,
       "url": "https://www.federalreserve.gov/feeds/press_all.xml",
       "status": "not-modified",
-      "last_success": "2026-12-25T14:13:49Z",
+      "last_success": "2026-12-25T14:53:47Z",
       "items_new": 0
     },
     {
@@ -51,7 +51,7 @@
       "group": null,
       "url": "https://www.sec.gov/news/pressreleases.rss",
       "status": "not-modified",
-      "last_success": "2026-12-25T14:13:49Z",
+      "last_success": "2026-12-25T14:53:47Z",
       "items_new": 0
     },
     {
@@ -63,7 +63,7 @@
       "group": null,
       "url": "https://www.cftc.gov/rss.xml",
       "status": "not-modified",
-      "last_success": "2026-12-25T14:13:49Z",
+      "last_success": "2026-12-25T14:53:47Z",
       "items_new": 0
     },
     {
@@ -75,7 +75,7 @@
       "group": null,
       "url": "https://www.coindesk.com/arc/outboundfeeds/rss/",
       "status": "not-modified",
-      "last_success": "2026-12-25T14:13:49Z",
+      "last_success": "2026-12-25T14:53:47Z",
       "items_new": 0
     },
     {
@@ -87,7 +87,7 @@
       "group": null,
       "url": "https://www.theblock.co/rss.xml",
       "status": "not-modified",
-      "last_success": "2026-12-25T14:13:49Z",
+      "last_success": "2026-12-25T14:53:47Z",
       "items_new": 0
     },
     {
@@ -99,7 +99,7 @@
       "group": null,
       "url": "https://cointelegraph.com/rss",
       "status": "ok",
-      "last_success": "2026-12-25T14:13:49Z",
+      "last_success": "2026-12-25T14:53:47Z",
       "items_new": 1
     },
     {
@@ -111,8 +111,8 @@
       "group": null,
       "url": "https://decrypt.co/feed",
       "status": "ok",
-      "last_success": "2026-12-25T14:13:49Z",
-      "items_new": 16
+      "last_success": "2026-12-25T14:53:47Z",
+      "items_new": 15
     },
     {
       "name": "Bitcoin Magazine",
@@ -123,7 +123,7 @@
       "group": null,
       "url": "https://bitcoinmagazine.com/feed",
       "status": "not-modified",
-      "last_success": "2026-12-25T14:13:49Z",
+      "last_success": "2026-12-25T14:53:47Z",
       "items_new": 0
     },
     {
@@ -134,8 +134,8 @@
       "handle": null,
       "group": null,
       "url": "https://cryptoslate.com/feed/",
-      "status": "ok",
-      "last_success": "2026-12-25T14:13:49Z",
+      "status": "not-modified",
+      "last_success": "2026-12-25T14:53:47Z",
       "items_new": 0
     },
     {
@@ -147,8 +147,8 @@
       "group": null,
       "url": "https://openai.com/news/rss.xml",
       "status": "ok",
-      "last_success": "2026-12-25T14:13:49Z",
-      "items_new": 1484
+      "last_success": "2026-12-25T14:53:47Z",
+      "items_new": 1485
     },
     {
       "name": "arXiv cs.CR (crypto)",
@@ -159,7 +159,7 @@
       "group": null,
       "url": "https://export.arxiv.org/api/query?search_query=cat:cs.CR+AND+%28bitcoin+OR+cryptocurrency+OR+blockchain%29&max_results=20&sortBy=submittedDate&sortOrder=descending",
       "status": "ok",
-      "last_success": "2026-12-25T14:13:49Z",
+      "last_success": "2026-12-25T14:53:47Z",
       "items_new": 13
     },
     {
@@ -170,7 +170,7 @@
       "handle": "Coinbase",
       "group": "company",
       "url": "https://fxtwitter.com/Coinbase/feed.xml",
-      "status": "fetch-failed (404)",
+      "status": "fetch-failed (500)",
       "last_success": "2026-12-25T12:33:48Z",
       "items_new": 0
     },
@@ -182,9 +182,9 @@
       "handle": "binance",
       "group": "company",
       "url": "https://fxtwitter.com/binance/feed.xml",
-      "status": "fetch-failed (404)",
-      "last_success": "2026-12-25T12:53:48Z",
-      "items_new": 0
+      "status": "ok",
+      "last_success": "2026-12-25T14:53:47Z",
+      "items_new": 1
     },
     {
       "name": "Ethereum",
@@ -194,7 +194,7 @@
       "handle": "ethereum",
       "group": "company",
       "url": "https://fxtwitter.com/ethereum/feed.xml",
-      "status": "fetch-failed (404)",
+      "status": "fetch-failed (500)",
       "last_success": "2026-12-25T12:15:15Z",
       "items_new": 0
     },
@@ -206,9 +206,9 @@
       "handle": "solana",
       "group": "company",
       "url": "https://fxtwitter.com/solana/feed.xml",
-      "status": "fetch-failed (404)",
-      "last_success": "2026-12-25T13:53:47Z",
-      "items_new": 0
+      "status": "ok",
+      "last_success": "2026-12-25T14:53:47Z",
+      "items_new": 1
     },
     {
       "name": "Ripple",
@@ -218,7 +218,7 @@
       "handle": "Ripple",
       "group": "company",
       "url": "https://fxtwitter.com/Ripple/feed.xml",
-      "status": "fetch-failed (404)",
+      "status": "fetch-failed (500)",
       "last_success": "2026-12-25T13:33:47Z",
       "items_new": 0
     },
@@ -242,7 +242,7 @@
       "handle": "Tesla",
       "group": "company",
       "url": "https://fxtwitter.com/Tesla/feed.xml",
-      "status": "fetch-failed (404)",
+      "status": "fetch-failed (500)",
       "last_success": "2026-12-25T12:15:15Z",
       "items_new": 0
     },
@@ -254,9 +254,9 @@
       "handle": "nvidia",
       "group": "company",
       "url": "https://fxtwitter.com/nvidia/feed.xml",
-      "status": "ok",
-      "last_success": "2026-12-25T14:13:49Z",
-      "items_new": 2
+      "status": "fetch-failed (500)",
+      "last_success": "2026-12-25T14:33:47Z",
+      "items_new": 0
     },
     {
       "name": "AMD",
@@ -266,9 +266,9 @@
       "handle": "AMD",
       "group": "company",
       "url": "https://fxtwitter.com/AMD/feed.xml",
-      "status": "ok",
+      "status": "fetch-failed (500)",
       "last_success": "2026-12-25T14:13:49Z",
-      "items_new": 6
+      "items_new": 0
     },
     {
       "name": "Strategy",
@@ -278,9 +278,9 @@
       "handle": "Strategy",
       "group": "company",
       "url": "https://fxtwitter.com/Strategy/feed.xml",
-      "status": "ok",
+      "status": "fetch-failed (500)",
       "last_success": "2026-12-25T14:13:49Z",
-      "items_new": 5
+      "items_new": 0
     },
     {
       "name": "BlackRock",
@@ -290,9 +290,9 @@
       "handle": "BlackRock",
       "group": "company",
       "url": "https://fxtwitter.com/BlackRock/feed.xml",
-      "status": "ok",
+      "status": "fetch-failed (404)",
       "last_success": "2026-12-25T14:13:49Z",
-      "items_new": 2
+      "items_new": 0
     },
     {
       "name": "Kraken",
@@ -302,9 +302,9 @@
       "handle": "krakenfx",
       "group": "company",
       "url": "https://fxtwitter.com/krakenfx/feed.xml",
-      "status": "ok",
+      "status": "fetch-failed (404)",
       "last_success": "2026-12-25T14:13:49Z",
-      "items_new": 3
+      "items_new": 0
     },
     {
       "name": "Gemini",
@@ -314,9 +314,9 @@
       "handle": "Gemini",
       "group": "company",
       "url": "https://fxtwitter.com/Gemini/feed.xml",
-      "status": "ok",
+      "status": "fetch-failed (404)",
       "last_success": "2026-12-25T14:13:49Z",
-      "items_new": 25
+      "items_new": 0
     },
     {
       "name": "Circle",
@@ -326,9 +326,9 @@
       "handle": "circle",
       "group": "company",
       "url": "https://fxtwitter.com/circle/feed.xml",
-      "status": "ok",
+      "status": "fetch-failed (500)",
       "last_success": "2026-12-25T14:13:49Z",
-      "items_new": 7
+      "items_new": 0
     },
     {
       "name": "Elon Musk",
@@ -339,8 +339,8 @@
       "group": "person",
       "url": "https://fxtwitter.com/elonmusk/feed.xml",
       "status": "ok",
-      "last_success": "2026-12-25T14:13:49Z",
-      "items_new": 25
+      "last_success": "2026-12-25T14:53:47Z",
+      "items_new": 1
     },
     {
       "name": "Vitalik Buterin",
@@ -350,9 +350,9 @@
       "handle": "VitalikButerin",
       "group": "person",
       "url": "https://fxtwitter.com/VitalikButerin/feed.xml",
-      "status": "ok",
-      "last_success": "2026-12-25T14:13:49Z",
-      "items_new": 4
+      "status": "fetch-failed (500)",
+      "last_success": "2026-12-25T14:33:47Z",
+      "items_new": 0
     },
     {
       "name": "CZ (Binance)",
@@ -362,9 +362,9 @@
       "handle": "cz_binance",
       "group": "person",
       "url": "https://fxtwitter.com/cz_binance/feed.xml",
-      "status": "ok",
+      "status": "fetch-failed (404)",
       "last_success": "2026-12-25T14:13:49Z",
-      "items_new": 11
+      "items_new": 0
     },
     {
       "name": "Michael Saylor",
@@ -374,9 +374,9 @@
       "handle": "saylor",
       "group": "person",
       "url": "https://fxtwitter.com/saylor/feed.xml",
-      "status": "ok",
+      "status": "fetch-failed (500)",
       "last_success": "2026-12-25T14:13:49Z",
-      "items_new": 10
+      "items_new": 0
     },
     {
       "name": "Brian Armstrong",
@@ -386,9 +386,9 @@
       "handle": "brian_armstrong",
       "group": "person",
       "url": "https://fxtwitter.com/brian_armstrong/feed.xml",
-      "status": "ok",
+      "status": "fetch-failed (500)",
       "last_success": "2026-12-25T14:13:49Z",
-      "items_new": 6
+      "items_new": 0
     },
     {
       "name": "Paolo Ardoino",
@@ -398,9 +398,9 @@
       "handle": "paoloardoino",
       "group": "person",
       "url": "https://fxtwitter.com/paoloardoino/feed.xml",
-      "status": "ok",
+      "status": "fetch-failed (404)",
       "last_success": "2026-12-25T14:13:49Z",
-      "items_new": 5
+      "items_new": 0
     },
     {
       "name": "Hayden Adams",
@@ -410,9 +410,9 @@
       "handle": "haydenzadams",
       "group": "person",
       "url": "https://fxtwitter.com/haydenzadams/feed.xml",
-      "status": "ok",
+      "status": "fetch-failed (404)",
       "last_success": "2026-12-25T14:13:49Z",
-      "items_new": 1
+      "items_new": 0
     },
     {
       "name": "Donald Trump",
@@ -422,9 +422,9 @@
       "handle": "realDonaldTrump",
       "group": "person",
       "url": "https://fxtwitter.com/realDonaldTrump/feed.xml",
-      "status": "ok",
+      "status": "fetch-failed (404)",
       "last_success": "2026-12-25T14:13:49Z",
-      "items_new": 2
+      "items_new": 0
     },
     {
       "name": "Watcher.Guru",
@@ -434,9 +434,9 @@
       "handle": "WatcherGuru",
       "group": "person",
       "url": "https://fxtwitter.com/WatcherGuru/feed.xml",
-      "status": "ok",
+      "status": "fetch-failed (404)",
       "last_success": "2026-12-25T14:13:49Z",
-      "items_new": 25
+      "items_new": 0
     },
     {
       "name": "Wu Blockchain",
@@ -447,8 +447,8 @@
       "group": "person",
       "url": "https://fxtwitter.com/WuBlockchain/feed.xml",
       "status": "ok",
-      "last_success": "2026-12-25T14:13:49Z",
-      "items_new": 25
+      "last_success": "2026-12-25T14:53:47Z",
+      "items_new": 2
     },
     {
       "name": "US Treasury",
@@ -458,61 +458,21 @@
       "handle": "ustreasury",
       "group": "official",
       "url": "https://fxtwitter.com/ustreasury/feed.xml",
-      "status": "ok",
+      "status": "fetch-failed (404)",
       "last_success": "2026-12-25T14:13:49Z",
-      "items_new": 2
+      "items_new": 0
     }
   ],
   "scorecards": {
     "by_source": {
-      "Watcher.Guru": {
-        "scored": 745,
-        "hits": 51,
-        "against": 11,
-        "reactions": 201,
-        "quiet": 482,
-        "hit_rate": 0.823,
-        "reaction_rate": 0.353,
-        "label": "proven"
-      },
-      "Decrypt": {
-        "scored": 85,
-        "hits": 1,
-        "against": 1,
-        "reactions": 29,
-        "quiet": 54,
-        "hit_rate": 0.5,
-        "reaction_rate": 0.365,
-        "label": "proven"
-      },
-      "Cointelegraph": {
-        "scored": 320,
-        "hits": 27,
-        "against": 3,
-        "reactions": 78,
-        "quiet": 212,
-        "hit_rate": 0.9,
-        "reaction_rate": 0.338,
-        "label": "proven"
-      },
-      "Paolo Ardoino": {
-        "scored": 62,
-        "hits": 7,
-        "against": 0,
-        "reactions": 9,
-        "quiet": 46,
-        "hit_rate": 1.0,
-        "reaction_rate": 0.258,
-        "label": "proven"
-      },
       "NVIDIA": {
-        "scored": 14,
+        "scored": 9,
         "hits": 0,
         "against": 0,
         "reactions": 7,
-        "quiet": 7,
+        "quiet": 2,
         "hit_rate": null,
-        "reaction_rate": 0.5,
+        "reaction_rate": 0.778,
         "label": "unproven"
       },
       "Coinbase": {
@@ -533,6 +493,16 @@
         "quiet": 36,
         "hit_rate": 0.714,
         "reaction_rate": 0.308,
+        "label": "proven"
+      },
+      "Cointelegraph": {
+        "scored": 320,
+        "hits": 26,
+        "against": 3,
+        "reactions": 84,
+        "quiet": 207,
+        "hit_rate": 0.897,
+        "reaction_rate": 0.353,
         "label": "proven"
       },
       "Binance": {
@@ -576,13 +546,13 @@
         "label": "proven"
       },
       "Gemini": {
-        "scored": 164,
+        "scored": 171,
         "hits": 0,
         "against": 0,
         "reactions": 57,
-        "quiet": 107,
+        "quiet": 114,
         "hit_rate": null,
-        "reaction_rate": 0.348,
+        "reaction_rate": 0.333,
         "label": "proven"
       },
       "Circle": {
@@ -615,6 +585,16 @@
         "reaction_rate": 0.0,
         "label": "unproven"
       },
+      "Watcher.Guru": {
+        "scored": 740,
+        "hits": 51,
+        "against": 11,
+        "reactions": 199,
+        "quiet": 479,
+        "hit_rate": 0.823,
+        "reaction_rate": 0.353,
+        "label": "proven"
+      },
       "AMD": {
         "scored": 63,
         "hits": 3,
@@ -646,23 +626,23 @@
         "label": "proven"
       },
       "CryptoSlate": {
-        "scored": 242,
+        "scored": 244,
         "hits": 8,
-        "against": 2,
+        "against": 3,
         "reactions": 52,
-        "quiet": 180,
-        "hit_rate": 0.8,
-        "reaction_rate": 0.256,
+        "quiet": 181,
+        "hit_rate": 0.727,
+        "reaction_rate": 0.258,
         "label": "proven"
       },
       "Wu Blockchain": {
-        "scored": 367,
+        "scored": 368,
         "hits": 34,
         "against": 3,
-        "reactions": 48,
+        "reactions": 49,
         "quiet": 282,
         "hit_rate": 0.919,
-        "reaction_rate": 0.232,
+        "reaction_rate": 0.234,
         "label": "proven"
       },
       "Elon Musk": {
@@ -673,6 +653,16 @@
         "quiet": 978,
         "hit_rate": 0.933,
         "reaction_rate": 0.224,
+        "label": "proven"
+      },
+      "Decrypt": {
+        "scored": 71,
+        "hits": 1,
+        "against": 1,
+        "reactions": 26,
+        "quiet": 43,
+        "hit_rate": 0.5,
+        "reaction_rate": 0.394,
         "label": "proven"
       },
       "Michael Saylor": {
@@ -705,14 +695,24 @@
         "reaction_rate": 0.0,
         "label": "unproven"
       },
-      "Hayden Adams": {
-        "scored": 21,
-        "hits": 0,
+      "Paolo Ardoino": {
+        "scored": 55,
+        "hits": 7,
         "against": 0,
         "reactions": 8,
-        "quiet": 13,
+        "quiet": 40,
+        "hit_rate": 1.0,
+        "reaction_rate": 0.273,
+        "label": "proven"
+      },
+      "Hayden Adams": {
+        "scored": 28,
+        "hits": 0,
+        "against": 0,
+        "reactions": 10,
+        "quiet": 18,
         "hit_rate": null,
-        "reaction_rate": 0.381,
+        "reaction_rate": 0.357,
         "label": "proven"
       },
       "Brian Armstrong": {
@@ -764,27 +764,37 @@
         "hit_rate": null,
         "reaction_rate": 0.0,
         "label": "unproven"
+      },
+      "US Treasury": {
+        "scored": 14,
+        "hits": 0,
+        "against": 0,
+        "reactions": 12,
+        "quiet": 2,
+        "hit_rate": null,
+        "reaction_rate": 0.857,
+        "label": "unproven"
       }
     },
     "by_category": {
       "other": {
-        "scored": 3629,
+        "scored": 3628,
         "hits": 112,
-        "against": 35,
-        "reactions": 867,
-        "quiet": 2615,
-        "hit_rate": 0.762,
-        "reaction_rate": 0.279,
+        "against": 36,
+        "reactions": 875,
+        "quiet": 2605,
+        "hit_rate": 0.757,
+        "reaction_rate": 0.282,
         "label": "proven"
       },
       "exchange": {
-        "scored": 559,
-        "hits": 31,
+        "scored": 560,
+        "hits": 30,
         "against": 1,
-        "reactions": 109,
-        "quiet": 418,
-        "hit_rate": 0.969,
-        "reaction_rate": 0.252,
+        "reactions": 116,
+        "quiet": 413,
+        "hit_rate": 0.968,
+        "reaction_rate": 0.263,
         "label": "proven"
       },
       "etf": {
@@ -840,63 +850,43 @@
     },
     "by_rule": {
       "scope:market-wide": {
-        "scored": 4572,
-        "hits": 150,
+        "scored": 4569,
+        "hits": 149,
         "against": 35,
-        "reactions": 1056,
-        "quiet": 3331,
-        "hit_rate": 0.811,
-        "reaction_rate": 0.271,
+        "reactions": 1070,
+        "quiet": 3315,
+        "hit_rate": 0.81,
+        "reaction_rate": 0.274,
         "label": "proven"
       },
       "cat:other:default": {
-        "scored": 3629,
+        "scored": 3628,
         "hits": 112,
-        "against": 35,
-        "reactions": 867,
-        "quiet": 2615,
-        "hit_rate": 0.762,
-        "reaction_rate": 0.279,
+        "against": 36,
+        "reactions": 875,
+        "quiet": 2605,
+        "hit_rate": 0.757,
+        "reaction_rate": 0.282,
         "label": "proven"
       },
       "dir:unrated:no-wording-match": {
-        "scored": 4132,
+        "scored": 4130,
         "hits": 0,
         "against": 0,
-        "reactions": 1124,
-        "quiet": 3008,
+        "reactions": 1133,
+        "quiet": 2997,
         "hit_rate": null,
-        "reaction_rate": 0.272,
-        "label": "proven"
-      },
-      "cat:exchange:exchange": {
-        "scored": 58,
-        "hits": 15,
-        "against": 0,
-        "reactions": 18,
-        "quiet": 25,
-        "hit_rate": 1.0,
-        "reaction_rate": 0.569,
-        "label": "proven"
-      },
-      "dir:bearish:hack": {
-        "scored": 106,
-        "hits": 18,
-        "against": 2,
-        "reactions": 0,
-        "quiet": 86,
-        "hit_rate": 0.9,
-        "reaction_rate": 0.189,
+        "reaction_rate": 0.274,
         "label": "proven"
       },
       "coin:BTC:bitcoin": {
-        "scored": 253,
+        "scored": 255,
         "hits": 18,
-        "against": 8,
+        "against": 9,
         "reactions": 47,
-        "quiet": 180,
-        "hit_rate": 0.692,
-        "reaction_rate": 0.289,
+        "quiet": 181,
+        "hit_rate": 0.667,
+        "reaction_rate": 0.29,
         "label": "proven"
       },
       "coin:ETH:ethereum": {
@@ -920,13 +910,13 @@
         "label": "proven"
       },
       "cat:exchange:coinbase": {
-        "scored": 167,
+        "scored": 175,
         "hits": 16,
         "against": 0,
-        "reactions": 23,
-        "quiet": 128,
+        "reactions": 30,
+        "quiet": 129,
         "hit_rate": 1.0,
-        "reaction_rate": 0.234,
+        "reaction_rate": 0.263,
         "label": "proven"
       },
       "dir:bullish:bullish": {
@@ -1007,6 +997,16 @@
         "quiet": 41,
         "hit_rate": 0.9,
         "reaction_rate": 0.349,
+        "label": "proven"
+      },
+      "dir:bearish:hack": {
+        "scored": 99,
+        "hits": 17,
+        "against": 2,
+        "reactions": 0,
+        "quiet": 80,
+        "hit_rate": 0.895,
+        "reaction_rate": 0.192,
         "label": "proven"
       },
       "coin:XRP:xrp": {
@@ -1140,13 +1140,13 @@
         "label": "proven"
       },
       "coin:ETH:eth": {
-        "scored": 24,
+        "scored": 25,
         "hits": 6,
         "against": 2,
-        "reactions": 2,
+        "reactions": 3,
         "quiet": 14,
         "hit_rate": 0.75,
-        "reaction_rate": 0.417,
+        "reaction_rate": 0.44,
         "label": "proven"
       },
       "dir:bullish:gains?": {
@@ -1178,6 +1178,16 @@
         "hit_rate": 0.5,
         "reaction_rate": 0.4,
         "label": "unproven"
+      },
+      "cat:exchange:exchange": {
+        "scored": 51,
+        "hits": 14,
+        "against": 0,
+        "reactions": 18,
+        "quiet": 19,
+        "hit_rate": 1.0,
+        "reaction_rate": 0.627,
+        "label": "proven"
       },
       "dir:bearish:sues": {
         "scored": 21,
@@ -1250,13 +1260,13 @@
         "label": "unproven"
       },
       "dir:bullish:rises?": {
-        "scored": 23,
+        "scored": 25,
         "hits": 4,
-        "against": 8,
+        "against": 9,
         "reactions": 0,
-        "quiet": 11,
-        "hit_rate": 0.333,
-        "reaction_rate": 0.522,
+        "quiet": 12,
+        "hit_rate": 0.308,
+        "reaction_rate": 0.52,
         "label": "proven"
       },
       "dir:bullish:climbs?": {
@@ -1648,22 +1658,184 @@
         "hit_rate": null,
         "reaction_rate": 0.0,
         "label": "unproven"
+      },
+      "dir:mixed:bull=gains?|bear=exploit": {
+        "scored": 7,
+        "hits": 0,
+        "against": 0,
+        "reactions": 6,
+        "quiet": 1,
+        "hit_rate": null,
+        "reaction_rate": 0.857,
+        "label": "unproven"
       }
     }
   },
   "lead_items": [
     "a00a0cf4b8537bef",
-    "a3b6a93d95d18b7e",
-    "cc179a429e70ad55",
     "fcb0f3cf3db8e449",
     "9084ae0c8c37e3b6",
     "1c7d7d3fe0a87d09",
     "36afba22e3ca2837",
     "2a88f192a8b3e095",
     "43b9e46de8a46875",
-    "d1f5042e6de0bae9"
+    "d1f5042e6de0bae9",
+    "1df22492c6c0fd56",
+    "76598963793718fc"
   ],
   "items": [
+    {
+      "id": "3a6f672fd571cc44",
+      "title": "Coinbase Chief Security Officer Jeff Lunglhofer further disclosed that the incident stemmed from a deposit processing bug that was exploite\u2026",
+      "url": "https://x.com/WuBlockchain/status/2136472431992905815",
+      "image": null,
+      "source": "Wu Blockchain",
+      "sources": [
+        "Wu Blockchain"
+      ],
+      "tier": "social",
+      "kind": "post",
+      "group": "person",
+      "handle": "WuBlockchain",
+      "source_id": "fx-wublockchain",
+      "published_at": "2026-12-25T14:41:36Z",
+      "published_et": "2026-12-25 14:41 UTC",
+      "coins": [
+        "BTC",
+        "ETH",
+        "SOL",
+        "XRP",
+        "DOGE",
+        "HYPE",
+        "BNB"
+      ],
+      "market_wide": true,
+      "category": "exchange",
+      "direction": "unrated",
+      "rules": [
+        "scope:market-wide",
+        "cat:exchange:coinbase",
+        "dir:unrated:no-wording-match"
+      ],
+      "rank_score": 0.593,
+      "source_score": {
+        "label": "proven",
+        "scored": 368,
+        "hit_rate": 0.919,
+        "reaction_rate": 0.234
+      }
+    },
+    {
+      "id": "51ff8c4107c245ef",
+      "title": "Coinbase exploited for more than $80 million through deposit-processing bug",
+      "url": "https://www.coindesk.com/business/2026/12/25/coinbase-exploited-for-usd80-million",
+      "image": "https://cdn.sanity.io/images/s3y3vcno/production/95065965bd9d8b2fdbe8c67714967407854d20e5-1920x1280.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip",
+      "source": "CoinDesk",
+      "sources": [
+        "CoinDesk"
+      ],
+      "tier": 2,
+      "kind": "article",
+      "group": "outlet",
+      "handle": null,
+      "source_id": "coindesk",
+      "published_at": "2026-12-25T14:24:30Z",
+      "published_et": "2026-12-25 14:24 UTC",
+      "coins": [
+        "BTC",
+        "ETH",
+        "SOL",
+        "XRP",
+        "DOGE",
+        "HYPE",
+        "BNB"
+      ],
+      "market_wide": true,
+      "category": "exchange",
+      "direction": "unrated",
+      "rules": [
+        "scope:market-wide",
+        "cat:exchange:coinbase",
+        "dir:unrated:no-wording-match"
+      ],
+      "rank_score": 0.383,
+      "source_score": {
+        "label": "proven",
+        "scored": 80,
+        "hit_rate": 0.5,
+        "reaction_rate": 0.188
+      }
+    },
+    {
+      "id": "e1e2b2e57c5102d4",
+      "title": "Exclusive: Companies under Huobi founder Li Lin initiate layoffs Companies under Huobi founder Lin Li\u2019s family office, including UMX, have \u2026",
+      "url": "https://x.com/WuBlockchain/status/2136466378282660119",
+      "image": "https://pbs.twimg.com/media/HaZA1IFawAEhdEs.png?name=orig",
+      "source": "Wu Blockchain",
+      "sources": [
+        "Wu Blockchain"
+      ],
+      "tier": "social",
+      "kind": "post",
+      "group": "person",
+      "handle": "WuBlockchain",
+      "source_id": "fx-wublockchain",
+      "published_at": "2026-12-25T14:17:32Z",
+      "published_et": "2026-12-25 14:17 UTC",
+      "coins": [
+        "BTC"
+      ],
+      "market_wide": false,
+      "category": "etf",
+      "direction": "unrated",
+      "rules": [
+        "coin:BTC:bitcoin",
+        "cat:etf:etf",
+        "dir:unrated:no-wording-match"
+      ],
+      "rank_score": 0.593,
+      "source_score": {
+        "label": "proven",
+        "scored": 368,
+        "hit_rate": 0.919,
+        "reaction_rate": 0.234
+      }
+    },
+    {
+      "id": "91803fe42125aaf2",
+      "title": "Markets never closed on Solana \ud83c\udf84\ud83c\udf84\ud83c\udf84",
+      "url": "https://x.com/solana/status/2136464381550776560",
+      "image": null,
+      "source": "Solana",
+      "sources": [
+        "Solana"
+      ],
+      "tier": "social",
+      "kind": "post",
+      "group": "company",
+      "handle": "solana",
+      "source_id": "fx-solana",
+      "published_at": "2026-12-25T14:09:36Z",
+      "published_et": "2026-12-25 14:09 UTC",
+      "coins": [
+        "SOL"
+      ],
+      "market_wide": false,
+      "category": "other",
+      "direction": "unrated",
+      "rules": [
+        "coin:SOL:solana",
+        "cat:other:default",
+        "dir:unrated:no-wording-match"
+      ],
+      "rank_score": 0.64,
+      "source_score": {
+        "label": "proven",
+        "scored": 230,
+        "hit_rate": 1.0,
+        "reaction_rate": 0.187
+      }
+    },
     {
       "id": "df8251937285ba7e",
       "title": "Source: https://www.cnbc.com/2026/12/24/uae-spy-sheikh-trump-world-liberty-crypto-bank.html",
@@ -1697,12 +1869,12 @@
         "cat:other:default",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.598,
+      "rank_score": 0.599,
       "source_score": {
         "label": "proven",
-        "scored": 367,
+        "scored": 368,
         "hit_rate": 0.919,
-        "reaction_rate": 0.232
+        "reaction_rate": 0.234
       }
     },
     {
@@ -1738,12 +1910,12 @@
         "cat:other:default",
         "dir:bullish:approv"
       ],
-      "rank_score": 0.59,
+      "rank_score": 0.591,
       "source_score": {
         "label": "proven",
-        "scored": 367,
+        "scored": 368,
         "hit_rate": 0.919,
-        "reaction_rate": 0.232
+        "reaction_rate": 0.234
       }
     },
     {
@@ -1776,9 +1948,85 @@
       "rank_score": 0.374,
       "source_score": {
         "label": "proven",
-        "scored": 85,
+        "scored": 71,
         "hit_rate": 0.5,
-        "reaction_rate": 0.365
+        "reaction_rate": 0.394
+      }
+    },
+    {
+      "id": "b94098efbe6d7998",
+      "title": "Bitcoin: The Fed Stole Christmas",
+      "url": "https://bitcoinmagazine.com/videos/bitcoin-the-fed-stole-christmas",
+      "image": "https://img.youtube.com/vi/HZxDYo7v8Co/hqdefault.jpg",
+      "source": "Bitcoin Magazine",
+      "sources": [
+        "Bitcoin Magazine"
+      ],
+      "tier": 3,
+      "kind": "article",
+      "group": "outlet",
+      "handle": null,
+      "source_id": "bitcoin-magazine",
+      "published_at": "2026-12-25T14:00:05Z",
+      "published_et": "2026-12-25 14:00 UTC",
+      "coins": [
+        "BTC"
+      ],
+      "market_wide": false,
+      "category": "macro",
+      "direction": "unrated",
+      "rules": [
+        "coin:BTC:bitcoin",
+        "cat:macro:federal reserve",
+        "dir:unrated:no-wording-match"
+      ],
+      "rank_score": 0.464,
+      "source_score": {
+        "label": "proven",
+        "scored": 52,
+        "hit_rate": 0.714,
+        "reaction_rate": 0.308
+      }
+    },
+    {
+      "id": "7fb425b9b5cb0eee",
+      "title": "Show me your Christmas tree\ud83c\udf32 \u2b1c\u2b1c\u2b1c\u2b1c\ud83c\udf1f\u2b1c\u2b1c\u2b1c\u2b1c \u2b1c\u2b1c\u2b1c\u2b1c\ud83d\udfe9\u2b1c\u2b1c\u2b1c\u2b1c \u2b1c\u2b1c\u2b1c\ud83d\udfe9\ud83d\udfe9\ud83d\udfe8\u2b1c\u2b1c\u2b1c \u2b1c\u2b1c\u2b1c\ud83d\udfe8\ud83d\udfe9\ud83d\udfe9\u2b1c\u2b1c\u2b1c \u2b1c\u2b1c\ud83d\udfe9\ud83d\udfe9\u2b1b\ud83d\udfe9\ud83d\udfe9\u2b1c\u2b1c \u2b1c\u2b1c\ud83d\udfe9\ud83d\udfe8\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\u2b1c\u2b1c \u2b1c\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe9\ud83d\udfe8\ud83d\udfe9\ud83d\udfe9\u2b1c \u2b1c\ud83d\udfe9\ud83d\udfe8\ud83d\udfe9\u2b1b\ud83d\udfe9\ud83d\udfe8\ud83d\udfe9\u2b1c\u2026",
+      "url": "https://x.com/binance/status/2136461980164595832",
+      "image": null,
+      "source": "Binance",
+      "sources": [
+        "Binance"
+      ],
+      "tier": "social",
+      "kind": "post",
+      "group": "company",
+      "handle": "binance",
+      "source_id": "fx-binance",
+      "published_at": "2026-12-25T14:00:04Z",
+      "published_et": "2026-12-25 14:00 UTC",
+      "coins": [
+        "BTC",
+        "ETH",
+        "SOL",
+        "XRP",
+        "DOGE",
+        "HYPE",
+        "BNB"
+      ],
+      "market_wide": true,
+      "category": "other",
+      "direction": "unrated",
+      "rules": [
+        "scope:market-wide",
+        "cat:other:default",
+        "dir:unrated:no-wording-match"
+      ],
+      "rank_score": 0.14,
+      "source_score": {
+        "label": "proven",
+        "scored": 379,
+        "hit_rate": 0.0,
+        "reaction_rate": 0.172
       }
     },
     {
@@ -1814,12 +2062,12 @@
         "cat:other:default",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.277,
+      "rank_score": 0.279,
       "source_score": {
         "label": "unproven",
-        "scored": 0,
+        "scored": 14,
         "hit_rate": null,
-        "reaction_rate": null
+        "reaction_rate": 0.857
       }
     },
     {
@@ -1855,12 +2103,12 @@
         "cat:other:default",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.277,
+      "rank_score": 0.279,
       "source_score": {
         "label": "unproven",
-        "scored": 0,
+        "scored": 14,
         "hit_rate": null,
-        "reaction_rate": null
+        "reaction_rate": 0.857
       }
     },
     {
@@ -1896,12 +2144,12 @@
         "cat:exchange:coinbase",
         "dir:mixed:bull=gains?|bear=exploit"
       ],
-      "rank_score": 0.576,
+      "rank_score": 0.581,
       "source_score": {
         "label": "proven",
         "scored": 320,
-        "hit_rate": 0.9,
-        "reaction_rate": 0.338
+        "hit_rate": 0.897,
+        "reaction_rate": 0.353
       }
     },
     {
@@ -1931,12 +2179,12 @@
         "cat:other:default",
         "dir:bullish:rises?"
       ],
-      "rank_score": 0.561,
+      "rank_score": 0.525,
       "source_score": {
         "label": "proven",
-        "scored": 242,
-        "hit_rate": 0.8,
-        "reaction_rate": 0.256
+        "scored": 244,
+        "hit_rate": 0.727,
+        "reaction_rate": 0.258
       }
     },
     {
@@ -1966,12 +2214,12 @@
         "cat:exchange:coinbase",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.599,
+      "rank_score": 0.607,
       "source_score": {
         "label": "proven",
-        "scored": 367,
+        "scored": 368,
         "hit_rate": 0.919,
-        "reaction_rate": 0.232
+        "reaction_rate": 0.234
       }
     },
     {
@@ -2007,10 +2255,10 @@
         "cat:exchange:coinbase",
         "dir:bearish:hack"
       ],
-      "rank_score": 0.532,
+      "rank_score": 0.538,
       "source_score": {
         "label": "proven",
-        "scored": 745,
+        "scored": 740,
         "hit_rate": 0.823,
         "reaction_rate": 0.353
       }
@@ -2048,7 +2296,7 @@
         "cat:other:default",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.388,
+      "rank_score": 0.39,
       "source_score": {
         "label": "proven",
         "scored": 26,
@@ -2124,12 +2372,12 @@
         "cat:exchange:coinbase",
         "dir:bearish:hack"
       ],
-      "rank_score": 0.593,
+      "rank_score": 0.6,
       "source_score": {
         "label": "proven",
-        "scored": 367,
+        "scored": 368,
         "hit_rate": 0.919,
-        "reaction_rate": 0.232
+        "reaction_rate": 0.234
       }
     },
     {
@@ -2165,12 +2413,12 @@
         "cat:regulation:regulator",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.521,
+      "rank_score": 0.485,
       "source_score": {
         "label": "proven",
-        "scored": 242,
-        "hit_rate": 0.8,
-        "reaction_rate": 0.256
+        "scored": 244,
+        "hit_rate": 0.727,
+        "reaction_rate": 0.258
       }
     },
     {
@@ -2243,12 +2491,12 @@
         "cat:exchange:coinbase",
         "dir:bearish:outflows?"
       ],
-      "rank_score": 0.586,
+      "rank_score": 0.592,
       "source_score": {
         "label": "proven",
-        "scored": 367,
+        "scored": 368,
         "hit_rate": 0.919,
-        "reaction_rate": 0.232
+        "reaction_rate": 0.234
       }
     },
     {
@@ -2284,12 +2532,12 @@
         "cat:other:default",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.598,
+      "rank_score": 0.599,
       "source_score": {
         "label": "proven",
-        "scored": 367,
+        "scored": 368,
         "hit_rate": 0.919,
-        "reaction_rate": 0.232
+        "reaction_rate": 0.234
       }
     },
     {
@@ -2319,12 +2567,12 @@
         "cat:exchange:coinbase",
         "dir:bearish:hack"
       ],
-      "rank_score": 0.593,
+      "rank_score": 0.6,
       "source_score": {
         "label": "proven",
-        "scored": 367,
+        "scored": 368,
         "hit_rate": 0.919,
-        "reaction_rate": 0.232
+        "reaction_rate": 0.234
       }
     },
     {
@@ -2395,7 +2643,7 @@
         "cat:exchange:binance",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.12,
+      "rank_score": 0.123,
       "source_score": {
         "label": "proven",
         "scored": 379,
@@ -2436,7 +2684,7 @@
         "cat:other:default",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.315,
+      "rank_score": 0.317,
       "source_score": {
         "label": "proven",
         "scored": 99,
@@ -2480,12 +2728,12 @@
         "cat:other:default",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.312,
+      "rank_score": 0.306,
       "source_score": {
         "label": "proven",
-        "scored": 164,
+        "scored": 171,
         "hit_rate": null,
-        "reaction_rate": 0.348
+        "reaction_rate": 0.333
       }
     },
     {
@@ -2515,7 +2763,7 @@
         "cat:other:default",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.639,
+      "rank_score": 0.64,
       "source_score": {
         "label": "proven",
         "scored": 230,
@@ -2556,12 +2804,12 @@
         "cat:other:default",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.598,
+      "rank_score": 0.599,
       "source_score": {
         "label": "proven",
-        "scored": 367,
+        "scored": 368,
         "hit_rate": 0.919,
-        "reaction_rate": 0.232
+        "reaction_rate": 0.234
       }
     },
     {
@@ -2595,8 +2843,8 @@
       "source_score": {
         "label": "proven",
         "scored": 320,
-        "hit_rate": 0.9,
-        "reaction_rate": 0.338
+        "hit_rate": 0.897,
+        "reaction_rate": 0.353
       }
     },
     {
@@ -2667,12 +2915,12 @@
         "cat:etf:etfs",
         "dir:mixed:bull=inflows?|bear=outflows?"
       ],
-      "rank_score": 0.57,
+      "rank_score": 0.568,
       "source_score": {
         "label": "proven",
         "scored": 320,
-        "hit_rate": 0.9,
-        "reaction_rate": 0.338
+        "hit_rate": 0.897,
+        "reaction_rate": 0.353
       }
     },
     {
@@ -2708,12 +2956,12 @@
         "cat:other:default",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.538,
+      "rank_score": 0.503,
       "source_score": {
         "label": "proven",
-        "scored": 242,
-        "hit_rate": 0.8,
-        "reaction_rate": 0.256
+        "scored": 244,
+        "hit_rate": 0.727,
+        "reaction_rate": 0.258
       }
     },
     {
@@ -2743,12 +2991,12 @@
         "cat:other:default",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.314,
+      "rank_score": 0.307,
       "source_score": {
         "label": "proven",
-        "scored": 164,
+        "scored": 171,
         "hit_rate": null,
-        "reaction_rate": 0.348
+        "reaction_rate": 0.333
       }
     },
     {
@@ -2784,7 +3032,7 @@
         "cat:exchange:binance",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.12,
+      "rank_score": 0.123,
       "source_score": {
         "label": "proven",
         "scored": 379,
@@ -2825,7 +3073,7 @@
         "cat:regulation:court",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.114,
+      "rank_score": 0.115,
       "source_score": {
         "label": "proven",
         "scored": 379,
@@ -2860,10 +3108,10 @@
         "cat:other:default",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.551,
+      "rank_score": 0.552,
       "source_score": {
         "label": "proven",
-        "scored": 745,
+        "scored": 740,
         "hit_rate": 0.823,
         "reaction_rate": 0.353
       }
@@ -2901,7 +3149,7 @@
         "cat:other:default",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.209,
+      "rank_score": 0.21,
       "source_score": {
         "label": "proven",
         "scored": 64,
@@ -2971,7 +3219,7 @@
         "cat:other:default",
         "dir:mixed:bull=climbs?|bear=slides?"
       ],
-      "rank_score": 0.391,
+      "rank_score": 0.392,
       "source_score": {
         "label": "proven",
         "scored": 80,
@@ -3012,7 +3260,7 @@
         "cat:exchange:binance",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.12,
+      "rank_score": 0.123,
       "source_score": {
         "label": "proven",
         "scored": 379,
@@ -3053,10 +3301,10 @@
         "cat:other:default",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.55,
+      "rank_score": 0.551,
       "source_score": {
         "label": "proven",
-        "scored": 745,
+        "scored": 740,
         "hit_rate": 0.823,
         "reaction_rate": 0.353
       }
@@ -3094,7 +3342,7 @@
         "cat:other:default",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.209,
+      "rank_score": 0.21,
       "source_score": {
         "label": "proven",
         "scored": 64,
@@ -3135,10 +3383,10 @@
         "cat:other:default",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.55,
+      "rank_score": 0.551,
       "source_score": {
         "label": "proven",
-        "scored": 745,
+        "scored": 740,
         "hit_rate": 0.823,
         "reaction_rate": 0.353
       }
@@ -3175,9 +3423,9 @@
       "rank_score": 0.578,
       "source_score": {
         "label": "proven",
-        "scored": 367,
+        "scored": 368,
         "hit_rate": 0.919,
-        "reaction_rate": 0.232
+        "reaction_rate": 0.234
       }
     },
     {
@@ -3207,12 +3455,12 @@
         "cat:etf:etf",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.585,
+      "rank_score": 0.586,
       "source_score": {
         "label": "proven",
-        "scored": 367,
+        "scored": 368,
         "hit_rate": 0.919,
-        "reaction_rate": 0.232
+        "reaction_rate": 0.234
       }
     },
     {
@@ -3248,7 +3496,7 @@
         "cat:other:default",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.605,
+      "rank_score": 0.606,
       "source_score": {
         "label": "proven",
         "scored": 1260,
@@ -3289,7 +3537,7 @@
         "cat:other:default",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.605,
+      "rank_score": 0.606,
       "source_score": {
         "label": "proven",
         "scored": 1260,
@@ -3324,10 +3572,10 @@
         "cat:other:default",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.551,
+      "rank_score": 0.552,
       "source_score": {
         "label": "proven",
-        "scored": 745,
+        "scored": 740,
         "hit_rate": 0.823,
         "reaction_rate": 0.353
       }
@@ -3365,7 +3613,7 @@
         "cat:other:default",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.605,
+      "rank_score": 0.606,
       "source_score": {
         "label": "proven",
         "scored": 1260,
@@ -3406,7 +3654,7 @@
         "cat:other:default",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.638,
+      "rank_score": 0.64,
       "source_score": {
         "label": "proven",
         "scored": 230,
@@ -3444,9 +3692,9 @@
       "rank_score": 0.591,
       "source_score": {
         "label": "proven",
-        "scored": 367,
+        "scored": 368,
         "hit_rate": 0.919,
-        "reaction_rate": 0.232
+        "reaction_rate": 0.234
       }
     },
     {
@@ -3482,7 +3730,7 @@
         "cat:exchange:binance",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.12,
+      "rank_score": 0.123,
       "source_score": {
         "label": "proven",
         "scored": 379,
@@ -3517,7 +3765,7 @@
         "cat:exchange:coinbase",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.629,
+      "rank_score": 0.634,
       "source_score": {
         "label": "proven",
         "scored": 230,
@@ -3558,12 +3806,12 @@
         "cat:other:default",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.598,
+      "rank_score": 0.599,
       "source_score": {
         "label": "proven",
-        "scored": 367,
+        "scored": 368,
         "hit_rate": 0.919,
-        "reaction_rate": 0.232
+        "reaction_rate": 0.234
       }
     },
     {
@@ -3599,12 +3847,12 @@
         "cat:other:default",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.598,
+      "rank_score": 0.599,
       "source_score": {
         "label": "proven",
-        "scored": 367,
+        "scored": 368,
         "hit_rate": 0.919,
-        "reaction_rate": 0.232
+        "reaction_rate": 0.234
       }
     },
     {
@@ -3640,7 +3888,7 @@
         "cat:other:default",
         "dir:bullish:gains?"
       ],
-      "rank_score": 0.635,
+      "rank_score": 0.636,
       "source_score": {
         "label": "proven",
         "scored": 142,
@@ -3685,8 +3933,8 @@
       "source_score": {
         "label": "proven",
         "scored": 320,
-        "hit_rate": 0.9,
-        "reaction_rate": 0.338
+        "hit_rate": 0.897,
+        "reaction_rate": 0.353
       }
     },
     {
@@ -3718,12 +3966,12 @@
         "cat:other:default",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.306,
+      "rank_score": 0.3,
       "source_score": {
         "label": "proven",
-        "scored": 164,
+        "scored": 171,
         "hit_rate": null,
-        "reaction_rate": 0.348
+        "reaction_rate": 0.333
       }
     },
     {
@@ -3759,7 +4007,7 @@
         "cat:regulation:congress",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.558,
+      "rank_score": 0.559,
       "source_score": {
         "label": "proven",
         "scored": 1260,
@@ -3800,7 +4048,7 @@
         "cat:other:default",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.605,
+      "rank_score": 0.606,
       "source_score": {
         "label": "proven",
         "scored": 1260,
@@ -3841,7 +4089,7 @@
         "cat:other:default",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.605,
+      "rank_score": 0.606,
       "source_score": {
         "label": "proven",
         "scored": 1260,
@@ -3882,7 +4130,7 @@
         "cat:other:default",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.605,
+      "rank_score": 0.606,
       "source_score": {
         "label": "proven",
         "scored": 1260,
@@ -3923,7 +4171,7 @@
         "cat:other:default",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.605,
+      "rank_score": 0.606,
       "source_score": {
         "label": "proven",
         "scored": 1260,
@@ -3964,7 +4212,7 @@
         "cat:other:default",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.605,
+      "rank_score": 0.606,
       "source_score": {
         "label": "proven",
         "scored": 1260,
@@ -4005,7 +4253,7 @@
         "cat:other:default",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.605,
+      "rank_score": 0.606,
       "source_score": {
         "label": "proven",
         "scored": 1260,
@@ -4046,7 +4294,7 @@
         "cat:other:default",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.605,
+      "rank_score": 0.606,
       "source_score": {
         "label": "proven",
         "scored": 1260,
@@ -4087,12 +4335,12 @@
         "cat:other:default",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.598,
+      "rank_score": 0.599,
       "source_score": {
         "label": "proven",
-        "scored": 367,
+        "scored": 368,
         "hit_rate": 0.919,
-        "reaction_rate": 0.232
+        "reaction_rate": 0.234
       }
     },
     {
@@ -4128,7 +4376,7 @@
         "cat:other:default",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.138,
+      "rank_score": 0.14,
       "source_score": {
         "label": "proven",
         "scored": 379,
@@ -4163,12 +4411,12 @@
         "cat:market_structure:options expiry",
         "dir:bullish:rises?"
       ],
-      "rank_score": 0.668,
+      "rank_score": 0.631,
       "source_score": {
         "label": "proven",
-        "scored": 242,
-        "hit_rate": 0.8,
-        "reaction_rate": 0.256
+        "scored": 244,
+        "hit_rate": 0.727,
+        "reaction_rate": 0.258
       }
     },
     {
@@ -4204,7 +4452,7 @@
         "cat:exchange:coinbase",
         "dir:bullish:launch"
       ],
-      "rank_score": 0.624,
+      "rank_score": 0.629,
       "source_score": {
         "label": "proven",
         "scored": 98,
@@ -4245,7 +4493,7 @@
         "cat:other:default",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.605,
+      "rank_score": 0.606,
       "source_score": {
         "label": "proven",
         "scored": 1260,
@@ -4286,10 +4534,10 @@
         "cat:other:default",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.55,
+      "rank_score": 0.551,
       "source_score": {
         "label": "proven",
-        "scored": 745,
+        "scored": 740,
         "hit_rate": 0.823,
         "reaction_rate": 0.353
       }
@@ -4321,12 +4569,12 @@
         "cat:etf:etf",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.524,
+      "rank_score": 0.488,
       "source_score": {
         "label": "proven",
-        "scored": 242,
-        "hit_rate": 0.8,
-        "reaction_rate": 0.256
+        "scored": 244,
+        "hit_rate": 0.727,
+        "reaction_rate": 0.258
       }
     },
     {
@@ -4356,12 +4604,12 @@
         "cat:other:default",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.314,
+      "rank_score": 0.307,
       "source_score": {
         "label": "proven",
-        "scored": 164,
+        "scored": 171,
         "hit_rate": null,
-        "reaction_rate": 0.348
+        "reaction_rate": 0.333
       }
     },
     {
@@ -4397,10 +4645,10 @@
         "cat:other:default",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.55,
+      "rank_score": 0.551,
       "source_score": {
         "label": "proven",
-        "scored": 745,
+        "scored": 740,
         "hit_rate": 0.823,
         "reaction_rate": 0.353
       }
@@ -4438,7 +4686,7 @@
         "cat:other:default",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.605,
+      "rank_score": 0.606,
       "source_score": {
         "label": "proven",
         "scored": 1260,
@@ -4479,7 +4727,7 @@
         "cat:other:default",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.605,
+      "rank_score": 0.606,
       "source_score": {
         "label": "proven",
         "scored": 1260,
@@ -4520,7 +4768,7 @@
         "cat:other:default",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.305,
+      "rank_score": 0.306,
       "source_score": {
         "label": "proven",
         "scored": 105,
@@ -4555,7 +4803,7 @@
         "cat:other:default",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.639,
+      "rank_score": 0.64,
       "source_score": {
         "label": "proven",
         "scored": 230,
@@ -4596,7 +4844,7 @@
         "cat:other:default",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.605,
+      "rank_score": 0.606,
       "source_score": {
         "label": "proven",
         "scored": 1260,
@@ -4637,7 +4885,7 @@
         "cat:other:default",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.605,
+      "rank_score": 0.606,
       "source_score": {
         "label": "proven",
         "scored": 1260,
@@ -4672,12 +4920,12 @@
         "cat:other:default",
         "dir:bullish:gains?"
       ],
-      "rank_score": 0.536,
+      "rank_score": 0.501,
       "source_score": {
         "label": "proven",
-        "scored": 242,
-        "hit_rate": 0.8,
-        "reaction_rate": 0.256
+        "scored": 244,
+        "hit_rate": 0.727,
+        "reaction_rate": 0.258
       }
     },
     {
@@ -4713,7 +4961,7 @@
         "cat:other:default",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.605,
+      "rank_score": 0.606,
       "source_score": {
         "label": "proven",
         "scored": 1260,
@@ -4754,7 +5002,7 @@
         "cat:other:default",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.605,
+      "rank_score": 0.606,
       "source_score": {
         "label": "proven",
         "scored": 1260,
@@ -4836,7 +5084,7 @@
         "cat:exchange:coinbase",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.628,
+      "rank_score": 0.633,
       "source_score": {
         "label": "proven",
         "scored": 119,
@@ -4877,7 +5125,7 @@
         "cat:exchange:coinbase",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.628,
+      "rank_score": 0.633,
       "source_score": {
         "label": "proven",
         "scored": 119,
@@ -4918,7 +5166,7 @@
         "cat:other:default",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.605,
+      "rank_score": 0.606,
       "source_score": {
         "label": "proven",
         "scored": 1260,
@@ -4955,12 +5203,12 @@
         "cat:other:default",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.31,
+      "rank_score": 0.303,
       "source_score": {
         "label": "proven",
-        "scored": 164,
+        "scored": 171,
         "hit_rate": null,
-        "reaction_rate": 0.348
+        "reaction_rate": 0.333
       }
     },
     {
@@ -4996,7 +5244,7 @@
         "cat:exchange:binance",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.12,
+      "rank_score": 0.123,
       "source_score": {
         "label": "proven",
         "scored": 379,
@@ -5037,10 +5285,10 @@
         "cat:other:default",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.55,
+      "rank_score": 0.551,
       "source_score": {
         "label": "proven",
-        "scored": 745,
+        "scored": 740,
         "hit_rate": 0.823,
         "reaction_rate": 0.353
       }
@@ -5078,7 +5326,7 @@
         "cat:other:default",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.605,
+      "rank_score": 0.606,
       "source_score": {
         "label": "proven",
         "scored": 1260,
@@ -5113,12 +5361,12 @@
         "cat:other:default",
         "dir:bullish:gains?"
       ],
-      "rank_score": 0.536,
+      "rank_score": 0.501,
       "source_score": {
         "label": "proven",
-        "scored": 242,
-        "hit_rate": 0.8,
-        "reaction_rate": 0.256
+        "scored": 244,
+        "hit_rate": 0.727,
+        "reaction_rate": 0.258
       }
     },
     {
@@ -5154,10 +5402,10 @@
         "cat:other:default",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.55,
+      "rank_score": 0.551,
       "source_score": {
         "label": "proven",
-        "scored": 745,
+        "scored": 740,
         "hit_rate": 0.823,
         "reaction_rate": 0.353
       }
@@ -5195,7 +5443,7 @@
         "cat:other:default",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.605,
+      "rank_score": 0.606,
       "source_score": {
         "label": "proven",
         "scored": 1260,
@@ -5277,7 +5525,7 @@
         "cat:other:default",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.299,
+      "rank_score": 0.3,
       "source_score": {
         "label": "proven",
         "scored": 56,
@@ -5318,7 +5566,7 @@
         "cat:other:default",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.305,
+      "rank_score": 0.306,
       "source_score": {
         "label": "proven",
         "scored": 105,
@@ -5359,7 +5607,7 @@
         "cat:other:default",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.605,
+      "rank_score": 0.606,
       "source_score": {
         "label": "proven",
         "scored": 1260,
@@ -5394,7 +5642,7 @@
         "cat:other:default",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.497,
+      "rank_score": 0.498,
       "source_score": {
         "label": "proven",
         "scored": 52,
@@ -5435,7 +5683,7 @@
         "cat:other:default",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.605,
+      "rank_score": 0.606,
       "source_score": {
         "label": "proven",
         "scored": 1260,
@@ -5476,7 +5724,7 @@
         "cat:other:default",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.605,
+      "rank_score": 0.606,
       "source_score": {
         "label": "proven",
         "scored": 1260,
@@ -5517,7 +5765,7 @@
         "cat:other:default",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.605,
+      "rank_score": 0.606,
       "source_score": {
         "label": "proven",
         "scored": 1260,
@@ -5552,7 +5800,7 @@
         "cat:other:default",
         "dir:bullish:launch"
       ],
-      "rank_score": 0.635,
+      "rank_score": 0.636,
       "source_score": {
         "label": "proven",
         "scored": 230,
@@ -5587,12 +5835,12 @@
         "cat:etf:etf",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.527,
+      "rank_score": 0.491,
       "source_score": {
         "label": "proven",
-        "scored": 242,
-        "hit_rate": 0.8,
-        "reaction_rate": 0.256
+        "scored": 244,
+        "hit_rate": 0.727,
+        "reaction_rate": 0.258
       }
     },
     {
@@ -5628,7 +5876,7 @@
         "cat:other:default",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.299,
+      "rank_score": 0.3,
       "source_score": {
         "label": "proven",
         "scored": 56,
@@ -5669,7 +5917,7 @@
         "cat:other:default",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.605,
+      "rank_score": 0.606,
       "source_score": {
         "label": "proven",
         "scored": 1260,
@@ -5710,7 +5958,7 @@
         "cat:other:default",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.605,
+      "rank_score": 0.606,
       "source_score": {
         "label": "proven",
         "scored": 1260,
@@ -5751,7 +5999,7 @@
         "cat:other:default",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.605,
+      "rank_score": 0.606,
       "source_score": {
         "label": "proven",
         "scored": 1260,
@@ -5792,7 +6040,7 @@
         "cat:other:default",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.638,
+      "rank_score": 0.64,
       "source_score": {
         "label": "proven",
         "scored": 98,
@@ -5833,7 +6081,7 @@
         "cat:other:default",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.605,
+      "rank_score": 0.606,
       "source_score": {
         "label": "proven",
         "scored": 1260,
@@ -5874,10 +6122,10 @@
         "cat:other:default",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.55,
+      "rank_score": 0.551,
       "source_score": {
         "label": "proven",
-        "scored": 745,
+        "scored": 740,
         "hit_rate": 0.823,
         "reaction_rate": 0.353
       }
@@ -5915,12 +6163,12 @@
         "cat:other:default",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.388,
+      "rank_score": 0.39,
       "source_score": {
         "label": "proven",
-        "scored": 85,
+        "scored": 71,
         "hit_rate": 0.5,
-        "reaction_rate": 0.365
+        "reaction_rate": 0.394
       }
     },
     {
@@ -5950,12 +6198,12 @@
         "cat:other:default",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.53,
+      "rank_score": 0.495,
       "source_score": {
         "label": "proven",
-        "scored": 242,
-        "hit_rate": 0.8,
-        "reaction_rate": 0.256
+        "scored": 244,
+        "hit_rate": 0.727,
+        "reaction_rate": 0.258
       }
     },
     {
@@ -5991,7 +6239,7 @@
         "cat:exchange:binance",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.12,
+      "rank_score": 0.123,
       "source_score": {
         "label": "proven",
         "scored": 379,
@@ -6026,12 +6274,12 @@
         "cat:other:default",
         "dir:bearish:drops?"
       ],
-      "rank_score": 0.593,
+      "rank_score": 0.594,
       "source_score": {
         "label": "proven",
-        "scored": 367,
+        "scored": 368,
         "hit_rate": 0.919,
-        "reaction_rate": 0.232
+        "reaction_rate": 0.234
       }
     },
     {
@@ -6067,12 +6315,12 @@
         "cat:protocol:upgrade",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.606,
+      "rank_score": 0.605,
       "source_score": {
         "label": "proven",
         "scored": 320,
-        "hit_rate": 0.9,
-        "reaction_rate": 0.338
+        "hit_rate": 0.897,
+        "reaction_rate": 0.353
       }
     },
     {
@@ -6108,10 +6356,10 @@
         "cat:other:default",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.55,
+      "rank_score": 0.551,
       "source_score": {
         "label": "proven",
-        "scored": 745,
+        "scored": 740,
         "hit_rate": 0.823,
         "reaction_rate": 0.353
       }
@@ -6149,7 +6397,7 @@
         "cat:other:default",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.299,
+      "rank_score": 0.3,
       "source_score": {
         "label": "proven",
         "scored": 56,
@@ -6193,7 +6441,7 @@
       "rank_score": 0.518,
       "source_score": {
         "label": "proven",
-        "scored": 745,
+        "scored": 740,
         "hit_rate": 0.823,
         "reaction_rate": 0.353
       }
@@ -6231,7 +6479,7 @@
         "cat:other:default",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.605,
+      "rank_score": 0.606,
       "source_score": {
         "label": "proven",
         "scored": 1260,
@@ -6272,10 +6520,10 @@
         "cat:protocol:upgrade",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.567,
+      "rank_score": 0.568,
       "source_score": {
         "label": "proven",
-        "scored": 745,
+        "scored": 740,
         "hit_rate": 0.823,
         "reaction_rate": 0.353
       }
@@ -6313,12 +6561,12 @@
         "cat:protocol:exploit",
         "dir:mixed:bull=approv|bear=exploit"
       ],
-      "rank_score": 0.59,
+      "rank_score": 0.589,
       "source_score": {
         "label": "proven",
         "scored": 320,
-        "hit_rate": 0.9,
-        "reaction_rate": 0.338
+        "hit_rate": 0.897,
+        "reaction_rate": 0.353
       }
     },
     {
@@ -6348,7 +6596,7 @@
         "cat:other:default",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.497,
+      "rank_score": 0.498,
       "source_score": {
         "label": "proven",
         "scored": 52,
@@ -6389,7 +6637,7 @@
         "cat:other:default",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.605,
+      "rank_score": 0.606,
       "source_score": {
         "label": "proven",
         "scored": 1260,
@@ -6430,7 +6678,7 @@
         "cat:other:default",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.605,
+      "rank_score": 0.606,
       "source_score": {
         "label": "proven",
         "scored": 1260,
@@ -6587,12 +6835,12 @@
         "cat:protocol:hack",
         "dir:bearish:hack"
       ],
-      "rank_score": 0.535,
+      "rank_score": 0.499,
       "source_score": {
         "label": "proven",
-        "scored": 242,
-        "hit_rate": 0.8,
-        "reaction_rate": 0.256
+        "scored": 244,
+        "hit_rate": 0.727,
+        "reaction_rate": 0.258
       }
     },
     {
@@ -6628,10 +6876,10 @@
         "cat:other:default",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.55,
+      "rank_score": 0.551,
       "source_score": {
         "label": "proven",
-        "scored": 745,
+        "scored": 740,
         "hit_rate": 0.823,
         "reaction_rate": 0.353
       }
@@ -6669,7 +6917,7 @@
         "cat:exchange:kraken",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.32,
+      "rank_score": 0.323,
       "source_score": {
         "label": "proven",
         "scored": 99,
@@ -6710,7 +6958,7 @@
         "cat:other:default",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.605,
+      "rank_score": 0.606,
       "source_score": {
         "label": "proven",
         "scored": 1260,
@@ -6751,7 +6999,7 @@
         "cat:other:default",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.605,
+      "rank_score": 0.606,
       "source_score": {
         "label": "proven",
         "scored": 1260,
@@ -6786,7 +7034,7 @@
         "cat:other:default",
         "dir:bullish:gains?"
       ],
-      "rank_score": 0.386,
+      "rank_score": 0.387,
       "source_score": {
         "label": "proven",
         "scored": 26,
@@ -6821,12 +7069,12 @@
         "cat:etf:etf",
         "dir:bullish:rall"
       ],
-      "rank_score": 0.586,
+      "rank_score": 0.584,
       "source_score": {
         "label": "proven",
         "scored": 320,
-        "hit_rate": 0.9,
-        "reaction_rate": 0.338
+        "hit_rate": 0.897,
+        "reaction_rate": 0.353
       }
     },
     {
@@ -6862,10 +7110,10 @@
         "cat:other:default",
         "dir:bullish:rises?"
       ],
-      "rank_score": 0.571,
+      "rank_score": 0.572,
       "source_score": {
         "label": "proven",
-        "scored": 745,
+        "scored": 740,
         "hit_rate": 0.823,
         "reaction_rate": 0.353
       }
@@ -6903,7 +7151,7 @@
         "cat:other:default",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.638,
+      "rank_score": 0.64,
       "source_score": {
         "label": "proven",
         "scored": 230,
@@ -6938,12 +7186,12 @@
         "cat:other:default",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.39,
+      "rank_score": 0.391,
       "source_score": {
         "label": "proven",
-        "scored": 85,
+        "scored": 71,
         "hit_rate": 0.5,
-        "reaction_rate": 0.365
+        "reaction_rate": 0.394
       }
     },
     {
@@ -6973,12 +7221,12 @@
         "cat:exchange:exchange",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.557,
+      "rank_score": 0.528,
       "source_score": {
         "label": "proven",
-        "scored": 242,
-        "hit_rate": 0.8,
-        "reaction_rate": 0.256
+        "scored": 244,
+        "hit_rate": 0.727,
+        "reaction_rate": 0.258
       }
     },
     {
@@ -7008,7 +7256,7 @@
         "cat:exchange:binance",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.122,
+      "rank_score": 0.125,
       "source_score": {
         "label": "proven",
         "scored": 379,
@@ -7049,10 +7297,10 @@
         "cat:other:default",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.55,
+      "rank_score": 0.551,
       "source_score": {
         "label": "proven",
-        "scored": 745,
+        "scored": 740,
         "hit_rate": 0.823,
         "reaction_rate": 0.353
       }
@@ -7090,10 +7338,10 @@
         "cat:other:default",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.55,
+      "rank_score": 0.551,
       "source_score": {
         "label": "proven",
-        "scored": 745,
+        "scored": 740,
         "hit_rate": 0.823,
         "reaction_rate": 0.353
       }
@@ -7131,10 +7379,10 @@
         "cat:other:default",
         "dir:bullish:all-time high"
       ],
-      "rank_score": 0.55,
+      "rank_score": 0.551,
       "source_score": {
         "label": "proven",
-        "scored": 745,
+        "scored": 740,
         "hit_rate": 0.823,
         "reaction_rate": 0.353
       }
@@ -7172,12 +7420,12 @@
         "cat:other:default",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.638,
+      "rank_score": 0.64,
       "source_score": {
         "label": "proven",
-        "scored": 62,
+        "scored": 55,
         "hit_rate": 1.0,
-        "reaction_rate": 0.258
+        "reaction_rate": 0.273
       }
     },
     {
@@ -7213,12 +7461,12 @@
         "cat:macro:treasury",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.591,
+      "rank_score": 0.592,
       "source_score": {
         "label": "proven",
-        "scored": 62,
+        "scored": 55,
         "hit_rate": 1.0,
-        "reaction_rate": 0.258
+        "reaction_rate": 0.273
       }
     },
     {
@@ -7248,7 +7496,7 @@
         "cat:other:default",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.639,
+      "rank_score": 0.64,
       "source_score": {
         "label": "proven",
         "scored": 230,
@@ -7289,7 +7537,7 @@
         "cat:other:default",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.605,
+      "rank_score": 0.606,
       "source_score": {
         "label": "proven",
         "scored": 1260,
@@ -7333,9 +7581,9 @@
       "rank_score": 0.581,
       "source_score": {
         "label": "proven",
-        "scored": 367,
+        "scored": 368,
         "hit_rate": 0.919,
-        "reaction_rate": 0.232
+        "reaction_rate": 0.234
       }
     },
     {
@@ -7374,9 +7622,9 @@
       "rank_score": 0.593,
       "source_score": {
         "label": "proven",
-        "scored": 367,
+        "scored": 368,
         "hit_rate": 0.919,
-        "reaction_rate": 0.232
+        "reaction_rate": 0.234
       }
     },
     {
@@ -7447,7 +7695,7 @@
         "cat:other:default",
         "dir:bullish:launch"
       ],
-      "rank_score": 0.635,
+      "rank_score": 0.636,
       "source_score": {
         "label": "proven",
         "scored": 230,
@@ -7482,12 +7730,12 @@
         "cat:regulation:bill",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.514,
+      "rank_score": 0.478,
       "source_score": {
         "label": "proven",
-        "scored": 242,
-        "hit_rate": 0.8,
-        "reaction_rate": 0.256
+        "scored": 244,
+        "hit_rate": 0.727,
+        "reaction_rate": 0.258
       }
     },
     {
@@ -7523,7 +7771,7 @@
         "cat:other:default",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.605,
+      "rank_score": 0.606,
       "source_score": {
         "label": "proven",
         "scored": 1260,
@@ -7561,9 +7809,9 @@
       "rank_score": 0.411,
       "source_score": {
         "label": "proven",
-        "scored": 85,
+        "scored": 71,
         "hit_rate": 0.5,
-        "reaction_rate": 0.365
+        "reaction_rate": 0.394
       }
     },
     {
@@ -7640,7 +7888,7 @@
         "cat:other:default",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.138,
+      "rank_score": 0.14,
       "source_score": {
         "label": "proven",
         "scored": 379,
@@ -7675,7 +7923,7 @@
         "cat:other:default",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.338,
+      "rank_score": 0.339,
       "source_score": {
         "label": "proven",
         "scored": 48,
@@ -7716,7 +7964,7 @@
         "cat:regulation:settlement",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.567,
+      "rank_score": 0.568,
       "source_score": {
         "label": "proven",
         "scored": 1260,
@@ -7757,12 +8005,12 @@
         "cat:regulation:sanction",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.502,
+      "rank_score": 0.466,
       "source_score": {
         "label": "proven",
-        "scored": 242,
-        "hit_rate": 0.8,
-        "reaction_rate": 0.256
+        "scored": 244,
+        "hit_rate": 0.727,
+        "reaction_rate": 0.258
       }
     },
     {
@@ -7798,7 +8046,7 @@
         "cat:other:default",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.138,
+      "rank_score": 0.14,
       "source_score": {
         "label": "proven",
         "scored": 58,
@@ -7835,7 +8083,7 @@
         "cat:other:default",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.391,
+      "rank_score": 0.392,
       "source_score": {
         "label": "proven",
         "scored": 80,
@@ -7876,12 +8124,12 @@
         "cat:other:default",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.538,
+      "rank_score": 0.503,
       "source_score": {
         "label": "proven",
-        "scored": 242,
-        "hit_rate": 0.8,
-        "reaction_rate": 0.256
+        "scored": 244,
+        "hit_rate": 0.727,
+        "reaction_rate": 0.258
       }
     },
     {
@@ -7913,12 +8161,12 @@
         "cat:other:default",
         "dir:bullish:launch"
       ],
-      "rank_score": 0.588,
+      "rank_score": 0.587,
       "source_score": {
         "label": "proven",
         "scored": 320,
-        "hit_rate": 0.9,
-        "reaction_rate": 0.338
+        "hit_rate": 0.897,
+        "reaction_rate": 0.353
       }
     },
     {
@@ -7948,7 +8196,7 @@
         "cat:other:default",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.639,
+      "rank_score": 0.64,
       "source_score": {
         "label": "proven",
         "scored": 230,
@@ -7989,7 +8237,7 @@
         "cat:other:default",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.638,
+      "rank_score": 0.64,
       "source_score": {
         "label": "proven",
         "scored": 230,
@@ -8030,7 +8278,7 @@
         "cat:exchange:binance",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.12,
+      "rank_score": 0.123,
       "source_score": {
         "label": "proven",
         "scored": 379,
@@ -8071,7 +8319,7 @@
         "cat:other:default",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.605,
+      "rank_score": 0.606,
       "source_score": {
         "label": "proven",
         "scored": 1260,
@@ -8112,7 +8360,7 @@
         "cat:exchange:binance",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.12,
+      "rank_score": 0.123,
       "source_score": {
         "label": "proven",
         "scored": 379,
@@ -8147,12 +8395,12 @@
         "cat:other:default",
         "dir:mixed:bull=gains?|bear=bearish"
       ],
-      "rank_score": 0.541,
+      "rank_score": 0.505,
       "source_score": {
         "label": "proven",
-        "scored": 242,
-        "hit_rate": 0.8,
-        "reaction_rate": 0.256
+        "scored": 244,
+        "hit_rate": 0.727,
+        "reaction_rate": 0.258
       }
     },
     {
@@ -8188,7 +8436,7 @@
         "cat:other:default",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.299,
+      "rank_score": 0.3,
       "source_score": {
         "label": "proven",
         "scored": 56,
@@ -8229,12 +8477,12 @@
         "cat:macro:treasury",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.541,
+      "rank_score": 0.54,
       "source_score": {
         "label": "proven",
         "scored": 320,
-        "hit_rate": 0.9,
-        "reaction_rate": 0.338
+        "hit_rate": 0.897,
+        "reaction_rate": 0.353
       }
     },
     {
@@ -8264,7 +8512,7 @@
         "cat:other:default",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.327,
+      "rank_score": 0.329,
       "source_score": {
         "label": "proven",
         "scored": 32,
@@ -8340,7 +8588,7 @@
         "cat:other:default",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.605,
+      "rank_score": 0.606,
       "source_score": {
         "label": "proven",
         "scored": 1260,
@@ -8381,7 +8629,7 @@
         "cat:other:default",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.638,
+      "rank_score": 0.64,
       "source_score": {
         "label": "proven",
         "scored": 230,
@@ -8416,7 +8664,7 @@
         "cat:other:default",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.639,
+      "rank_score": 0.64,
       "source_score": {
         "label": "proven",
         "scored": 230,
@@ -8457,7 +8705,7 @@
         "cat:exchange:binance",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.12,
+      "rank_score": 0.123,
       "source_score": {
         "label": "proven",
         "scored": 379,
@@ -8498,7 +8746,7 @@
         "cat:exchange:binance",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.12,
+      "rank_score": 0.123,
       "source_score": {
         "label": "proven",
         "scored": 379,
@@ -8533,12 +8781,12 @@
         "cat:etf:grayscale",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.522,
+      "rank_score": 0.486,
       "source_score": {
         "label": "proven",
-        "scored": 242,
-        "hit_rate": 0.8,
-        "reaction_rate": 0.256
+        "scored": 244,
+        "hit_rate": 0.727,
+        "reaction_rate": 0.258
       }
     },
     {
@@ -8568,7 +8816,7 @@
         "cat:other:default",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.639,
+      "rank_score": 0.64,
       "source_score": {
         "label": "proven",
         "scored": 230,
@@ -8603,12 +8851,12 @@
         "cat:exchange:exchange",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.331,
+      "rank_score": 0.332,
       "source_score": {
         "label": "proven",
-        "scored": 164,
+        "scored": 171,
         "hit_rate": null,
-        "reaction_rate": 0.348
+        "reaction_rate": 0.333
       }
     },
     {
@@ -8642,8 +8890,8 @@
       "source_score": {
         "label": "proven",
         "scored": 320,
-        "hit_rate": 0.9,
-        "reaction_rate": 0.338
+        "hit_rate": 0.897,
+        "reaction_rate": 0.353
       }
     },
     {
@@ -8679,12 +8927,12 @@
         "cat:other:default",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.598,
+      "rank_score": 0.599,
       "source_score": {
         "label": "proven",
-        "scored": 367,
+        "scored": 368,
         "hit_rate": 0.919,
-        "reaction_rate": 0.232
+        "reaction_rate": 0.234
       }
     },
     {
@@ -8716,12 +8964,12 @@
         "cat:other:default",
         "dir:bullish:launch"
       ],
-      "rank_score": 0.599,
+      "rank_score": 0.602,
       "source_score": {
         "label": "proven",
-        "scored": 367,
+        "scored": 368,
         "hit_rate": 0.919,
-        "reaction_rate": 0.232
+        "reaction_rate": 0.234
       }
     },
     {
@@ -8751,12 +8999,12 @@
         "cat:other:default",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.539,
+      "rank_score": 0.503,
       "source_score": {
         "label": "proven",
-        "scored": 242,
-        "hit_rate": 0.8,
-        "reaction_rate": 0.256
+        "scored": 244,
+        "hit_rate": 0.727,
+        "reaction_rate": 0.258
       }
     },
     {
@@ -8792,7 +9040,7 @@
         "cat:etf:etfs",
         "dir:bullish:partnership"
       ],
-      "rank_score": 0.623,
+      "rank_score": 0.624,
       "source_score": {
         "label": "proven",
         "scored": 142,
@@ -8827,12 +9075,12 @@
         "cat:other:default",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.314,
+      "rank_score": 0.307,
       "source_score": {
         "label": "proven",
-        "scored": 164,
+        "scored": 171,
         "hit_rate": null,
-        "reaction_rate": 0.348
+        "reaction_rate": 0.333
       }
     },
     {
@@ -8868,7 +9116,7 @@
         "cat:exchange:coinbase",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.628,
+      "rank_score": 0.633,
       "source_score": {
         "label": "proven",
         "scored": 119,
@@ -8909,7 +9157,7 @@
         "cat:etf:etfs",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.621,
+      "rank_score": 0.622,
       "source_score": {
         "label": "proven",
         "scored": 119,
@@ -8950,7 +9198,7 @@
         "cat:other:default",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.605,
+      "rank_score": 0.606,
       "source_score": {
         "label": "proven",
         "scored": 1260,
@@ -8991,7 +9239,7 @@
         "cat:other:default",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.209,
+      "rank_score": 0.21,
       "source_score": {
         "label": "proven",
         "scored": 64,
@@ -9032,7 +9280,7 @@
         "cat:other:default",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.138,
+      "rank_score": 0.14,
       "source_score": {
         "label": "proven",
         "scored": 379,
@@ -9067,7 +9315,7 @@
         "cat:other:default",
         "dir:bearish:plunge"
       ],
-      "rank_score": 0.391,
+      "rank_score": 0.392,
       "source_score": {
         "label": "proven",
         "scored": 80,
@@ -9108,7 +9356,7 @@
         "cat:exchange:binance",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.12,
+      "rank_score": 0.123,
       "source_score": {
         "label": "proven",
         "scored": 379,
@@ -9149,12 +9397,12 @@
         "cat:etf:etf",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.591,
+      "rank_score": 0.592,
       "source_score": {
         "label": "proven",
-        "scored": 367,
+        "scored": 368,
         "hit_rate": 0.919,
-        "reaction_rate": 0.232
+        "reaction_rate": 0.234
       }
     },
     {
@@ -9189,9 +9437,9 @@
       "rank_score": 0.584,
       "source_score": {
         "label": "proven",
-        "scored": 367,
+        "scored": 368,
         "hit_rate": 0.919,
-        "reaction_rate": 0.232
+        "reaction_rate": 0.234
       }
     },
     {
@@ -9227,10 +9475,10 @@
         "cat:other:default",
         "dir:bullish:launch"
       ],
-      "rank_score": 0.546,
+      "rank_score": 0.547,
       "source_score": {
         "label": "proven",
-        "scored": 745,
+        "scored": 740,
         "hit_rate": 0.823,
         "reaction_rate": 0.353
       }
@@ -9262,12 +9510,12 @@
         "cat:other:default",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.54,
+      "rank_score": 0.504,
       "source_score": {
         "label": "proven",
-        "scored": 242,
-        "hit_rate": 0.8,
-        "reaction_rate": 0.256
+        "scored": 244,
+        "hit_rate": 0.727,
+        "reaction_rate": 0.258
       }
     },
     {
@@ -9297,7 +9545,7 @@
         "cat:other:default",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.639,
+      "rank_score": 0.64,
       "source_score": {
         "label": "proven",
         "scored": 230,
@@ -9379,7 +9627,7 @@
         "cat:other:default",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.388,
+      "rank_score": 0.39,
       "source_score": {
         "label": "proven",
         "scored": 80,
@@ -9420,7 +9668,7 @@
         "cat:other:default",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.138,
+      "rank_score": 0.14,
       "source_score": {
         "label": "proven",
         "scored": 379,
@@ -9455,7 +9703,7 @@
         "cat:other:default",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.39,
+      "rank_score": 0.391,
       "source_score": {
         "label": "proven",
         "scored": 80,
@@ -9490,12 +9738,12 @@
         "cat:macro:inflation",
         "dir:bearish:drops?"
       ],
-      "rank_score": 0.501,
+      "rank_score": 0.464,
       "source_score": {
         "label": "proven",
-        "scored": 242,
-        "hit_rate": 0.8,
-        "reaction_rate": 0.256
+        "scored": 244,
+        "hit_rate": 0.727,
+        "reaction_rate": 0.258
       }
     },
     {
@@ -9525,7 +9773,7 @@
         "cat:macro:treasury",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.342,
+      "rank_score": 0.343,
       "source_score": {
         "label": "proven",
         "scored": 80,
@@ -9563,9 +9811,9 @@
       "rank_score": 0.603,
       "source_score": {
         "label": "proven",
-        "scored": 367,
+        "scored": 368,
         "hit_rate": 0.919,
-        "reaction_rate": 0.232
+        "reaction_rate": 0.234
       }
     },
     {
@@ -9601,7 +9849,7 @@
         "cat:exchange:coinbase",
         "dir:bullish:launch"
       ],
-      "rank_score": 0.624,
+      "rank_score": 0.629,
       "source_score": {
         "label": "proven",
         "scored": 98,
@@ -9646,8 +9894,8 @@
       "source_score": {
         "label": "proven",
         "scored": 320,
-        "hit_rate": 0.9,
-        "reaction_rate": 0.338
+        "hit_rate": 0.897,
+        "reaction_rate": 0.353
       }
     },
     {
@@ -9682,9 +9930,9 @@
       "rank_score": 0.566,
       "source_score": {
         "label": "proven",
-        "scored": 367,
+        "scored": 368,
         "hit_rate": 0.919,
-        "reaction_rate": 0.232
+        "reaction_rate": 0.234
       }
     },
     {
@@ -9716,12 +9964,12 @@
         "cat:other:default",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.306,
+      "rank_score": 0.3,
       "source_score": {
         "label": "proven",
-        "scored": 164,
+        "scored": 171,
         "hit_rate": null,
-        "reaction_rate": 0.348
+        "reaction_rate": 0.333
       }
     },
     {
@@ -9751,12 +9999,12 @@
         "cat:protocol:upgrade",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.548,
+      "rank_score": 0.511,
       "source_score": {
         "label": "proven",
-        "scored": 242,
-        "hit_rate": 0.8,
-        "reaction_rate": 0.256
+        "scored": 244,
+        "hit_rate": 0.727,
+        "reaction_rate": 0.258
       }
     },
     {
@@ -9796,8 +10044,8 @@
       "source_score": {
         "label": "proven",
         "scored": 320,
-        "hit_rate": 0.9,
-        "reaction_rate": 0.338
+        "hit_rate": 0.897,
+        "reaction_rate": 0.353
       }
     },
     {
@@ -9833,12 +10081,12 @@
         "cat:other:default",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.598,
+      "rank_score": 0.599,
       "source_score": {
         "label": "proven",
-        "scored": 367,
+        "scored": 368,
         "hit_rate": 0.919,
-        "reaction_rate": 0.232
+        "reaction_rate": 0.234
       }
     },
     {
@@ -9868,12 +10116,12 @@
         "cat:other:default",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.61,
+      "rank_score": 0.613,
       "source_score": {
         "label": "proven",
-        "scored": 367,
+        "scored": 368,
         "hit_rate": 0.919,
-        "reaction_rate": 0.232
+        "reaction_rate": 0.234
       }
     },
     {
@@ -9903,12 +10151,12 @@
         "cat:other:default",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.314,
+      "rank_score": 0.307,
       "source_score": {
         "label": "proven",
-        "scored": 164,
+        "scored": 171,
         "hit_rate": null,
-        "reaction_rate": 0.348
+        "reaction_rate": 0.333
       }
     },
     {
@@ -9944,7 +10192,7 @@
         "cat:other:default",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.638,
+      "rank_score": 0.64,
       "source_score": {
         "label": "proven",
         "scored": 98,
@@ -9985,12 +10233,12 @@
         "cat:etf:etf",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.591,
+      "rank_score": 0.592,
       "source_score": {
         "label": "proven",
-        "scored": 367,
+        "scored": 368,
         "hit_rate": 0.919,
-        "reaction_rate": 0.232
+        "reaction_rate": 0.234
       }
     },
     {
@@ -10020,12 +10268,12 @@
         "cat:etf:etfs",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.582,
+      "rank_score": 0.583,
       "source_score": {
         "label": "proven",
-        "scored": 367,
+        "scored": 368,
         "hit_rate": 0.919,
-        "reaction_rate": 0.232
+        "reaction_rate": 0.234
       }
     },
     {
@@ -10061,12 +10309,12 @@
         "cat:regulation:lawsuit",
         "dir:bearish:lawsuit"
       ],
-      "rank_score": 0.48,
+      "rank_score": 0.444,
       "source_score": {
         "label": "proven",
-        "scored": 242,
-        "hit_rate": 0.8,
-        "reaction_rate": 0.256
+        "scored": 244,
+        "hit_rate": 0.727,
+        "reaction_rate": 0.258
       }
     },
     {
@@ -10096,12 +10344,12 @@
         "cat:other:default",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.64,
+      "rank_score": 0.641,
       "source_score": {
         "label": "proven",
-        "scored": 62,
+        "scored": 55,
         "hit_rate": 1.0,
-        "reaction_rate": 0.258
+        "reaction_rate": 0.273
       }
     },
     {
@@ -10141,8 +10389,8 @@
       "source_score": {
         "label": "proven",
         "scored": 320,
-        "hit_rate": 0.9,
-        "reaction_rate": 0.338
+        "hit_rate": 0.897,
+        "reaction_rate": 0.353
       }
     },
     {
@@ -10174,12 +10422,12 @@
         "cat:exchange:exchange",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.616,
+      "rank_score": 0.624,
       "source_score": {
         "label": "proven",
-        "scored": 367,
+        "scored": 368,
         "hit_rate": 0.919,
-        "reaction_rate": 0.232
+        "reaction_rate": 0.234
       }
     },
     {
@@ -10215,10 +10463,10 @@
         "cat:macro:federal reserve",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.516,
+      "rank_score": 0.517,
       "source_score": {
         "label": "proven",
-        "scored": 745,
+        "scored": 740,
         "hit_rate": 0.823,
         "reaction_rate": 0.353
       }
@@ -10256,12 +10504,12 @@
         "cat:regulation:cftc",
         "dir:bearish:sues"
       ],
-      "rank_score": 0.487,
+      "rank_score": 0.451,
       "source_score": {
         "label": "proven",
-        "scored": 242,
-        "hit_rate": 0.8,
-        "reaction_rate": 0.256
+        "scored": 244,
+        "hit_rate": 0.727,
+        "reaction_rate": 0.258
       }
     },
     {
@@ -10291,7 +10539,7 @@
         "cat:other:default",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.64,
+      "rank_score": 0.641,
       "source_score": {
         "label": "proven",
         "scored": 142,
@@ -10332,7 +10580,7 @@
         "cat:exchange:coinbase",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.628,
+      "rank_score": 0.633,
       "source_score": {
         "label": "proven",
         "scored": 98,
@@ -10408,12 +10656,12 @@
         "cat:other:default",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.538,
+      "rank_score": 0.503,
       "source_score": {
         "label": "proven",
-        "scored": 242,
-        "hit_rate": 0.8,
-        "reaction_rate": 0.256
+        "scored": 244,
+        "hit_rate": 0.727,
+        "reaction_rate": 0.258
       }
     },
     {
@@ -10449,7 +10697,7 @@
         "cat:other:default",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.315,
+      "rank_score": 0.317,
       "source_score": {
         "label": "proven",
         "scored": 99,
@@ -10519,7 +10767,7 @@
         "cat:other:default",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.639,
+      "rank_score": 0.64,
       "source_score": {
         "label": "proven",
         "scored": 230,
@@ -10595,7 +10843,7 @@
         "cat:other:default",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.315,
+      "rank_score": 0.317,
       "source_score": {
         "label": "proven",
         "scored": 99,
@@ -10671,12 +10919,12 @@
         "cat:protocol:staking",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.535,
+      "rank_score": 0.499,
       "source_score": {
         "label": "proven",
-        "scored": 242,
-        "hit_rate": 0.8,
-        "reaction_rate": 0.256
+        "scored": 244,
+        "hit_rate": 0.727,
+        "reaction_rate": 0.258
       }
     },
     {
@@ -10712,10 +10960,10 @@
         "cat:other:default",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.55,
+      "rank_score": 0.551,
       "source_score": {
         "label": "proven",
-        "scored": 745,
+        "scored": 740,
         "hit_rate": 0.823,
         "reaction_rate": 0.353
       }
@@ -10747,12 +10995,12 @@
         "cat:other:default",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.38,
+      "rank_score": 0.382,
       "source_score": {
         "label": "proven",
-        "scored": 85,
+        "scored": 71,
         "hit_rate": 0.5,
-        "reaction_rate": 0.365
+        "reaction_rate": 0.394
       }
     },
     {
@@ -10782,7 +11030,7 @@
         "cat:exchange:binance",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.114,
+      "rank_score": 0.117,
       "source_score": {
         "label": "proven",
         "scored": 379,
@@ -10817,7 +11065,7 @@
         "cat:other:default",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.639,
+      "rank_score": 0.64,
       "source_score": {
         "label": "proven",
         "scored": 230,
@@ -10858,10 +11106,10 @@
         "cat:other:default",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.55,
+      "rank_score": 0.551,
       "source_score": {
         "label": "proven",
-        "scored": 745,
+        "scored": 740,
         "hit_rate": 0.823,
         "reaction_rate": 0.353
       }
@@ -10902,7 +11150,7 @@
       "rank_score": 0.503,
       "source_score": {
         "label": "proven",
-        "scored": 745,
+        "scored": 740,
         "hit_rate": 0.823,
         "reaction_rate": 0.353
       }
@@ -10934,7 +11182,7 @@
         "cat:other:default",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.639,
+      "rank_score": 0.64,
       "source_score": {
         "label": "proven",
         "scored": 230,
@@ -10969,12 +11217,12 @@
         "cat:other:default",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.39,
+      "rank_score": 0.391,
       "source_score": {
         "label": "proven",
-        "scored": 85,
+        "scored": 71,
         "hit_rate": 0.5,
-        "reaction_rate": 0.365
+        "reaction_rate": 0.394
       }
     },
     {
@@ -11004,12 +11252,12 @@
         "cat:other:default",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.534,
+      "rank_score": 0.498,
       "source_score": {
         "label": "proven",
-        "scored": 242,
-        "hit_rate": 0.8,
-        "reaction_rate": 0.256
+        "scored": 244,
+        "hit_rate": 0.727,
+        "reaction_rate": 0.258
       }
     },
     {
@@ -11045,12 +11293,12 @@
         "cat:other:default",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.312,
+      "rank_score": 0.306,
       "source_score": {
         "label": "proven",
-        "scored": 164,
+        "scored": 171,
         "hit_rate": null,
-        "reaction_rate": 0.348
+        "reaction_rate": 0.333
       }
     },
     {
@@ -11086,10 +11334,10 @@
         "cat:other:default",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.55,
+      "rank_score": 0.551,
       "source_score": {
         "label": "proven",
-        "scored": 745,
+        "scored": 740,
         "hit_rate": 0.823,
         "reaction_rate": 0.353
       }
@@ -11164,12 +11412,12 @@
         "cat:macro:inflation",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.501,
+      "rank_score": 0.465,
       "source_score": {
         "label": "proven",
-        "scored": 242,
-        "hit_rate": 0.8,
-        "reaction_rate": 0.256
+        "scored": 244,
+        "hit_rate": 0.727,
+        "reaction_rate": 0.258
       }
     },
     {
@@ -11208,7 +11456,7 @@
       "rank_score": 0.497,
       "source_score": {
         "label": "proven",
-        "scored": 745,
+        "scored": 740,
         "hit_rate": 0.823,
         "reaction_rate": 0.353
       }
@@ -11240,12 +11488,12 @@
         "cat:protocol:upgrade",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.557,
+      "rank_score": 0.521,
       "source_score": {
         "label": "proven",
-        "scored": 242,
-        "hit_rate": 0.8,
-        "reaction_rate": 0.256
+        "scored": 244,
+        "hit_rate": 0.727,
+        "reaction_rate": 0.258
       }
     },
     {
@@ -11285,8 +11533,8 @@
       "source_score": {
         "label": "proven",
         "scored": 320,
-        "hit_rate": 0.9,
-        "reaction_rate": 0.338
+        "hit_rate": 0.897,
+        "reaction_rate": 0.353
       }
     },
     {
@@ -11322,10 +11570,10 @@
         "cat:other:default",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.55,
+      "rank_score": 0.551,
       "source_score": {
         "label": "proven",
-        "scored": 745,
+        "scored": 740,
         "hit_rate": 0.823,
         "reaction_rate": 0.353
       }
@@ -11357,12 +11605,12 @@
         "cat:other:default",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.314,
+      "rank_score": 0.307,
       "source_score": {
         "label": "proven",
-        "scored": 164,
+        "scored": 171,
         "hit_rate": null,
-        "reaction_rate": 0.348
+        "reaction_rate": 0.333
       }
     },
     {
@@ -11402,8 +11650,8 @@
       "source_score": {
         "label": "proven",
         "scored": 320,
-        "hit_rate": 0.9,
-        "reaction_rate": 0.338
+        "hit_rate": 0.897,
+        "reaction_rate": 0.353
       }
     },
     {
@@ -11439,7 +11687,7 @@
         "cat:other:default",
         "dir:bullish:launch"
       ],
-      "rank_score": 0.634,
+      "rank_score": 0.636,
       "source_score": {
         "label": "proven",
         "scored": 63,
@@ -11474,12 +11722,12 @@
         "cat:other:default",
         "dir:bearish:falls?"
       ],
-      "rank_score": 0.52,
+      "rank_score": 0.484,
       "source_score": {
         "label": "proven",
-        "scored": 242,
-        "hit_rate": 0.8,
-        "reaction_rate": 0.256
+        "scored": 244,
+        "hit_rate": 0.727,
+        "reaction_rate": 0.258
       }
     },
     {
@@ -11515,12 +11763,12 @@
         "cat:other:default",
         "dir:bearish:sell-off"
       ],
-      "rank_score": 0.598,
+      "rank_score": 0.6,
       "source_score": {
         "label": "proven",
-        "scored": 367,
+        "scored": 368,
         "hit_rate": 0.919,
-        "reaction_rate": 0.232
+        "reaction_rate": 0.234
       }
     },
     {
@@ -11556,10 +11804,10 @@
         "cat:other:default",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.55,
+      "rank_score": 0.551,
       "source_score": {
         "label": "proven",
-        "scored": 745,
+        "scored": 740,
         "hit_rate": 0.823,
         "reaction_rate": 0.353
       }
@@ -11597,10 +11845,10 @@
         "cat:other:default",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.55,
+      "rank_score": 0.551,
       "source_score": {
         "label": "proven",
-        "scored": 745,
+        "scored": 740,
         "hit_rate": 0.823,
         "reaction_rate": 0.353
       }
@@ -11632,12 +11880,12 @@
         "cat:etf:etf",
         "dir:bearish:outflows?"
       ],
-      "rank_score": 0.586,
+      "rank_score": 0.584,
       "source_score": {
         "label": "proven",
         "scored": 320,
-        "hit_rate": 0.9,
-        "reaction_rate": 0.338
+        "hit_rate": 0.897,
+        "reaction_rate": 0.353
       }
     },
     {
@@ -11673,7 +11921,7 @@
         "cat:other:default",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.138,
+      "rank_score": 0.14,
       "source_score": {
         "label": "proven",
         "scored": 379,
@@ -11714,7 +11962,7 @@
         "cat:other:default",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.638,
+      "rank_score": 0.64,
       "source_score": {
         "label": "proven",
         "scored": 230,
@@ -11758,9 +12006,9 @@
       "rank_score": 0.664,
       "source_score": {
         "label": "proven",
-        "scored": 62,
+        "scored": 55,
         "hit_rate": 1.0,
-        "reaction_rate": 0.258
+        "reaction_rate": 0.273
       }
     },
     {
@@ -11796,10 +12044,10 @@
         "cat:regulation:regulator",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.532,
+      "rank_score": 0.533,
       "source_score": {
         "label": "proven",
-        "scored": 745,
+        "scored": 740,
         "hit_rate": 0.823,
         "reaction_rate": 0.353
       }
@@ -11831,7 +12079,7 @@
         "cat:other:default",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.64,
+      "rank_score": 0.641,
       "source_score": {
         "label": "proven",
         "scored": 142,
@@ -11872,7 +12120,7 @@
         "cat:other:default",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.336,
+      "rank_score": 0.338,
       "source_score": {
         "label": "proven",
         "scored": 48,
@@ -11907,7 +12155,7 @@
         "cat:other:default",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.338,
+      "rank_score": 0.339,
       "source_score": {
         "label": "proven",
         "scored": 48,
@@ -11942,12 +12190,12 @@
         "cat:other:default",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.64,
+      "rank_score": 0.641,
       "source_score": {
         "label": "proven",
-        "scored": 62,
+        "scored": 55,
         "hit_rate": 1.0,
-        "reaction_rate": 0.258
+        "reaction_rate": 0.273
       }
     },
     {
@@ -11981,7 +12229,7 @@
         "cat:other:default",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.492,
+      "rank_score": 0.493,
       "source_score": {
         "label": "proven",
         "scored": 52,
@@ -12026,8 +12274,8 @@
       "source_score": {
         "label": "proven",
         "scored": 320,
-        "hit_rate": 0.9,
-        "reaction_rate": 0.338
+        "hit_rate": 0.897,
+        "reaction_rate": 0.353
       }
     },
     {
@@ -12057,7 +12305,7 @@
         "cat:other:default",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.639,
+      "rank_score": 0.64,
       "source_score": {
         "label": "proven",
         "scored": 230,
@@ -12092,12 +12340,12 @@
         "cat:exchange:exchange",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.557,
+      "rank_score": 0.528,
       "source_score": {
         "label": "proven",
-        "scored": 242,
-        "hit_rate": 0.8,
-        "reaction_rate": 0.256
+        "scored": 244,
+        "hit_rate": 0.727,
+        "reaction_rate": 0.258
       }
     },
     {
@@ -12133,10 +12381,10 @@
         "cat:other:default",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.55,
+      "rank_score": 0.551,
       "source_score": {
         "label": "proven",
-        "scored": 745,
+        "scored": 740,
         "hit_rate": 0.823,
         "reaction_rate": 0.353
       }
@@ -12168,10 +12416,10 @@
         "cat:other:default",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.545,
+      "rank_score": 0.546,
       "source_score": {
         "label": "proven",
-        "scored": 745,
+        "scored": 740,
         "hit_rate": 0.823,
         "reaction_rate": 0.353
       }
@@ -12244,7 +12492,7 @@
         "cat:other:default",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.638,
+      "rank_score": 0.64,
       "source_score": {
         "label": "proven",
         "scored": 230,
@@ -12279,7 +12527,7 @@
         "cat:other:default",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.497,
+      "rank_score": 0.498,
       "source_score": {
         "label": "proven",
         "scored": 52,
@@ -12314,7 +12562,7 @@
         "cat:other:default",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.497,
+      "rank_score": 0.498,
       "source_score": {
         "label": "proven",
         "scored": 52,
@@ -12349,7 +12597,7 @@
         "cat:other:default",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.497,
+      "rank_score": 0.498,
       "source_score": {
         "label": "proven",
         "scored": 52,
@@ -12390,7 +12638,7 @@
         "cat:other:default",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.388,
+      "rank_score": 0.39,
       "source_score": {
         "label": "proven",
         "scored": 26,
@@ -12425,12 +12673,12 @@
         "cat:other:default",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.539,
+      "rank_score": 0.504,
       "source_score": {
         "label": "proven",
-        "scored": 242,
-        "hit_rate": 0.8,
-        "reaction_rate": 0.256
+        "scored": 244,
+        "hit_rate": 0.727,
+        "reaction_rate": 0.258
       }
     },
     {
@@ -12460,7 +12708,7 @@
         "cat:other:default",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.497,
+      "rank_score": 0.498,
       "source_score": {
         "label": "proven",
         "scored": 52,
@@ -12501,7 +12749,7 @@
         "cat:other:default",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.138,
+      "rank_score": 0.14,
       "source_score": {
         "label": "proven",
         "scored": 379,
@@ -12542,12 +12790,12 @@
         "cat:other:default",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.312,
+      "rank_score": 0.306,
       "source_score": {
         "label": "proven",
-        "scored": 164,
+        "scored": 171,
         "hit_rate": null,
-        "reaction_rate": 0.348
+        "reaction_rate": 0.333
       }
     },
     {
@@ -12583,12 +12831,12 @@
         "cat:other:default",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.598,
+      "rank_score": 0.599,
       "source_score": {
         "label": "proven",
-        "scored": 367,
+        "scored": 368,
         "hit_rate": 0.919,
-        "reaction_rate": 0.232
+        "reaction_rate": 0.234
       }
     },
     {
@@ -12618,7 +12866,7 @@
         "cat:other:default",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.639,
+      "rank_score": 0.64,
       "source_score": {
         "label": "proven",
         "scored": 230,
@@ -12653,7 +12901,7 @@
         "cat:other:default",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.639,
+      "rank_score": 0.64,
       "source_score": {
         "label": "proven",
         "scored": 230,
@@ -12688,7 +12936,7 @@
         "cat:other:default",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.497,
+      "rank_score": 0.498,
       "source_score": {
         "label": "proven",
         "scored": 52,
@@ -12729,10 +12977,10 @@
         "cat:other:default",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.55,
+      "rank_score": 0.551,
       "source_score": {
         "label": "proven",
-        "scored": 745,
+        "scored": 740,
         "hit_rate": 0.823,
         "reaction_rate": 0.353
       }
@@ -12770,10 +13018,10 @@
         "cat:other:default",
         "dir:bullish:surge"
       ],
-      "rank_score": 0.55,
+      "rank_score": 0.552,
       "source_score": {
         "label": "proven",
-        "scored": 745,
+        "scored": 740,
         "hit_rate": 0.823,
         "reaction_rate": 0.353
       }
@@ -12811,12 +13059,12 @@
         "cat:other:default",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.312,
+      "rank_score": 0.306,
       "source_score": {
         "label": "proven",
-        "scored": 164,
+        "scored": 171,
         "hit_rate": null,
-        "reaction_rate": 0.348
+        "reaction_rate": 0.333
       }
     },
     {
@@ -12852,7 +13100,7 @@
         "cat:other:default",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.638,
+      "rank_score": 0.64,
       "source_score": {
         "label": "proven",
         "scored": 63,
@@ -12893,10 +13141,10 @@
         "cat:regulation:regulator",
         "dir:bearish:hack"
       ],
-      "rank_score": 0.525,
+      "rank_score": 0.526,
       "source_score": {
         "label": "proven",
-        "scored": 745,
+        "scored": 740,
         "hit_rate": 0.823,
         "reaction_rate": 0.353
       }
@@ -12928,7 +13176,7 @@
         "cat:other:default",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.63,
+      "rank_score": 0.632,
       "source_score": {
         "label": "proven",
         "scored": 142,
@@ -12963,12 +13211,12 @@
         "cat:other:default",
         "dir:bullish:rises?"
       ],
-      "rank_score": 0.561,
+      "rank_score": 0.525,
       "source_score": {
         "label": "proven",
-        "scored": 242,
-        "hit_rate": 0.8,
-        "reaction_rate": 0.256
+        "scored": 244,
+        "hit_rate": 0.727,
+        "reaction_rate": 0.258
       }
     },
     {
@@ -13004,12 +13252,12 @@
         "cat:other:default",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.329,
+      "rank_score": 0.318,
       "source_score": {
         "label": "proven",
-        "scored": 21,
+        "scored": 28,
         "hit_rate": null,
-        "reaction_rate": 0.381
+        "reaction_rate": 0.357
       }
     },
     {
@@ -13045,10 +13293,10 @@
         "cat:other:default",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.55,
+      "rank_score": 0.551,
       "source_score": {
         "label": "proven",
-        "scored": 745,
+        "scored": 740,
         "hit_rate": 0.823,
         "reaction_rate": 0.353
       }
@@ -13086,12 +13334,12 @@
         "cat:other:default",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.388,
+      "rank_score": 0.39,
       "source_score": {
         "label": "proven",
-        "scored": 85,
+        "scored": 71,
         "hit_rate": 0.5,
-        "reaction_rate": 0.365
+        "reaction_rate": 0.394
       }
     },
     {
@@ -13127,7 +13375,7 @@
         "cat:etf:etfs",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.319,
+      "rank_score": 0.32,
       "source_score": {
         "label": "proven",
         "scored": 48,
@@ -13171,9 +13419,9 @@
       "rank_score": 0.566,
       "source_score": {
         "label": "proven",
-        "scored": 367,
+        "scored": 368,
         "hit_rate": 0.919,
-        "reaction_rate": 0.232
+        "reaction_rate": 0.234
       }
     },
     {
@@ -13209,12 +13457,12 @@
         "cat:other:default",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.388,
+      "rank_score": 0.39,
       "source_score": {
         "label": "proven",
-        "scored": 85,
+        "scored": 71,
         "hit_rate": 0.5,
-        "reaction_rate": 0.365
+        "reaction_rate": 0.394
       }
     },
     {
@@ -13250,7 +13498,7 @@
         "cat:exchange:binance",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.308,
+      "rank_score": 0.311,
       "source_score": {
         "label": "proven",
         "scored": 32,
@@ -13285,7 +13533,7 @@
         "cat:other:default",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.639,
+      "rank_score": 0.64,
       "source_score": {
         "label": "proven",
         "scored": 230,
@@ -13320,7 +13568,7 @@
         "cat:other:default",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.639,
+      "rank_score": 0.64,
       "source_score": {
         "label": "proven",
         "scored": 230,
@@ -13400,8 +13648,8 @@
       "source_score": {
         "label": "proven",
         "scored": 320,
-        "hit_rate": 0.9,
-        "reaction_rate": 0.338
+        "hit_rate": 0.897,
+        "reaction_rate": 0.353
       }
     },
     {
@@ -13433,12 +13681,12 @@
         "cat:other:default",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.602,
+      "rank_score": 0.605,
       "source_score": {
         "label": "proven",
-        "scored": 367,
+        "scored": 368,
         "hit_rate": 0.919,
-        "reaction_rate": 0.232
+        "reaction_rate": 0.234
       }
     },
     {
@@ -13468,12 +13716,12 @@
         "cat:other:default",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.54,
+      "rank_score": 0.504,
       "source_score": {
         "label": "proven",
-        "scored": 242,
-        "hit_rate": 0.8,
-        "reaction_rate": 0.256
+        "scored": 244,
+        "hit_rate": 0.727,
+        "reaction_rate": 0.258
       }
     },
     {
@@ -13503,7 +13751,7 @@
         "cat:other:default",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.33,
+      "rank_score": 0.332,
       "source_score": {
         "label": "proven",
         "scored": 48,
@@ -13544,7 +13792,7 @@
         "cat:other:default",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.638,
+      "rank_score": 0.64,
       "source_score": {
         "label": "proven",
         "scored": 230,
@@ -13579,12 +13827,12 @@
         "cat:other:default",
         "dir:bullish:launch"
       ],
-      "rank_score": 0.385,
+      "rank_score": 0.386,
       "source_score": {
         "label": "proven",
-        "scored": 85,
+        "scored": 71,
         "hit_rate": 0.5,
-        "reaction_rate": 0.365
+        "reaction_rate": 0.394
       }
     },
     {
@@ -13614,12 +13862,12 @@
         "cat:protocol:upgrade",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.598,
+      "rank_score": 0.596,
       "source_score": {
         "label": "proven",
         "scored": 320,
-        "hit_rate": 0.9,
-        "reaction_rate": 0.338
+        "hit_rate": 0.897,
+        "reaction_rate": 0.353
       }
     },
     {
@@ -13655,7 +13903,7 @@
         "cat:other:default",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.638,
+      "rank_score": 0.64,
       "source_score": {
         "label": "proven",
         "scored": 230,
@@ -13696,7 +13944,7 @@
         "cat:exchange:coinbase",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.628,
+      "rank_score": 0.633,
       "source_score": {
         "label": "proven",
         "scored": 119,
@@ -13731,12 +13979,12 @@
         "cat:macro:inflation",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.508,
+      "rank_score": 0.471,
       "source_score": {
         "label": "proven",
-        "scored": 242,
-        "hit_rate": 0.8,
-        "reaction_rate": 0.256
+        "scored": 244,
+        "hit_rate": 0.727,
+        "reaction_rate": 0.258
       }
     },
     {
@@ -13772,7 +14020,7 @@
         "cat:other:default",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.138,
+      "rank_score": 0.14,
       "source_score": {
         "label": "proven",
         "scored": 58,
@@ -13807,7 +14055,7 @@
         "cat:exchange:binance",
         "dir:bearish:falls?"
       ],
-      "rank_score": 0.346,
+      "rank_score": 0.348,
       "source_score": {
         "label": "proven",
         "scored": 80,
@@ -13848,7 +14096,7 @@
         "cat:exchange:binance",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.12,
+      "rank_score": 0.123,
       "source_score": {
         "label": "proven",
         "scored": 379,
@@ -13883,7 +14131,7 @@
         "cat:other:default",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.201,
+      "rank_score": 0.202,
       "source_score": {
         "label": "proven",
         "scored": 64,
@@ -13924,7 +14172,7 @@
         "cat:exchange:binance",
         "dir:bullish:climbs?"
       ],
-      "rank_score": 0.115,
+      "rank_score": 0.118,
       "source_score": {
         "label": "proven",
         "scored": 379,
@@ -13965,12 +14213,12 @@
         "cat:exchange:exchange",
         "dir:bearish:hack"
       ],
-      "rank_score": 0.599,
+      "rank_score": 0.605,
       "source_score": {
         "label": "proven",
         "scored": 320,
-        "hit_rate": 0.9,
-        "reaction_rate": 0.338
+        "hit_rate": 0.897,
+        "reaction_rate": 0.353
       }
     },
     {
@@ -14006,12 +14254,12 @@
         "cat:other:default",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.638,
+      "rank_score": 0.64,
       "source_score": {
         "label": "proven",
-        "scored": 62,
+        "scored": 55,
         "hit_rate": 1.0,
-        "reaction_rate": 0.258
+        "reaction_rate": 0.273
       }
     },
     {
@@ -14047,12 +14295,12 @@
         "cat:other:default",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.388,
+      "rank_score": 0.39,
       "source_score": {
         "label": "proven",
-        "scored": 85,
+        "scored": 71,
         "hit_rate": 0.5,
-        "reaction_rate": 0.365
+        "reaction_rate": 0.394
       }
     },
     {
@@ -14088,12 +14336,12 @@
         "cat:other:default",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.538,
+      "rank_score": 0.503,
       "source_score": {
         "label": "proven",
-        "scored": 242,
-        "hit_rate": 0.8,
-        "reaction_rate": 0.256
+        "scored": 244,
+        "hit_rate": 0.727,
+        "reaction_rate": 0.258
       }
     },
     {
@@ -14129,12 +14377,12 @@
         "cat:other:default",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.598,
+      "rank_score": 0.599,
       "source_score": {
         "label": "proven",
-        "scored": 367,
+        "scored": 368,
         "hit_rate": 0.919,
-        "reaction_rate": 0.232
+        "reaction_rate": 0.234
       }
     },
     {
@@ -14170,12 +14418,12 @@
         "cat:other:default",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.598,
+      "rank_score": 0.599,
       "source_score": {
         "label": "proven",
-        "scored": 367,
+        "scored": 368,
         "hit_rate": 0.919,
-        "reaction_rate": 0.232
+        "reaction_rate": 0.234
       }
     },
     {
@@ -14240,7 +14488,7 @@
         "cat:other:default",
         "dir:bearish:slides?"
       ],
-      "rank_score": 0.391,
+      "rank_score": 0.392,
       "source_score": {
         "label": "proven",
         "scored": 80,
@@ -14320,8 +14568,8 @@
       "source_score": {
         "label": "proven",
         "scored": 320,
-        "hit_rate": 0.9,
-        "reaction_rate": 0.338
+        "hit_rate": 0.897,
+        "reaction_rate": 0.353
       }
     },
     {
@@ -14357,10 +14605,10 @@
         "cat:other:default",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.55,
+      "rank_score": 0.551,
       "source_score": {
         "label": "proven",
-        "scored": 745,
+        "scored": 740,
         "hit_rate": 0.823,
         "reaction_rate": 0.353
       }
@@ -14402,8 +14650,8 @@
       "source_score": {
         "label": "proven",
         "scored": 320,
-        "hit_rate": 0.9,
-        "reaction_rate": 0.338
+        "hit_rate": 0.897,
+        "reaction_rate": 0.353
       }
     },
     {
@@ -14433,12 +14681,12 @@
         "cat:other:default",
         "dir:bullish:surge"
       ],
-      "rank_score": 0.39,
+      "rank_score": 0.391,
       "source_score": {
         "label": "proven",
-        "scored": 85,
+        "scored": 71,
         "hit_rate": 0.5,
-        "reaction_rate": 0.365
+        "reaction_rate": 0.394
       }
     },
     {
@@ -14468,12 +14716,12 @@
         "cat:protocol:staking",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.549,
+      "rank_score": 0.512,
       "source_score": {
         "label": "proven",
-        "scored": 242,
-        "hit_rate": 0.8,
-        "reaction_rate": 0.256
+        "scored": 244,
+        "hit_rate": 0.727,
+        "reaction_rate": 0.258
       }
     },
     {
@@ -14509,7 +14757,7 @@
         "cat:exchange:binance",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.12,
+      "rank_score": 0.123,
       "source_score": {
         "label": "proven",
         "scored": 379,
@@ -14548,8 +14796,8 @@
       "source_score": {
         "label": "proven",
         "scored": 320,
-        "hit_rate": 0.9,
-        "reaction_rate": 0.338
+        "hit_rate": 0.897,
+        "reaction_rate": 0.353
       }
     },
     {
@@ -14579,7 +14827,7 @@
         "cat:other:default",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.497,
+      "rank_score": 0.498,
       "source_score": {
         "label": "proven",
         "scored": 52,
@@ -14618,8 +14866,8 @@
       "source_score": {
         "label": "proven",
         "scored": 320,
-        "hit_rate": 0.9,
-        "reaction_rate": 0.338
+        "hit_rate": 0.897,
+        "reaction_rate": 0.353
       }
     },
     {
@@ -14649,12 +14897,12 @@
         "cat:other:default",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.539,
+      "rank_score": 0.504,
       "source_score": {
         "label": "proven",
-        "scored": 242,
-        "hit_rate": 0.8,
-        "reaction_rate": 0.256
+        "scored": 244,
+        "hit_rate": 0.727,
+        "reaction_rate": 0.258
       }
     },
     {
@@ -14686,12 +14934,12 @@
         "cat:etf:etfs",
         "dir:bearish:outflows?"
       ],
-      "rank_score": 0.574,
+      "rank_score": 0.575,
       "source_score": {
         "label": "proven",
-        "scored": 367,
+        "scored": 368,
         "hit_rate": 0.919,
-        "reaction_rate": 0.232
+        "reaction_rate": 0.234
       }
     },
     {
@@ -14721,7 +14969,7 @@
         "cat:other:default",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.639,
+      "rank_score": 0.64,
       "source_score": {
         "label": "proven",
         "scored": 230,
@@ -14762,7 +15010,7 @@
         "cat:exchange:binance",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.12,
+      "rank_score": 0.123,
       "source_score": {
         "label": "proven",
         "scored": 379,
@@ -14803,7 +15051,7 @@
         "cat:exchange:coinbase",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.628,
+      "rank_score": 0.633,
       "source_score": {
         "label": "proven",
         "scored": 98,
@@ -14844,7 +15092,7 @@
         "cat:other:default",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.638,
+      "rank_score": 0.64,
       "source_score": {
         "label": "proven",
         "scored": 142,
@@ -14879,7 +15127,7 @@
         "cat:other:default",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.39,
+      "rank_score": 0.391,
       "source_score": {
         "label": "proven",
         "scored": 80,
@@ -14955,7 +15203,7 @@
         "cat:exchange:binance",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.12,
+      "rank_score": 0.123,
       "source_score": {
         "label": "proven",
         "scored": 379,
@@ -14990,7 +15238,7 @@
         "cat:other:default",
         "dir:bullish:jumps?"
       ],
-      "rank_score": 0.641,
+      "rank_score": 0.642,
       "source_score": {
         "label": "proven",
         "scored": 142,
@@ -15027,7 +15275,7 @@
         "cat:exchange:exchange",
         "dir:bearish:hack"
       ],
-      "rank_score": 0.282,
+      "rank_score": 0.297,
       "source_score": {
         "label": "unproven",
         "scored": 4,
@@ -15062,7 +15310,7 @@
         "cat:other:default",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.39,
+      "rank_score": 0.391,
       "source_score": {
         "label": "proven",
         "scored": 80,
@@ -15097,12 +15345,12 @@
         "cat:exchange:binance",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.581,
+      "rank_score": 0.584,
       "source_score": {
         "label": "proven",
-        "scored": 367,
+        "scored": 368,
         "hit_rate": 0.919,
-        "reaction_rate": 0.232
+        "reaction_rate": 0.234
       }
     },
     {
@@ -15138,10 +15386,10 @@
         "cat:other:default",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.55,
+      "rank_score": 0.551,
       "source_score": {
         "label": "proven",
-        "scored": 745,
+        "scored": 740,
         "hit_rate": 0.823,
         "reaction_rate": 0.353
       }
@@ -15179,10 +15427,10 @@
         "cat:other:default",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.55,
+      "rank_score": 0.551,
       "source_score": {
         "label": "proven",
-        "scored": 745,
+        "scored": 740,
         "hit_rate": 0.823,
         "reaction_rate": 0.353
       }
@@ -15220,12 +15468,12 @@
         "cat:exchange:lists",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.531,
+      "rank_score": 0.498,
       "source_score": {
         "label": "proven",
-        "scored": 242,
-        "hit_rate": 0.8,
-        "reaction_rate": 0.256
+        "scored": 244,
+        "hit_rate": 0.727,
+        "reaction_rate": 0.258
       }
     },
     {
@@ -15261,12 +15509,12 @@
         "cat:protocol:exploit",
         "dir:bearish:hack"
       ],
-      "rank_score": 0.585,
+      "rank_score": 0.584,
       "source_score": {
         "label": "proven",
         "scored": 320,
-        "hit_rate": 0.9,
-        "reaction_rate": 0.338
+        "hit_rate": 0.897,
+        "reaction_rate": 0.353
       }
     },
     {
@@ -15296,7 +15544,7 @@
         "cat:other:default",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.14,
+      "rank_score": 0.141,
       "source_score": {
         "label": "proven",
         "scored": 58,
@@ -15337,7 +15585,7 @@
         "cat:other:default",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.138,
+      "rank_score": 0.14,
       "source_score": {
         "label": "proven",
         "scored": 379,
@@ -15381,9 +15629,9 @@
       "rank_score": 0.562,
       "source_score": {
         "label": "proven",
-        "scored": 367,
+        "scored": 368,
         "hit_rate": 0.919,
-        "reaction_rate": 0.232
+        "reaction_rate": 0.234
       }
     },
     {
@@ -15413,7 +15661,7 @@
         "cat:other:default",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.327,
+      "rank_score": 0.329,
       "source_score": {
         "label": "proven",
         "scored": 32,
@@ -15454,12 +15702,12 @@
         "cat:other:default",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.598,
+      "rank_score": 0.599,
       "source_score": {
         "label": "proven",
-        "scored": 367,
+        "scored": 368,
         "hit_rate": 0.919,
-        "reaction_rate": 0.232
+        "reaction_rate": 0.234
       }
     },
     {
@@ -15495,10 +15743,10 @@
         "cat:other:default",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.55,
+      "rank_score": 0.551,
       "source_score": {
         "label": "proven",
-        "scored": 745,
+        "scored": 740,
         "hit_rate": 0.823,
         "reaction_rate": 0.353
       }
@@ -15530,7 +15778,7 @@
         "cat:exchange:binance",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.115,
+      "rank_score": 0.118,
       "source_score": {
         "label": "proven",
         "scored": 379,
@@ -15571,10 +15819,10 @@
         "cat:other:default",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.55,
+      "rank_score": 0.551,
       "source_score": {
         "label": "proven",
-        "scored": 745,
+        "scored": 740,
         "hit_rate": 0.823,
         "reaction_rate": 0.353
       }
@@ -15606,7 +15854,7 @@
         "cat:other:default",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.639,
+      "rank_score": 0.64,
       "source_score": {
         "label": "proven",
         "scored": 230,
@@ -15647,12 +15895,12 @@
         "cat:regulation:bill",
         "dir:bullish:approv"
       ],
-      "rank_score": 0.505,
+      "rank_score": 0.468,
       "source_score": {
         "label": "proven",
-        "scored": 242,
-        "hit_rate": 0.8,
-        "reaction_rate": 0.256
+        "scored": 244,
+        "hit_rate": 0.727,
+        "reaction_rate": 0.258
       }
     },
     {
@@ -15688,7 +15936,7 @@
         "cat:other:default",
         "dir:bullish:partnership"
       ],
-      "rank_score": 0.307,
+      "rank_score": 0.308,
       "source_score": {
         "label": "proven",
         "scored": 105,
@@ -15725,12 +15973,12 @@
         "cat:etf:etf",
         "dir:bullish:inflows?"
       ],
-      "rank_score": 0.527,
+      "rank_score": 0.49,
       "source_score": {
         "label": "proven",
-        "scored": 242,
-        "hit_rate": 0.8,
-        "reaction_rate": 0.256
+        "scored": 244,
+        "hit_rate": 0.727,
+        "reaction_rate": 0.258
       }
     },
     {
@@ -15770,43 +16018,8 @@
       "source_score": {
         "label": "proven",
         "scored": 320,
-        "hit_rate": 0.9,
-        "reaction_rate": 0.338
-      }
-    },
-    {
-      "id": "43c57af7451041e9",
-      "title": "Adam Back: We May See Satoshi\u2019s Bitcoin Move in Our Lifetime On December 17, 2026, Blockstream CEO Adam Back @adam3us said in an interview \u2026",
-      "url": "https://x.com/WuBlockchain/status/2135525806550012182",
-      "image": "https://pbs.twimg.com/amplify_video_thumb/2135288031779467264/img/WeVL-gMXbauQbSSB.jpg",
-      "source": "Wu Blockchain",
-      "sources": [
-        "Wu Blockchain"
-      ],
-      "tier": "social",
-      "kind": "post",
-      "group": "person",
-      "handle": "WuBlockchain",
-      "source_id": "fx-wublockchain",
-      "published_at": "2026-12-23T00:00:03Z",
-      "published_et": "2026-12-23 00:00 UTC",
-      "coins": [
-        "BTC"
-      ],
-      "market_wide": false,
-      "category": "other",
-      "direction": "unrated",
-      "rules": [
-        "coin:BTC:bitcoin",
-        "cat:other:default",
-        "dir:unrated:no-wording-match"
-      ],
-      "rank_score": 0.599,
-      "source_score": {
-        "label": "proven",
-        "scored": 367,
-        "hit_rate": 0.919,
-        "reaction_rate": 0.232
+        "hit_rate": 0.897,
+        "reaction_rate": 0.353
       }
     },
     {
@@ -15842,7 +16055,7 @@
         "cat:other:default",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.478,
+      "rank_score": 0.479,
       "source_score": {
         "label": "proven",
         "scored": 56,
@@ -15883,7 +16096,7 @@
         "cat:other:default",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.478,
+      "rank_score": 0.479,
       "source_score": {
         "label": "proven",
         "scored": 56,
@@ -15918,7 +16131,7 @@
         "cat:other:default",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.221,
+      "rank_score": 0.224,
       "source_score": {
         "label": "proven",
         "scored": 64,
@@ -15959,12 +16172,12 @@
         "cat:protocol:bridge",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.6,
+      "rank_score": 0.564,
       "source_score": {
         "label": "proven",
-        "scored": 242,
-        "hit_rate": 0.8,
-        "reaction_rate": 0.256
+        "scored": 244,
+        "hit_rate": 0.727,
+        "reaction_rate": 0.258
       }
     },
     {
@@ -15994,7 +16207,7 @@
         "cat:other:default",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.201,
+      "rank_score": 0.202,
       "source_score": {
         "label": "proven",
         "scored": 64,
@@ -16035,12 +16248,12 @@
         "cat:exchange:exchange",
         "dir:bearish:halts?"
       ],
-      "rank_score": 0.618,
+      "rank_score": 0.627,
       "source_score": {
         "label": "proven",
         "scored": 320,
-        "hit_rate": 0.9,
-        "reaction_rate": 0.338
+        "hit_rate": 0.897,
+        "reaction_rate": 0.353
       }
     },
     {
@@ -16076,7 +16289,7 @@
         "cat:other:default",
         "dir:bullish:partnership"
       ],
-      "rank_score": 0.307,
+      "rank_score": 0.308,
       "source_score": {
         "label": "proven",
         "scored": 105,
@@ -16111,12 +16324,12 @@
         "cat:other:default",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.534,
+      "rank_score": 0.498,
       "source_score": {
         "label": "proven",
-        "scored": 242,
-        "hit_rate": 0.8,
-        "reaction_rate": 0.256
+        "scored": 244,
+        "hit_rate": 0.727,
+        "reaction_rate": 0.258
       }
     },
     {
@@ -16146,7 +16359,7 @@
         "cat:other:default",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.639,
+      "rank_score": 0.64,
       "source_score": {
         "label": "proven",
         "scored": 230,
@@ -16181,12 +16394,12 @@
         "cat:other:default",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.64,
+      "rank_score": 0.641,
       "source_score": {
         "label": "proven",
-        "scored": 62,
+        "scored": 55,
         "hit_rate": 1.0,
-        "reaction_rate": 0.258
+        "reaction_rate": 0.273
       }
     },
     {
@@ -16216,7 +16429,7 @@
         "cat:other:default",
         "dir:bullish:all-time high"
       ],
-      "rank_score": 0.498,
+      "rank_score": 0.499,
       "source_score": {
         "label": "proven",
         "scored": 52,
@@ -16251,7 +16464,7 @@
         "cat:protocol:bridge",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.558,
+      "rank_score": 0.559,
       "source_score": {
         "label": "proven",
         "scored": 52,
@@ -16286,7 +16499,7 @@
         "cat:other:default",
         "dir:bullish:rall"
       ],
-      "rank_score": 0.498,
+      "rank_score": 0.499,
       "source_score": {
         "label": "proven",
         "scored": 52,
@@ -16362,7 +16575,7 @@
         "cat:exchange:listing",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.631,
+      "rank_score": 0.634,
       "source_score": {
         "label": "proven",
         "scored": 230,
@@ -16403,12 +16616,12 @@
         "cat:other:default",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.312,
+      "rank_score": 0.306,
       "source_score": {
         "label": "proven",
-        "scored": 164,
+        "scored": 171,
         "hit_rate": null,
-        "reaction_rate": 0.348
+        "reaction_rate": 0.333
       }
     },
     {
@@ -16438,7 +16651,7 @@
         "cat:other:default",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.639,
+      "rank_score": 0.64,
       "source_score": {
         "label": "proven",
         "scored": 230,
@@ -16473,7 +16686,7 @@
         "cat:other:default",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.497,
+      "rank_score": 0.498,
       "source_score": {
         "label": "proven",
         "scored": 52,
@@ -16508,7 +16721,7 @@
         "cat:other:default",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.497,
+      "rank_score": 0.498,
       "source_score": {
         "label": "proven",
         "scored": 52,
@@ -16549,12 +16762,12 @@
         "cat:other:default",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.329,
+      "rank_score": 0.318,
       "source_score": {
         "label": "proven",
-        "scored": 21,
+        "scored": 28,
         "hit_rate": null,
-        "reaction_rate": 0.381
+        "reaction_rate": 0.357
       }
     },
     {
@@ -16590,12 +16803,12 @@
         "cat:other:default",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.312,
+      "rank_score": 0.306,
       "source_score": {
         "label": "proven",
-        "scored": 164,
+        "scored": 171,
         "hit_rate": null,
-        "reaction_rate": 0.348
+        "reaction_rate": 0.333
       }
     },
     {
@@ -16631,7 +16844,7 @@
         "cat:other:default",
         "dir:bullish:partnership"
       ],
-      "rank_score": 0.307,
+      "rank_score": 0.308,
       "source_score": {
         "label": "proven",
         "scored": 105,
@@ -16666,12 +16879,12 @@
         "cat:protocol:bridge",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.592,
+      "rank_score": 0.556,
       "source_score": {
         "label": "proven",
-        "scored": 242,
-        "hit_rate": 0.8,
-        "reaction_rate": 0.256
+        "scored": 244,
+        "hit_rate": 0.727,
+        "reaction_rate": 0.258
       }
     },
     {
@@ -16707,53 +16920,12 @@
         "cat:other:default",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.312,
+      "rank_score": 0.306,
       "source_score": {
         "label": "proven",
-        "scored": 164,
+        "scored": 171,
         "hit_rate": null,
-        "reaction_rate": 0.348
-      }
-    },
-    {
-      "id": "4592ac3783717d3e",
-      "title": "Source: https://github.com/anthropics/crypto-notes?tab=readme-ov-file",
-      "url": "https://x.com/WuBlockchain/status/2135487523753451658",
-      "image": null,
-      "source": "Wu Blockchain",
-      "sources": [
-        "Wu Blockchain"
-      ],
-      "tier": "social",
-      "kind": "post",
-      "group": "person",
-      "handle": "WuBlockchain",
-      "source_id": "fx-wublockchain",
-      "published_at": "2026-12-22T21:27:55Z",
-      "published_et": "2026-12-22 21:27 UTC",
-      "coins": [
-        "BTC",
-        "ETH",
-        "SOL",
-        "XRP",
-        "DOGE",
-        "HYPE",
-        "BNB"
-      ],
-      "market_wide": true,
-      "category": "other",
-      "direction": "unrated",
-      "rules": [
-        "scope:market-wide",
-        "cat:other:default",
-        "dir:unrated:no-wording-match"
-      ],
-      "rank_score": 0.598,
-      "source_score": {
-        "label": "proven",
-        "scored": 367,
-        "hit_rate": 0.919,
-        "reaction_rate": 0.232
+        "reaction_rate": 0.333
       }
     },
     {
@@ -16787,12 +16959,12 @@
         "cat:other:default",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.314,
+      "rank_score": 0.308,
       "source_score": {
         "label": "proven",
-        "scored": 164,
+        "scored": 171,
         "hit_rate": null,
-        "reaction_rate": 0.348
+        "reaction_rate": 0.333
       }
     },
     {
@@ -16822,7 +16994,7 @@
         "cat:other:default",
         "dir:bullish:surge"
       ],
-      "rank_score": 0.64,
+      "rank_score": 0.641,
       "source_score": {
         "label": "proven",
         "scored": 142,
@@ -16857,7 +17029,7 @@
         "cat:other:default",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.497,
+      "rank_score": 0.498,
       "source_score": {
         "label": "proven",
         "scored": 52,
@@ -16898,12 +17070,12 @@
         "cat:other:default",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.312,
+      "rank_score": 0.306,
       "source_score": {
         "label": "proven",
-        "scored": 164,
+        "scored": 171,
         "hit_rate": null,
-        "reaction_rate": 0.348
+        "reaction_rate": 0.333
       }
     },
     {
@@ -16974,7 +17146,7 @@
         "cat:other:default",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.638,
+      "rank_score": 0.64,
       "source_score": {
         "label": "proven",
         "scored": 63,
@@ -17015,12 +17187,12 @@
         "cat:exchange:exchange",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.606,
+      "rank_score": 0.612,
       "source_score": {
         "label": "proven",
         "scored": 320,
-        "hit_rate": 0.9,
-        "reaction_rate": 0.338
+        "hit_rate": 0.897,
+        "reaction_rate": 0.353
       }
     },
     {
@@ -17050,7 +17222,7 @@
         "cat:protocol:bridge",
         "dir:bullish:approv"
       ],
-      "rank_score": 0.55,
+      "rank_score": 0.551,
       "source_score": {
         "label": "proven",
         "scored": 52,
@@ -17085,12 +17257,12 @@
         "cat:exchange:exchange",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.557,
+      "rank_score": 0.528,
       "source_score": {
         "label": "proven",
-        "scored": 242,
-        "hit_rate": 0.8,
-        "reaction_rate": 0.256
+        "scored": 244,
+        "hit_rate": 0.727,
+        "reaction_rate": 0.258
       }
     },
     {
@@ -17126,7 +17298,7 @@
         "cat:other:default",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.315,
+      "rank_score": 0.317,
       "source_score": {
         "label": "proven",
         "scored": 99,
@@ -17161,7 +17333,7 @@
         "cat:other:default",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.39,
+      "rank_score": 0.391,
       "source_score": {
         "label": "proven",
         "scored": 26,
@@ -17202,7 +17374,7 @@
         "cat:other:default",
         "dir:bullish:launch"
       ],
-      "rank_score": 0.205,
+      "rank_score": 0.206,
       "source_score": {
         "label": "proven",
         "scored": 64,
@@ -17247,8 +17419,8 @@
       "source_score": {
         "label": "proven",
         "scored": 320,
-        "hit_rate": 0.9,
-        "reaction_rate": 0.338
+        "hit_rate": 0.897,
+        "reaction_rate": 0.353
       }
     },
     {
@@ -17284,12 +17456,12 @@
         "cat:other:default",
         "dir:bullish:bullish"
       ],
-      "rank_score": 0.632,
+      "rank_score": 0.631,
       "source_score": {
         "label": "proven",
         "scored": 320,
-        "hit_rate": 0.9,
-        "reaction_rate": 0.338
+        "hit_rate": 0.897,
+        "reaction_rate": 0.353
       }
     },
     {
@@ -17329,8 +17501,8 @@
       "source_score": {
         "label": "proven",
         "scored": 320,
-        "hit_rate": 0.9,
-        "reaction_rate": 0.338
+        "hit_rate": 0.897,
+        "reaction_rate": 0.353
       }
     },
     {
@@ -17360,12 +17532,12 @@
         "cat:other:default",
         "dir:bullish:gains?"
       ],
-      "rank_score": 0.386,
+      "rank_score": 0.387,
       "source_score": {
         "label": "proven",
-        "scored": 85,
+        "scored": 71,
         "hit_rate": 0.5,
-        "reaction_rate": 0.365
+        "reaction_rate": 0.394
       }
     },
     {
@@ -17401,12 +17573,12 @@
         "cat:other:default",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.538,
+      "rank_score": 0.503,
       "source_score": {
         "label": "proven",
-        "scored": 242,
-        "hit_rate": 0.8,
-        "reaction_rate": 0.256
+        "scored": 244,
+        "hit_rate": 0.727,
+        "reaction_rate": 0.258
       }
     },
     {
@@ -17442,7 +17614,7 @@
         "cat:other:default",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.638,
+      "rank_score": 0.64,
       "source_score": {
         "label": "proven",
         "scored": 63,
@@ -17483,7 +17655,7 @@
         "cat:other:default",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.478,
+      "rank_score": 0.479,
       "source_score": {
         "label": "proven",
         "scored": 56,
@@ -17524,12 +17696,12 @@
         "cat:regulation:cftc",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.284,
+      "rank_score": 0.277,
       "source_score": {
         "label": "proven",
-        "scored": 164,
+        "scored": 171,
         "hit_rate": null,
-        "reaction_rate": 0.348
+        "reaction_rate": 0.333
       }
     },
     {
@@ -17565,7 +17737,7 @@
         "cat:other:default",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.138,
+      "rank_score": 0.14,
       "source_score": {
         "label": "proven",
         "scored": 379,
@@ -17600,12 +17772,12 @@
         "cat:regulation:sanction",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.496,
+      "rank_score": 0.46,
       "source_score": {
         "label": "proven",
-        "scored": 242,
-        "hit_rate": 0.8,
-        "reaction_rate": 0.256
+        "scored": 244,
+        "hit_rate": 0.727,
+        "reaction_rate": 0.258
       }
     },
     {
@@ -17641,7 +17813,7 @@
         "cat:exchange:kraken",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.32,
+      "rank_score": 0.323,
       "source_score": {
         "label": "proven",
         "scored": 99,
@@ -17682,7 +17854,7 @@
         "cat:exchange:kraken",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.32,
+      "rank_score": 0.323,
       "source_score": {
         "label": "proven",
         "scored": 99,
@@ -17723,12 +17895,12 @@
         "cat:other:default",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.277,
+      "rank_score": 0.279,
       "source_score": {
         "label": "unproven",
-        "scored": 14,
+        "scored": 9,
         "hit_rate": null,
-        "reaction_rate": 0.5
+        "reaction_rate": 0.778
       }
     },
     {
@@ -17762,7 +17934,7 @@
         "cat:exchange:coinbase",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.626,
+      "rank_score": 0.63,
       "source_score": {
         "label": "proven",
         "scored": 119,
@@ -17797,7 +17969,7 @@
         "cat:exchange:coinbase",
         "dir:bullish:bullish"
       ],
-      "rank_score": 0.53,
+      "rank_score": 0.535,
       "source_score": {
         "label": "proven",
         "scored": 52,
@@ -17832,12 +18004,12 @@
         "cat:etf:etf",
         "dir:bearish:falls?"
       ],
-      "rank_score": 0.563,
+      "rank_score": 0.562,
       "source_score": {
         "label": "proven",
         "scored": 320,
-        "hit_rate": 0.9,
-        "reaction_rate": 0.338
+        "hit_rate": 0.897,
+        "reaction_rate": 0.353
       }
     },
     {
@@ -17873,7 +18045,7 @@
         "cat:exchange:coinbase",
         "dir:bullish:inflows?"
       ],
-      "rank_score": 0.628,
+      "rank_score": 0.633,
       "source_score": {
         "label": "proven",
         "scored": 119,
@@ -17914,7 +18086,7 @@
         "cat:exchange:coinbase",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.628,
+      "rank_score": 0.633,
       "source_score": {
         "label": "proven",
         "scored": 119,
@@ -17955,7 +18127,7 @@
         "cat:exchange:coinbase",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.628,
+      "rank_score": 0.633,
       "source_score": {
         "label": "proven",
         "scored": 119,
@@ -17990,7 +18162,7 @@
         "cat:other:default",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.639,
+      "rank_score": 0.64,
       "source_score": {
         "label": "proven",
         "scored": 230,
@@ -18060,7 +18232,7 @@
         "cat:other:default",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.639,
+      "rank_score": 0.64,
       "source_score": {
         "label": "proven",
         "scored": 230,
@@ -18101,12 +18273,12 @@
         "cat:other:default",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.388,
+      "rank_score": 0.39,
       "source_score": {
         "label": "proven",
-        "scored": 85,
+        "scored": 71,
         "hit_rate": 0.5,
-        "reaction_rate": 0.365
+        "reaction_rate": 0.394
       }
     },
     {
@@ -18142,12 +18314,12 @@
         "cat:other:default",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.538,
+      "rank_score": 0.503,
       "source_score": {
         "label": "proven",
-        "scored": 242,
-        "hit_rate": 0.8,
-        "reaction_rate": 0.256
+        "scored": 244,
+        "hit_rate": 0.727,
+        "reaction_rate": 0.258
       }
     },
     {
@@ -18218,42 +18390,7 @@
         "cat:other:default",
         "dir:bearish:slides?"
       ],
-      "rank_score": 0.639,
-      "source_score": {
-        "label": "proven",
-        "scored": 230,
-        "hit_rate": 1.0,
-        "reaction_rate": 0.187
-      }
-    },
-    {
-      "id": "f4850828a1519bdb",
-      "title": "here are the 25 winners of the @coingecko 'Long Tail' hackathon on @solana \ud83e\udd8e \ud83c\udfc6 congrats to every team that placed, and to everyone else w\u2026",
-      "url": "https://x.com/superteam/status/2135419371468312588",
-      "image": "https://pbs.twimg.com/amplify_video_thumb/2135418225408229376/img/rG-uyT5zKrlvSuZv.jpg",
-      "source": "Solana",
-      "sources": [
-        "Solana"
-      ],
-      "tier": "social",
-      "kind": "post",
-      "group": "company",
-      "handle": "solana",
-      "source_id": "fx-solana",
-      "published_at": "2026-12-22T16:57:06Z",
-      "published_et": "2026-12-22 16:57 UTC",
-      "coins": [
-        "SOL"
-      ],
-      "market_wide": false,
-      "category": "other",
-      "direction": "bearish",
-      "rules": [
-        "coin:SOL:solana",
-        "cat:other:default",
-        "dir:bearish:hack"
-      ],
-      "rank_score": 0.632,
+      "rank_score": 0.64,
       "source_score": {
         "label": "proven",
         "scored": 230,
@@ -18335,7 +18472,7 @@
         "cat:other:default",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.388,
+      "rank_score": 0.39,
       "source_score": {
         "label": "proven",
         "scored": 80,
@@ -18411,7 +18548,7 @@
         "cat:exchange:coinbase",
         "dir:bullish:launch"
       ],
-      "rank_score": 0.616,
+      "rank_score": 0.621,
       "source_score": {
         "label": "proven",
         "scored": 119,
@@ -18452,7 +18589,7 @@
         "cat:regulation:source-default",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.229,
+      "rank_score": 0.23,
       "source_score": {
         "label": "unproven",
         "scored": 7,
@@ -18493,12 +18630,12 @@
         "cat:other:default",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.388,
+      "rank_score": 0.39,
       "source_score": {
         "label": "proven",
-        "scored": 85,
+        "scored": 71,
         "hit_rate": 0.5,
-        "reaction_rate": 0.365
+        "reaction_rate": 0.394
       }
     },
     {
@@ -18528,12 +18665,12 @@
         "cat:other:default",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.54,
+      "rank_score": 0.504,
       "source_score": {
         "label": "proven",
-        "scored": 242,
-        "hit_rate": 0.8,
-        "reaction_rate": 0.256
+        "scored": 244,
+        "hit_rate": 0.727,
+        "reaction_rate": 0.258
       }
     },
     {
@@ -18569,7 +18706,7 @@
         "cat:other:default",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.138,
+      "rank_score": 0.14,
       "source_score": {
         "label": "proven",
         "scored": 379,
@@ -18604,7 +18741,7 @@
         "cat:other:default",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.497,
+      "rank_score": 0.498,
       "source_score": {
         "label": "proven",
         "scored": 52,
@@ -18639,7 +18776,7 @@
         "cat:other:default",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.497,
+      "rank_score": 0.498,
       "source_score": {
         "label": "proven",
         "scored": 52,
@@ -18680,7 +18817,7 @@
         "cat:other:default",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.209,
+      "rank_score": 0.21,
       "source_score": {
         "label": "proven",
         "scored": 64,
@@ -18715,12 +18852,12 @@
         "cat:other:default",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.314,
+      "rank_score": 0.307,
       "source_score": {
         "label": "proven",
-        "scored": 164,
+        "scored": 171,
         "hit_rate": null,
-        "reaction_rate": 0.348
+        "reaction_rate": 0.333
       }
     },
     {
@@ -18750,12 +18887,12 @@
         "cat:other:default",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.39,
+      "rank_score": 0.391,
       "source_score": {
         "label": "proven",
-        "scored": 85,
+        "scored": 71,
         "hit_rate": 0.5,
-        "reaction_rate": 0.365
+        "reaction_rate": 0.394
       }
     },
     {
@@ -18791,12 +18928,12 @@
         "cat:other:default",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.312,
+      "rank_score": 0.306,
       "source_score": {
         "label": "proven",
-        "scored": 164,
+        "scored": 171,
         "hit_rate": null,
-        "reaction_rate": 0.348
+        "reaction_rate": 0.333
       }
     },
     {
@@ -18832,7 +18969,7 @@
         "cat:other:default",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.209,
+      "rank_score": 0.21,
       "source_score": {
         "label": "proven",
         "scored": 64,
@@ -18908,7 +19045,7 @@
         "cat:exchange:kraken",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.32,
+      "rank_score": 0.323,
       "source_score": {
         "label": "proven",
         "scored": 99,
@@ -18949,7 +19086,7 @@
         "cat:other:default",
         "dir:bullish:partnership"
       ],
-      "rank_score": 0.64,
+      "rank_score": 0.641,
       "source_score": {
         "label": "proven",
         "scored": 142,
@@ -18990,7 +19127,7 @@
         "cat:other:default",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.638,
+      "rank_score": 0.64,
       "source_score": {
         "label": "proven",
         "scored": 63,
@@ -19025,7 +19162,7 @@
         "cat:exchange:kraken",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.321,
+      "rank_score": 0.324,
       "source_score": {
         "label": "proven",
         "scored": 99,
@@ -19060,7 +19197,7 @@
         "cat:other:default",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.201,
+      "rank_score": 0.202,
       "source_score": {
         "label": "proven",
         "scored": 64,
@@ -19101,12 +19238,12 @@
         "cat:other:default",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.312,
+      "rank_score": 0.306,
       "source_score": {
         "label": "proven",
-        "scored": 164,
+        "scored": 171,
         "hit_rate": null,
-        "reaction_rate": 0.348
+        "reaction_rate": 0.333
       }
     },
     {
@@ -19142,7 +19279,7 @@
         "cat:other:default",
         "dir:bullish:partnership"
       ],
-      "rank_score": 0.307,
+      "rank_score": 0.308,
       "source_score": {
         "label": "proven",
         "scored": 105,
@@ -19177,12 +19314,12 @@
         "cat:protocol:bridge",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.592,
+      "rank_score": 0.556,
       "source_score": {
         "label": "proven",
-        "scored": 242,
-        "hit_rate": 0.8,
-        "reaction_rate": 0.256
+        "scored": 244,
+        "hit_rate": 0.727,
+        "reaction_rate": 0.258
       }
     },
     {
@@ -19212,7 +19349,7 @@
         "cat:other:default",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.201,
+      "rank_score": 0.202,
       "source_score": {
         "label": "proven",
         "scored": 64,
@@ -19247,7 +19384,7 @@
         "cat:other:default",
         "dir:bearish:drops?"
       ],
-      "rank_score": 0.49,
+      "rank_score": 0.491,
       "source_score": {
         "label": "proven",
         "scored": 52,
@@ -19282,7 +19419,7 @@
         "cat:other:default",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.39,
+      "rank_score": 0.391,
       "source_score": {
         "label": "proven",
         "scored": 26,
@@ -19327,8 +19464,8 @@
       "source_score": {
         "label": "proven",
         "scored": 320,
-        "hit_rate": 0.9,
-        "reaction_rate": 0.338
+        "hit_rate": 0.897,
+        "reaction_rate": 0.353
       }
     },
     {
@@ -19364,7 +19501,7 @@
         "cat:other:default",
         "dir:bullish:partnership"
       ],
-      "rank_score": 0.307,
+      "rank_score": 0.308,
       "source_score": {
         "label": "proven",
         "scored": 105,
@@ -19405,12 +19542,12 @@
         "cat:other:default",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.312,
+      "rank_score": 0.306,
       "source_score": {
         "label": "proven",
-        "scored": 164,
+        "scored": 171,
         "hit_rate": null,
-        "reaction_rate": 0.348
+        "reaction_rate": 0.333
       }
     },
     {
@@ -19446,7 +19583,7 @@
         "cat:other:default",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.277,
+      "rank_score": 0.279,
       "source_score": {
         "label": "unproven",
         "scored": 2,
@@ -19487,7 +19624,7 @@
         "cat:exchange:kraken",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.393,
+      "rank_score": 0.396,
       "source_score": {
         "label": "proven",
         "scored": 80,
@@ -19526,8 +19663,8 @@
       "source_score": {
         "label": "proven",
         "scored": 320,
-        "hit_rate": 0.9,
-        "reaction_rate": 0.338
+        "hit_rate": 0.897,
+        "reaction_rate": 0.353
       }
     },
     {
@@ -19563,12 +19700,12 @@
         "cat:protocol:upgrade",
         "dir:bullish:launch"
       ],
-      "rank_score": 0.602,
+      "rank_score": 0.601,
       "source_score": {
         "label": "proven",
         "scored": 320,
-        "hit_rate": 0.9,
-        "reaction_rate": 0.338
+        "hit_rate": 0.897,
+        "reaction_rate": 0.353
       }
     },
     {
@@ -19598,12 +19735,12 @@
         "cat:market_structure:liquidation",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.673,
+      "rank_score": 0.637,
       "source_score": {
         "label": "proven",
-        "scored": 242,
-        "hit_rate": 0.8,
-        "reaction_rate": 0.256
+        "scored": 244,
+        "hit_rate": 0.727,
+        "reaction_rate": 0.258
       }
     },
     {
@@ -19639,7 +19776,7 @@
         "cat:other:default",
         "dir:bullish:partnership"
       ],
-      "rank_score": 0.307,
+      "rank_score": 0.308,
       "source_score": {
         "label": "proven",
         "scored": 105,
@@ -19680,7 +19817,7 @@
         "cat:other:default",
         "dir:bullish:partnership"
       ],
-      "rank_score": 0.307,
+      "rank_score": 0.308,
       "source_score": {
         "label": "proven",
         "scored": 105,
@@ -19721,7 +19858,7 @@
         "cat:other:default",
         "dir:bullish:partnership"
       ],
-      "rank_score": 0.307,
+      "rank_score": 0.308,
       "source_score": {
         "label": "proven",
         "scored": 105,
@@ -19797,12 +19934,12 @@
         "cat:other:default",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.38,
+      "rank_score": 0.382,
       "source_score": {
         "label": "proven",
-        "scored": 85,
+        "scored": 71,
         "hit_rate": 0.5,
-        "reaction_rate": 0.365
+        "reaction_rate": 0.394
       }
     },
     {
@@ -19838,7 +19975,7 @@
         "cat:other:default",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.138,
+      "rank_score": 0.14,
       "source_score": {
         "label": "proven",
         "scored": 379,
@@ -19877,8 +20014,8 @@
       "source_score": {
         "label": "proven",
         "scored": 320,
-        "hit_rate": 0.9,
-        "reaction_rate": 0.338
+        "hit_rate": 0.897,
+        "reaction_rate": 0.353
       }
     },
     {
@@ -19908,7 +20045,7 @@
         "cat:other:default",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.39,
+      "rank_score": 0.391,
       "source_score": {
         "label": "proven",
         "scored": 80,
@@ -19952,9 +20089,9 @@
       "rank_score": 0.366,
       "source_score": {
         "label": "proven",
-        "scored": 85,
+        "scored": 71,
         "hit_rate": 0.5,
-        "reaction_rate": 0.365
+        "reaction_rate": 0.394
       }
     },
     {
@@ -19990,7 +20127,7 @@
         "cat:other:default",
         "dir:bearish:hack"
       ],
-      "rank_score": 0.308,
+      "rank_score": 0.31,
       "source_score": {
         "label": "proven",
         "scored": 99,
@@ -20031,12 +20168,12 @@
         "cat:other:default",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.312,
+      "rank_score": 0.306,
       "source_score": {
         "label": "proven",
-        "scored": 164,
+        "scored": 171,
         "hit_rate": null,
-        "reaction_rate": 0.348
+        "reaction_rate": 0.333
       }
     },
     {
@@ -20066,7 +20203,7 @@
         "cat:other:default",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.38,
+      "rank_score": 0.382,
       "source_score": {
         "label": "proven",
         "scored": 80,
@@ -20107,12 +20244,12 @@
         "cat:regulation:bill",
         "dir:bullish:approv"
       ],
-      "rank_score": 0.555,
+      "rank_score": 0.553,
       "source_score": {
         "label": "proven",
         "scored": 320,
-        "hit_rate": 0.9,
-        "reaction_rate": 0.338
+        "hit_rate": 0.897,
+        "reaction_rate": 0.353
       }
     },
     {
@@ -20148,7 +20285,7 @@
         "cat:exchange:coinbase",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.628,
+      "rank_score": 0.633,
       "source_score": {
         "label": "proven",
         "scored": 119,
@@ -20183,12 +20320,12 @@
         "cat:other:default",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.54,
+      "rank_score": 0.504,
       "source_score": {
         "label": "proven",
-        "scored": 242,
-        "hit_rate": 0.8,
-        "reaction_rate": 0.256
+        "scored": 244,
+        "hit_rate": 0.727,
+        "reaction_rate": 0.258
       }
     },
     {
@@ -20228,8 +20365,8 @@
       "source_score": {
         "label": "proven",
         "scored": 320,
-        "hit_rate": 0.9,
-        "reaction_rate": 0.338
+        "hit_rate": 0.897,
+        "reaction_rate": 0.353
       }
     },
     {
@@ -20265,7 +20402,7 @@
         "cat:other:default",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.478,
+      "rank_score": 0.479,
       "source_score": {
         "label": "proven",
         "scored": 56,
@@ -20306,7 +20443,7 @@
         "cat:regulation:lawsuit",
         "dir:bearish:lawsuit"
       ],
-      "rank_score": 0.33,
+      "rank_score": 0.331,
       "source_score": {
         "label": "proven",
         "scored": 80,
@@ -20341,12 +20478,12 @@
         "cat:macro:treasury",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.543,
+      "rank_score": 0.542,
       "source_score": {
         "label": "proven",
         "scored": 320,
-        "hit_rate": 0.9,
-        "reaction_rate": 0.338
+        "hit_rate": 0.897,
+        "reaction_rate": 0.353
       }
     },
     {
@@ -20382,12 +20519,12 @@
         "cat:exchange:coinbase",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.528,
+      "rank_score": 0.497,
       "source_score": {
         "label": "proven",
-        "scored": 242,
-        "hit_rate": 0.8,
-        "reaction_rate": 0.256
+        "scored": 244,
+        "hit_rate": 0.727,
+        "reaction_rate": 0.258
       }
     },
     {
@@ -20417,12 +20554,12 @@
         "cat:protocol:mainnet",
         "dir:bullish:launch"
       ],
-      "rank_score": 0.61,
+      "rank_score": 0.611,
       "source_score": {
         "label": "proven",
         "scored": 320,
-        "hit_rate": 0.9,
-        "reaction_rate": 0.338
+        "hit_rate": 0.897,
+        "reaction_rate": 0.353
       }
     },
     {
@@ -20452,12 +20589,12 @@
         "cat:regulation:bill",
         "dir:bearish:slides?"
       ],
-      "rank_score": 0.564,
+      "rank_score": 0.562,
       "source_score": {
         "label": "proven",
         "scored": 320,
-        "hit_rate": 0.9,
-        "reaction_rate": 0.338
+        "hit_rate": 0.897,
+        "reaction_rate": 0.353
       }
     },
     {
@@ -20493,12 +20630,12 @@
         "cat:regulation:charged",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.364,
+      "rank_score": 0.365,
       "source_score": {
         "label": "proven",
-        "scored": 85,
+        "scored": 71,
         "hit_rate": 0.5,
-        "reaction_rate": 0.365
+        "reaction_rate": 0.394
       }
     },
     {
@@ -20528,12 +20665,12 @@
         "cat:etf:etfs",
         "dir:mixed:bull=inflows?|bear=crash"
       ],
-      "rank_score": 0.52,
+      "rank_score": 0.483,
       "source_score": {
         "label": "proven",
-        "scored": 242,
-        "hit_rate": 0.8,
-        "reaction_rate": 0.256
+        "scored": 244,
+        "hit_rate": 0.727,
+        "reaction_rate": 0.258
       }
     },
     {
@@ -20563,7 +20700,7 @@
         "cat:exchange:binance",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.372,
+      "rank_score": 0.375,
       "source_score": {
         "label": "proven",
         "scored": 80,
@@ -20600,12 +20737,12 @@
         "cat:etf:etfs",
         "dir:mixed:bull=inflows?|bear=outflows?"
       ],
-      "rank_score": 0.575,
+      "rank_score": 0.573,
       "source_score": {
         "label": "proven",
         "scored": 320,
-        "hit_rate": 0.9,
-        "reaction_rate": 0.338
+        "hit_rate": 0.897,
+        "reaction_rate": 0.353
       }
     },
     {
@@ -20641,7 +20778,7 @@
         "cat:exchange:binance",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.12,
+      "rank_score": 0.123,
       "source_score": {
         "label": "proven",
         "scored": 379,
@@ -20682,12 +20819,12 @@
         "cat:other:default",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.538,
+      "rank_score": 0.503,
       "source_score": {
         "label": "proven",
-        "scored": 242,
-        "hit_rate": 0.8,
-        "reaction_rate": 0.256
+        "scored": 244,
+        "hit_rate": 0.727,
+        "reaction_rate": 0.258
       }
     },
     {
@@ -20723,7 +20860,7 @@
         "cat:other:default",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.388,
+      "rank_score": 0.39,
       "source_score": {
         "label": "proven",
         "scored": 80,
@@ -20768,8 +20905,8 @@
       "source_score": {
         "label": "proven",
         "scored": 320,
-        "hit_rate": 0.9,
-        "reaction_rate": 0.338
+        "hit_rate": 0.897,
+        "reaction_rate": 0.353
       }
     },
     {
@@ -20799,7 +20936,7 @@
         "cat:other:default",
         "dir:bullish:surge"
       ],
-      "rank_score": 0.39,
+      "rank_score": 0.391,
       "source_score": {
         "label": "proven",
         "scored": 80,
@@ -20840,7 +20977,7 @@
         "cat:regulation:court",
         "dir:bullish:jumps?"
       ],
-      "rank_score": 0.614,
+      "rank_score": 0.615,
       "source_score": {
         "label": "proven",
         "scored": 142,
@@ -20881,12 +21018,12 @@
         "cat:other:default",
         "dir:bullish:approv"
       ],
-      "rank_score": 0.53,
+      "rank_score": 0.495,
       "source_score": {
         "label": "proven",
-        "scored": 242,
-        "hit_rate": 0.8,
-        "reaction_rate": 0.256
+        "scored": 244,
+        "hit_rate": 0.727,
+        "reaction_rate": 0.258
       }
     },
     {
@@ -20922,7 +21059,7 @@
         "cat:exchange:coinbase",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.378,
+      "rank_score": 0.383,
       "source_score": {
         "label": "proven",
         "scored": 80,
@@ -20963,7 +21100,7 @@
         "cat:other:default",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.138,
+      "rank_score": 0.14,
       "source_score": {
         "label": "proven",
         "scored": 379,
@@ -21004,12 +21141,12 @@
         "cat:other:default",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.538,
+      "rank_score": 0.503,
       "source_score": {
         "label": "proven",
-        "scored": 242,
-        "hit_rate": 0.8,
-        "reaction_rate": 0.256
+        "scored": 244,
+        "hit_rate": 0.727,
+        "reaction_rate": 0.258
       }
     },
     {
@@ -21039,7 +21176,7 @@
         "cat:other:default",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.38,
+      "rank_score": 0.382,
       "source_score": {
         "label": "proven",
         "scored": 80,
@@ -21074,7 +21211,7 @@
         "cat:other:default",
         "dir:bearish:drops?"
       ],
-      "rank_score": 0.383,
+      "rank_score": 0.384,
       "source_score": {
         "label": "proven",
         "scored": 80,
@@ -21109,7 +21246,7 @@
         "cat:other:default",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.14,
+      "rank_score": 0.141,
       "source_score": {
         "label": "proven",
         "scored": 58,
@@ -21187,7 +21324,7 @@
         "cat:other:default",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.336,
+      "rank_score": 0.338,
       "source_score": {
         "label": "proven",
         "scored": 48,
@@ -21228,12 +21365,12 @@
         "cat:regulation:settlement",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.501,
+      "rank_score": 0.465,
       "source_score": {
         "label": "proven",
-        "scored": 242,
-        "hit_rate": 0.8,
-        "reaction_rate": 0.256
+        "scored": 244,
+        "hit_rate": 0.727,
+        "reaction_rate": 0.258
       }
     },
     {
@@ -21269,7 +21406,7 @@
         "cat:exchange:binance",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.12,
+      "rank_score": 0.123,
       "source_score": {
         "label": "proven",
         "scored": 379,
@@ -21310,12 +21447,12 @@
         "cat:regulation:sec",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.566,
+      "rank_score": 0.565,
       "source_score": {
         "label": "proven",
         "scored": 320,
-        "hit_rate": 0.9,
-        "reaction_rate": 0.338
+        "hit_rate": 0.897,
+        "reaction_rate": 0.353
       }
     },
     {
@@ -21351,7 +21488,7 @@
         "cat:other:default",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.638,
+      "rank_score": 0.64,
       "source_score": {
         "label": "proven",
         "scored": 119,
@@ -21392,7 +21529,7 @@
         "cat:exchange:binance",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.12,
+      "rank_score": 0.123,
       "source_score": {
         "label": "proven",
         "scored": 379,
@@ -21427,12 +21564,12 @@
         "cat:exchange:coinbase",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.529,
+      "rank_score": 0.498,
       "source_score": {
         "label": "proven",
-        "scored": 242,
-        "hit_rate": 0.8,
-        "reaction_rate": 0.256
+        "scored": 244,
+        "hit_rate": 0.727,
+        "reaction_rate": 0.258
       }
     },
     {
@@ -21468,7 +21605,7 @@
         "cat:exchange:coinbase",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.628,
+      "rank_score": 0.633,
       "source_score": {
         "label": "proven",
         "scored": 119,
@@ -21509,7 +21646,7 @@
         "cat:exchange:coinbase",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.628,
+      "rank_score": 0.633,
       "source_score": {
         "label": "proven",
         "scored": 119,
@@ -21544,7 +21681,7 @@
         "cat:exchange:coinbase",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.629,
+      "rank_score": 0.635,
       "source_score": {
         "label": "proven",
         "scored": 98,
@@ -21579,12 +21716,12 @@
         "cat:protocol:exploit",
         "dir:bearish:exploit"
       ],
-      "rank_score": 0.533,
+      "rank_score": 0.496,
       "source_score": {
         "label": "proven",
-        "scored": 242,
-        "hit_rate": 0.8,
-        "reaction_rate": 0.256
+        "scored": 244,
+        "hit_rate": 0.727,
+        "reaction_rate": 0.258
       }
     },
     {
@@ -21614,7 +21751,7 @@
         "cat:exchange:coinbase",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.486,
+      "rank_score": 0.492,
       "source_score": {
         "label": "proven",
         "scored": 52,
@@ -21653,8 +21790,8 @@
       "source_score": {
         "label": "proven",
         "scored": 320,
-        "hit_rate": 0.9,
-        "reaction_rate": 0.338
+        "hit_rate": 0.897,
+        "reaction_rate": 0.353
       }
     },
     {
@@ -21690,7 +21827,7 @@
         "cat:exchange:coinbase",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.628,
+      "rank_score": 0.633,
       "source_score": {
         "label": "proven",
         "scored": 119,
@@ -21731,7 +21868,7 @@
         "cat:exchange:coinbase",
         "dir:bullish:approv"
       ],
-      "rank_score": 0.62,
+      "rank_score": 0.625,
       "source_score": {
         "label": "proven",
         "scored": 119,
@@ -21772,7 +21909,7 @@
         "cat:exchange:coinbase",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.628,
+      "rank_score": 0.633,
       "source_score": {
         "label": "proven",
         "scored": 119,
@@ -21813,7 +21950,7 @@
         "cat:other:default",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.138,
+      "rank_score": 0.14,
       "source_score": {
         "label": "proven",
         "scored": 379,
@@ -21854,7 +21991,7 @@
         "cat:other:default",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.478,
+      "rank_score": 0.479,
       "source_score": {
         "label": "proven",
         "scored": 56,
@@ -21895,12 +22032,12 @@
         "cat:macro:central bank",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.555,
+      "rank_score": 0.554,
       "source_score": {
         "label": "proven",
         "scored": 320,
-        "hit_rate": 0.9,
-        "reaction_rate": 0.338
+        "hit_rate": 0.897,
+        "reaction_rate": 0.353
       }
     },
     {
@@ -21936,12 +22073,12 @@
         "cat:other:default",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.538,
+      "rank_score": 0.503,
       "source_score": {
         "label": "proven",
-        "scored": 242,
-        "hit_rate": 0.8,
-        "reaction_rate": 0.256
+        "scored": 244,
+        "hit_rate": 0.727,
+        "reaction_rate": 0.258
       }
     },
     {
@@ -21971,7 +22108,7 @@
         "cat:other:default",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.497,
+      "rank_score": 0.498,
       "source_score": {
         "label": "proven",
         "scored": 52,
@@ -22016,8 +22153,8 @@
       "source_score": {
         "label": "proven",
         "scored": 320,
-        "hit_rate": 0.9,
-        "reaction_rate": 0.338
+        "hit_rate": 0.897,
+        "reaction_rate": 0.353
       }
     },
     {
@@ -22053,7 +22190,7 @@
         "cat:other:default",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.305,
+      "rank_score": 0.306,
       "source_score": {
         "label": "proven",
         "scored": 105,
@@ -22088,12 +22225,12 @@
         "cat:other:default",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.314,
+      "rank_score": 0.307,
       "source_score": {
         "label": "proven",
-        "scored": 164,
+        "scored": 171,
         "hit_rate": null,
-        "reaction_rate": 0.348
+        "reaction_rate": 0.333
       }
     },
     {
@@ -22123,12 +22260,12 @@
         "cat:protocol:validator",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.534,
+      "rank_score": 0.497,
       "source_score": {
         "label": "proven",
-        "scored": 242,
-        "hit_rate": 0.8,
-        "reaction_rate": 0.256
+        "scored": 244,
+        "hit_rate": 0.727,
+        "reaction_rate": 0.258
       }
     },
     {
@@ -22164,7 +22301,7 @@
         "cat:other:default",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.638,
+      "rank_score": 0.64,
       "source_score": {
         "label": "proven",
         "scored": 142,
@@ -22205,12 +22342,12 @@
         "cat:regulation:congress",
         "dir:bearish:ban"
       ],
-      "rank_score": 0.536,
+      "rank_score": 0.534,
       "source_score": {
         "label": "proven",
         "scored": 320,
-        "hit_rate": 0.9,
-        "reaction_rate": 0.338
+        "hit_rate": 0.897,
+        "reaction_rate": 0.353
       }
     },
     {
@@ -22240,12 +22377,12 @@
         "cat:other:default",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.53,
+      "rank_score": 0.495,
       "source_score": {
         "label": "proven",
-        "scored": 242,
-        "hit_rate": 0.8,
-        "reaction_rate": 0.256
+        "scored": 244,
+        "hit_rate": 0.727,
+        "reaction_rate": 0.258
       }
     },
     {
@@ -22281,7 +22418,7 @@
         "cat:other:default",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.277,
+      "rank_score": 0.279,
       "source_score": {
         "label": "unproven",
         "scored": 2,
@@ -22322,7 +22459,7 @@
         "cat:regulation:ban",
         "dir:bearish:ban"
       ],
-      "rank_score": 0.211,
+      "rank_score": 0.212,
       "source_score": {
         "label": "unproven",
         "scored": 0,
@@ -22363,7 +22500,7 @@
         "cat:exchange:coinbase",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.628,
+      "rank_score": 0.633,
       "source_score": {
         "label": "proven",
         "scored": 119,
@@ -22408,8 +22545,8 @@
       "source_score": {
         "label": "proven",
         "scored": 320,
-        "hit_rate": 0.9,
-        "reaction_rate": 0.338
+        "hit_rate": 0.897,
+        "reaction_rate": 0.353
       }
     },
     {
@@ -22439,7 +22576,7 @@
         "cat:exchange:coinbase",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.486,
+      "rank_score": 0.492,
       "source_score": {
         "label": "proven",
         "scored": 52,
@@ -22480,7 +22617,7 @@
         "cat:exchange:binance",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.12,
+      "rank_score": 0.123,
       "source_score": {
         "label": "proven",
         "scored": 379,
@@ -22521,7 +22658,7 @@
         "cat:macro:federal reserve",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.21,
+      "rank_score": 0.211,
       "source_score": {
         "label": "unproven",
         "scored": 0,
@@ -22607,8 +22744,8 @@
       "source_score": {
         "label": "proven",
         "scored": 320,
-        "hit_rate": 0.9,
-        "reaction_rate": 0.338
+        "hit_rate": 0.897,
+        "reaction_rate": 0.353
       }
     },
     {
@@ -22726,12 +22863,12 @@
         "cat:other:default",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.538,
+      "rank_score": 0.503,
       "source_score": {
         "label": "proven",
-        "scored": 242,
-        "hit_rate": 0.8,
-        "reaction_rate": 0.256
+        "scored": 244,
+        "hit_rate": 0.727,
+        "reaction_rate": 0.258
       }
     },
     {
@@ -22761,12 +22898,12 @@
         "cat:other:default",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.63,
+      "rank_score": 0.632,
       "source_score": {
         "label": "proven",
-        "scored": 62,
+        "scored": 55,
         "hit_rate": 1.0,
-        "reaction_rate": 0.258
+        "reaction_rate": 0.273
       }
     },
     {
@@ -22796,7 +22933,7 @@
         "cat:other:default",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.497,
+      "rank_score": 0.498,
       "source_score": {
         "label": "proven",
         "scored": 52,
@@ -22837,7 +22974,7 @@
         "cat:other:default",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.305,
+      "rank_score": 0.306,
       "source_score": {
         "label": "proven",
         "scored": 105,
@@ -22878,12 +23015,12 @@
         "cat:other:default",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.329,
+      "rank_score": 0.318,
       "source_score": {
         "label": "proven",
-        "scored": 21,
+        "scored": 28,
         "hit_rate": null,
-        "reaction_rate": 0.381
+        "reaction_rate": 0.357
       }
     },
     {
@@ -22913,12 +23050,12 @@
         "cat:etf:blackrock",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.58,
+      "rank_score": 0.579,
       "source_score": {
         "label": "proven",
         "scored": 320,
-        "hit_rate": 0.9,
-        "reaction_rate": 0.338
+        "hit_rate": 0.897,
+        "reaction_rate": 0.353
       }
     },
     {
@@ -22954,12 +23091,12 @@
         "cat:regulation:sec",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.516,
+      "rank_score": 0.479,
       "source_score": {
         "label": "proven",
-        "scored": 242,
-        "hit_rate": 0.8,
-        "reaction_rate": 0.256
+        "scored": 244,
+        "hit_rate": 0.727,
+        "reaction_rate": 0.258
       }
     },
     {
@@ -22989,12 +23126,12 @@
         "cat:other:default",
         "dir:bullish:gains?"
       ],
-      "rank_score": 0.386,
+      "rank_score": 0.387,
       "source_score": {
         "label": "proven",
-        "scored": 85,
+        "scored": 71,
         "hit_rate": 0.5,
-        "reaction_rate": 0.365
+        "reaction_rate": 0.394
       }
     },
     {
@@ -23030,7 +23167,7 @@
         "cat:exchange:kraken",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.32,
+      "rank_score": 0.323,
       "source_score": {
         "label": "proven",
         "scored": 99,
@@ -23071,7 +23208,7 @@
         "cat:other:default",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.138,
+      "rank_score": 0.14,
       "source_score": {
         "label": "proven",
         "scored": 58,
@@ -23106,7 +23243,7 @@
         "cat:other:default",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.338,
+      "rank_score": 0.339,
       "source_score": {
         "label": "proven",
         "scored": 48,
@@ -23141,7 +23278,7 @@
         "cat:other:default",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.39,
+      "rank_score": 0.391,
       "source_score": {
         "label": "proven",
         "scored": 26,
@@ -23182,7 +23319,7 @@
         "cat:other:default",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.638,
+      "rank_score": 0.64,
       "source_score": {
         "label": "proven",
         "scored": 63,
@@ -23223,12 +23360,12 @@
         "cat:other:default",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.312,
+      "rank_score": 0.306,
       "source_score": {
         "label": "proven",
-        "scored": 164,
+        "scored": 171,
         "hit_rate": null,
-        "reaction_rate": 0.348
+        "reaction_rate": 0.333
       }
     },
     {
@@ -23258,12 +23395,12 @@
         "cat:other:default",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.6,
+      "rank_score": 0.602,
       "source_score": {
         "label": "proven",
         "scored": 320,
-        "hit_rate": 0.9,
-        "reaction_rate": 0.338
+        "hit_rate": 0.897,
+        "reaction_rate": 0.353
       }
     },
     {
@@ -23299,7 +23436,7 @@
         "cat:other:default",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.315,
+      "rank_score": 0.317,
       "source_score": {
         "label": "proven",
         "scored": 99,
@@ -23340,7 +23477,7 @@
         "cat:exchange:kraken",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.32,
+      "rank_score": 0.323,
       "source_score": {
         "label": "proven",
         "scored": 99,
@@ -23375,12 +23512,12 @@
         "cat:other:default",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.63,
+      "rank_score": 0.632,
       "source_score": {
         "label": "proven",
-        "scored": 62,
+        "scored": 55,
         "hit_rate": 1.0,
-        "reaction_rate": 0.258
+        "reaction_rate": 0.273
       }
     },
     {
@@ -23410,12 +23547,12 @@
         "cat:regulation:cftc",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.511,
+      "rank_score": 0.475,
       "source_score": {
         "label": "proven",
-        "scored": 242,
-        "hit_rate": 0.8,
-        "reaction_rate": 0.256
+        "scored": 244,
+        "hit_rate": 0.727,
+        "reaction_rate": 0.258
       }
     },
     {
@@ -23451,12 +23588,12 @@
         "cat:macro:treasury",
         "dir:bearish:fraud"
       ],
-      "rank_score": 0.169,
+      "rank_score": 0.17,
       "source_score": {
         "label": "unproven",
-        "scored": 0,
+        "scored": 14,
         "hit_rate": null,
-        "reaction_rate": null
+        "reaction_rate": 0.857
       }
     },
     {
@@ -23492,7 +23629,7 @@
         "cat:other:default",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.138,
+      "rank_score": 0.14,
       "source_score": {
         "label": "proven",
         "scored": 379,
@@ -23533,7 +23670,7 @@
         "cat:other:default",
         "dir:bullish:launch"
       ],
-      "rank_score": 0.301,
+      "rank_score": 0.302,
       "source_score": {
         "label": "proven",
         "scored": 105,
@@ -23574,12 +23711,12 @@
         "cat:other:default",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.277,
+      "rank_score": 0.279,
       "source_score": {
         "label": "unproven",
-        "scored": 14,
+        "scored": 9,
         "hit_rate": null,
-        "reaction_rate": 0.5
+        "reaction_rate": 0.778
       }
     },
     {
@@ -23609,7 +23746,7 @@
         "cat:other:default",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.497,
+      "rank_score": 0.498,
       "source_score": {
         "label": "proven",
         "scored": 52,
@@ -23644,12 +23781,12 @@
         "cat:macro:rate hike",
         "dir:bearish:falls?"
       ],
-      "rank_score": 0.527,
+      "rank_score": 0.525,
       "source_score": {
         "label": "proven",
         "scored": 320,
-        "hit_rate": 0.9,
-        "reaction_rate": 0.338
+        "hit_rate": 0.897,
+        "reaction_rate": 0.353
       }
     },
     {
@@ -23685,7 +23822,7 @@
         "cat:other:default",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.638,
+      "rank_score": 0.64,
       "source_score": {
         "label": "proven",
         "scored": 119,
@@ -23726,7 +23863,7 @@
         "cat:other:default",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.638,
+      "rank_score": 0.64,
       "source_score": {
         "label": "proven",
         "scored": 119,
@@ -23761,12 +23898,12 @@
         "cat:other:default",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.314,
+      "rank_score": 0.307,
       "source_score": {
         "label": "proven",
-        "scored": 164,
+        "scored": 171,
         "hit_rate": null,
-        "reaction_rate": 0.348
+        "reaction_rate": 0.333
       }
     },
     {
@@ -23843,7 +23980,7 @@
         "cat:exchange:exchange",
         "dir:bullish:launch"
       ],
-      "rank_score": 0.652,
+      "rank_score": 0.66,
       "source_score": {
         "label": "proven",
         "scored": 142,
@@ -23884,12 +24021,12 @@
         "cat:other:default",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.388,
+      "rank_score": 0.39,
       "source_score": {
         "label": "proven",
-        "scored": 85,
+        "scored": 71,
         "hit_rate": 0.5,
-        "reaction_rate": 0.365
+        "reaction_rate": 0.394
       }
     },
     {
@@ -23925,7 +24062,7 @@
         "cat:exchange:kraken",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.32,
+      "rank_score": 0.323,
       "source_score": {
         "label": "proven",
         "scored": 99,
@@ -23960,12 +24097,12 @@
         "cat:other:default",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.54,
+      "rank_score": 0.504,
       "source_score": {
         "label": "proven",
-        "scored": 242,
-        "hit_rate": 0.8,
-        "reaction_rate": 0.256
+        "scored": 244,
+        "hit_rate": 0.727,
+        "reaction_rate": 0.258
       }
     },
     {
@@ -24001,7 +24138,7 @@
         "cat:regulation:sec",
         "dir:bearish:fraud"
       ],
-      "rank_score": 0.232,
+      "rank_score": 0.233,
       "source_score": {
         "label": "unproven",
         "scored": 0,
@@ -24042,12 +24179,12 @@
         "cat:protocol:bridge",
         "dir:bearish:plunge"
       ],
-      "rank_score": 0.676,
+      "rank_score": 0.675,
       "source_score": {
         "label": "proven",
         "scored": 320,
-        "hit_rate": 0.9,
-        "reaction_rate": 0.338
+        "hit_rate": 0.897,
+        "reaction_rate": 0.353
       }
     },
     {
@@ -24121,9 +24258,9 @@
       "rank_score": 0.571,
       "source_score": {
         "label": "proven",
-        "scored": 62,
+        "scored": 55,
         "hit_rate": 1.0,
-        "reaction_rate": 0.258
+        "reaction_rate": 0.273
       }
     },
     {
@@ -24159,7 +24296,7 @@
         "cat:regulation:senate",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.229,
+      "rank_score": 0.23,
       "source_score": {
         "label": "unproven",
         "scored": 7,
@@ -24200,7 +24337,7 @@
         "cat:other:default",
         "dir:bearish:hack"
       ],
-      "rank_score": 0.631,
+      "rank_score": 0.633,
       "source_score": {
         "label": "proven",
         "scored": 142,
@@ -24241,7 +24378,7 @@
         "cat:other:default",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.138,
+      "rank_score": 0.14,
       "source_score": {
         "label": "proven",
         "scored": 379,
@@ -24282,12 +24419,12 @@
         "cat:other:default",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.538,
+      "rank_score": 0.503,
       "source_score": {
         "label": "proven",
-        "scored": 242,
-        "hit_rate": 0.8,
-        "reaction_rate": 0.256
+        "scored": 244,
+        "hit_rate": 0.727,
+        "reaction_rate": 0.258
       }
     },
     {
@@ -24358,7 +24495,7 @@
         "cat:other:default",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.299,
+      "rank_score": 0.3,
       "source_score": {
         "label": "proven",
         "scored": 56,
@@ -24428,12 +24565,12 @@
         "cat:other:default",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.54,
+      "rank_score": 0.504,
       "source_score": {
         "label": "proven",
-        "scored": 242,
-        "hit_rate": 0.8,
-        "reaction_rate": 0.256
+        "scored": 244,
+        "hit_rate": 0.727,
+        "reaction_rate": 0.258
       }
     },
     {
@@ -24463,7 +24600,7 @@
         "cat:other:default",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.497,
+      "rank_score": 0.498,
       "source_score": {
         "label": "proven",
         "scored": 52,
@@ -24498,12 +24635,12 @@
         "cat:other:default",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.53,
+      "rank_score": 0.495,
       "source_score": {
         "label": "proven",
-        "scored": 242,
-        "hit_rate": 0.8,
-        "reaction_rate": 0.256
+        "scored": 244,
+        "hit_rate": 0.727,
+        "reaction_rate": 0.258
       }
     },
     {
@@ -24533,7 +24670,7 @@
         "cat:protocol:staking",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.635,
+      "rank_score": 0.636,
       "source_score": {
         "label": "proven",
         "scored": 142,
@@ -24568,7 +24705,7 @@
         "cat:other:default",
         "dir:mixed:bull=rall|bear=falls?"
       ],
-      "rank_score": 0.498,
+      "rank_score": 0.499,
       "source_score": {
         "label": "proven",
         "scored": 52,
@@ -24603,7 +24740,7 @@
         "cat:other:default",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.261,
+      "rank_score": 0.263,
       "source_score": {
         "label": "unproven",
         "scored": 0,
@@ -24647,9 +24784,9 @@
       "rank_score": 0.571,
       "source_score": {
         "label": "proven",
-        "scored": 62,
+        "scored": 55,
         "hit_rate": 1.0,
-        "reaction_rate": 0.258
+        "reaction_rate": 0.273
       }
     },
     {
@@ -24679,7 +24816,7 @@
         "cat:other:default",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.497,
+      "rank_score": 0.498,
       "source_score": {
         "label": "proven",
         "scored": 52,
@@ -24717,9 +24854,9 @@
       "rank_score": 0.33,
       "source_score": {
         "label": "proven",
-        "scored": 85,
+        "scored": 71,
         "hit_rate": 0.5,
-        "reaction_rate": 0.365
+        "reaction_rate": 0.394
       }
     },
     {
@@ -24755,123 +24892,12 @@
         "cat:other:default",
         "dir:unrated:no-wording-match"
       ],
-      "rank_score": 0.312,
+      "rank_score": 0.306,
       "source_score": {
         "label": "proven",
-        "scored": 164,
+        "scored": 171,
         "hit_rate": null,
-        "reaction_rate": 0.348
-      }
-    },
-    {
-      "id": "14be786eef6abe89",
-      "title": "100% by January 19. Let\u2019s do this.",
-      "url": "https://x.com/RVanGrack/status/2135015273396605007",
-      "image": null,
-      "source": "Coinbase",
-      "sources": [
-        "Coinbase"
-      ],
-      "tier": "social",
-      "kind": "post",
-      "group": "company",
-      "handle": "Coinbase",
-      "source_id": "fx-coinbase",
-      "published_at": "2026-12-21T14:11:22Z",
-      "published_et": "2026-12-21 14:11 UTC",
-      "coins": [
-        "BTC"
-      ],
-      "market_wide": false,
-      "category": "exchange",
-      "direction": "unrated",
-      "rules": [
-        "coin:BTC:bitcoin",
-        "cat:exchange:coinbase",
-        "dir:unrated:no-wording-match"
-      ],
-      "rank_score": 0.629,
-      "source_score": {
-        "label": "proven",
-        "scored": 119,
-        "hit_rate": 1.0,
-        "reaction_rate": 0.261
-      }
-    },
-    {
-      "id": "7364f732fc64a00e",
-      "title": "The World Bank says 1.3 billion adults still have no bank account. Banks had decades to reach these people. But for most of them, the bank \u2026",
-      "url": "https://x.com/randgroup/status/2135014677591560450",
-      "image": "https://pbs.twimg.com/media/HZ19Hv8WoAA4Our.jpg?name=orig",
-      "source": "Paolo Ardoino",
-      "sources": [
-        "Paolo Ardoino"
-      ],
-      "tier": "social",
-      "kind": "post",
-      "group": "person",
-      "handle": "paoloardoino",
-      "source_id": "fx-paoloardoino",
-      "published_at": "2026-12-21T14:09:00Z",
-      "published_et": "2026-12-21 14:09 UTC",
-      "coins": [
-        "BTC",
-        "ETH",
-        "SOL",
-        "XRP",
-        "DOGE",
-        "HYPE",
-        "BNB"
-      ],
-      "market_wide": true,
-      "category": "other",
-      "direction": "unrated",
-      "rules": [
-        "scope:market-wide",
-        "cat:other:default",
-        "dir:unrated:no-wording-match"
-      ],
-      "rank_score": 0.638,
-      "source_score": {
-        "label": "proven",
-        "scored": 62,
-        "hit_rate": 1.0,
-        "reaction_rate": 0.258
-      }
-    },
-    {
-      "id": "6fb466cd79e77c90",
-      "title": "\ud83d\udc40",
-      "url": "https://x.com/cz_binance/status/2135013597059355062",
-      "image": null,
-      "source": "CZ (Binance)",
-      "sources": [
-        "CZ (Binance)"
-      ],
-      "tier": "social",
-      "kind": "post",
-      "group": "person",
-      "handle": "cz_binance",
-      "source_id": "fx-cz_binance",
-      "published_at": "2026-12-21T14:04:42Z",
-      "published_et": "2026-12-21 14:04 UTC",
-      "coins": [
-        "BNB"
-      ],
-      "market_wide": false,
-      "category": "other",
-      "direction": "unrated",
-      "rules": [
-        "coin:BNB:bnb",
-        "cat:other:default",
-        "dir:unrated:no-wording-match"
-      ],
-      "rank_score": 0.326,
-      "source_score": {
-        "label": "proven",
-        "scored": 32,
-        "hit_rate": null,
-        "reaction_rate": 0.375
+        "reaction_rate": 0.333
       }
     }
   ]
